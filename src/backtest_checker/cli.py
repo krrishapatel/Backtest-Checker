@@ -59,20 +59,21 @@ def describe(result: Result, df, path: str, backtest, honest) -> str:
     out = []
     if result.leaked:
         leak = result.leaks[0]
+        when = day(df, leak.cut) + (" open" if result.timing == "open" else "")
         out += [f"LEAK  {path} uses future data", "", f"  Sees      {ahead(result)}"]
-        verb = "through" if result.timing != "open" else "from"
         out.append(
-            f"  Proof     changing prices {verb.replace('through', 'after')} {day(df, leak.cut)} "
+            f"  Proof     changing prices after {when} "
             f"moved the {day(df, leak.row)} position from {leak.before:g} to {leak.after:g}"
         )
         if result.cause:
             c = result.cause
-            out += ["", f"  Line {c.line}   {c.code}", f"  Why       {c.why}", f"  Fix       {c.fix}"]
+            out += ["", f"  Line {c.line}   {c.code}"]
+            out += [f"  Why       {c.why}", f"  Fix       {c.fix}"]
     elif result.verdict == "CLEAN":
         out.append(f"CLEAN  {path}: no future data found in {result.runs} runs")
         if result.length_dependent:
-            out += ["", "  Note      past positions depend on how long the file is, which is normal",
-                    "            for a train/test split and worth a look otherwise"]
+            out += ["", "  Note      past positions depend on how long the file is. That's normal",
+                    "            for a train/test split and worth a look otherwise."]
     else:
         out.append(f"{result.verdict}  {path} {result.message}")
     if result.message and result.verdict in ("CLEAN", "LEAK"):
@@ -104,8 +105,8 @@ def as_dict(result: Result, df, path, backtest, honest) -> dict:
         data["cause"] = {"line": c.line, "code": c.code, "why": c.why, "fix": c.fix}
     if result.leaks:
         k = result.leaks[0]
-        data["proof"] = {"prices_changed_after": day(df, k.cut), "position_date": day(df, k.row),
-                         "before": k.before, "after": k.after}
+        data["proof"] = {"prices_changed_after": day(df, k.cut),
+                         "position_date": day(df, k.row), "before": k.before, "after": k.after}
     if backtest and honest:
         data["backtest"] = {"return": backtest.total, "sharpe": backtest.sharpe}
         data["replayed"] = {"return": honest.total, "sharpe": honest.sharpe}

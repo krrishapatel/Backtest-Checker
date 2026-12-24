@@ -432,9 +432,8 @@ def find_cause(strategy, df: pd.DataFrame, result) -> Cause | None:
 
     line = trail[-1]
     code = src.code(line)
-    for pattern, why, fix in PATTERNS:
-        if re.search(pattern, code):
-            break
-    else:
-        why, fix = "lets later rows change earlier ones", "only use rows up to each day"
+    why, fix = next(
+        ((why, fix) for pattern, why, fix in PATTERNS if re.search(pattern, code)),
+        ("lets later rows change earlier ones", "only use rows up to each day"),
+    )
     return Cause(line, code, why, fix, [(i, src.code(i)) for i in sorted(set(trail))])
