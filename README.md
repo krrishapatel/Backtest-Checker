@@ -57,6 +57,16 @@ Tell it when your strategy trades, because that decides what counts as the futur
 
 `--json` prints results for scripts. The exit code is 0 for clean, 1 for a leak and 2 if it couldn't be checked, so it works in CI. It runs your strategy's code, so only check files you trust.
 
+### Java, C++ and other languages
+
+Pass a `.java` or `.cpp` file and it gets compiled for you. Any other program works too, as long as you can run it. It reads the prices as CSV from standard input and prints one position per day.
+
+```bash
+backtest-checker examples/MissingShift.java examples/clean.cpp
+```
+
+You get the same check, proof and replay. Naming the exact line works for Python.
+
 From Python:
 
 ```python
