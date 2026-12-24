@@ -81,6 +81,11 @@ def test_strategies_that_cannot_be_judged():
     assert check(lambda df: fresh.random(len(df)), PRICES).verdict == "UNSTABLE"
 
 
+def test_running_out_of_time_is_not_a_pass():
+    result = check(planted.clean_moving_average, PRICES, max_seconds=0)
+    assert result.verdict == "UNFINISHED" and "1 of" in result.message
+
+
 def test_train_test_split_is_a_note_not_a_leak():
     result = check(planted.clean_train_test_split, PRICES)
     assert result.verdict == "CLEAN" and result.length_dependent

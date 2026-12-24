@@ -126,6 +126,8 @@ def main(argv: list[str] | None = None) -> int:
                    help="; ".join(f"{k}: {v}" for k, v in TIMINGS.items()))
     p.add_argument("--function", help="name of the strategy function (default: strategy)")
     p.add_argument("--no-replay", action="store_true", help="skip the day-by-day replay")
+    p.add_argument("--max-seconds", type=float, default=60.0,
+                   help="time limit for each strategy's check (default: 60)")
     p.add_argument("--cost", type=float, default=0.0, help="trading cost in basis points")
     p.add_argument("--json", action="store_true", help="print results as JSON")
     args = p.parse_args(argv)
@@ -140,7 +142,7 @@ def main(argv: list[str] | None = None) -> int:
     for path in args.strategies:
         try:
             strategy = load_strategy(path, args.function)
-            result = check(strategy, df, args.timing)
+            result = check(strategy, df, args.timing, max_seconds=args.max_seconds)
         except ValueError as e:
             print(f"error: {e}", file=sys.stderr)
             code = 2

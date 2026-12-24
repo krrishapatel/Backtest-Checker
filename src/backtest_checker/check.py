@@ -38,7 +38,7 @@ class Leak:
 
 @dataclass
 class Result:
-    verdict: str  # LEAK, CLEAN, IDLE, UNSTABLE, ERROR
+    verdict: str  # LEAK, CLEAN, UNFINISHED, IDLE, UNSTABLE, ERROR
     timing: str
     runs: int = 0
     leaks: list[Leak] = field(default_factory=list)
@@ -194,7 +194,7 @@ def check(
         result.message = "gives different positions on the same data, so it can't be checked"
         return result
 
-    n, crashed = len(df), 0
+    n, crashed, done = len(df), 0, 0
     cuts = choose_cuts(base, n)
     # Spread the order so that running out of time still covers the whole history.
     order = cuts[::3] + cuts[1::3] + cuts[2::3]
@@ -202,6 +202,7 @@ def check(
         if i and time.monotonic() - start > max_seconds:
             result.message = f"stopped at the time limit after {i} of {len(order)} dates"
             break
+        done += 1
         for kind in FUTURES:
             result.runs += 1
             try:
@@ -226,13 +227,17 @@ def check(
             result.cause = find_cause(strategy, df, result)
         return result
 
-    if crashed == 3 * len(order):
+    if crashed == len(FUTURES) * done:
         result.verdict = "ERROR"
         result.message = "crashed on every rewritten future"
         return result
     if not np.any(base):
         result.verdict = "IDLE"
         result.message = "never takes a position on these prices, so there is nothing to check"
+        return result
+
+    if done < len(order):
+        result.verdict = "UNFINISHED"  # no leak so far, but too little tested to call it clean
         return result
 
     # Same past, shorter file. This is usually a train/test split, so it's a note, not a leak.

@@ -18,7 +18,8 @@ fake = score(check(strategy, df, explain=False).positions, df, "held")
 real = score(replay(strategy, df), df, "held")
 
 fig, ax = plt.subplots(figsize=(8, 4), dpi=160)
-for s, color, name in ((fake, "#b8bcc4", "as backtested"), (real, "#2563eb", "replayed day by day")):
+lines = ((fake, "#b8bcc4", "as backtested"), (real, "#2563eb", "replayed day by day"))
+for s, color, name in lines:
     ax.plot(df.index, s.curve * 100 - 100, color=color, lw=2)
     ax.annotate(f"{name}\n{s.total:+.0%}", (df.index[-1], s.curve[-1] * 100 - 100),
                 xytext=(8, 0), textcoords="offset points", va="center", fontsize=10,
