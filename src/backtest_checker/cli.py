@@ -137,7 +137,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--function", help="name of the strategy function (default: strategy)")
     p.add_argument("--no-replay", action="store_true", help="skip the day-by-day replay")
     p.add_argument("--max-seconds", type=float, default=60.0,
-                   help="time limit for each strategy's check (default: 60)")
+                   help="time limit for the check, and again for the replay (default: 60)")
     p.add_argument("--cost", type=float, default=0.0, help="trading cost in basis points")
     p.add_argument("--json", action="store_true", help="print results as JSON")
     args = p.parse_args(argv)
@@ -160,8 +160,11 @@ def main(argv: list[str] | None = None) -> int:
         backtest = honest = None
         differ = 0
         if not args.no_replay and result.verdict in ("LEAK", "CLEAN"):
-            positions = replay(strategy, df, args.timing)
-            if positions is not None:
+            positions = replay(strategy, df, args.timing, args.max_seconds)
+            if positions is None:
+                result.message = result.message or (
+                    "replay skipped, it needs longer: try --max-seconds 300")
+            else:
                 backtest = score(result.positions, df, args.timing, args.cost)
                 honest = score(positions, df, args.timing, args.cost)
                 differ = len(moved(result.positions, positions, len(df)))
