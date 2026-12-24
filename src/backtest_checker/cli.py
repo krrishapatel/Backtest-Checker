@@ -9,7 +9,7 @@ import json
 import sys
 from pathlib import Path
 
-from .check import TIMINGS, Result, check
+from .check import TIMINGS, Result, check, moved
 from .data import load_csv, random_prices
 from .replay import replay, score
 
@@ -55,7 +55,7 @@ def ahead(result: Result) -> str:
     return "1 day ahead" if result.reach == 1 else f"at least {result.reach} days ahead"
 
 
-def describe(result: Result, df, path: str, backtest, honest) -> str:
+def describe(result: Result, df, path: str, backtest, honest, differ: int = 0) -> str:
     out = []
     if result.leaked:
         leak = result.leaks[0]
@@ -78,6 +78,9 @@ def describe(result: Result, df, path: str, backtest, honest) -> str:
         out.append(f"{result.verdict}  {path} {result.message}")
     if result.message and result.verdict in ("CLEAN", "LEAK"):
         out += ["", f"  Note      {result.message}"]
+    if result.verdict == "CLEAN" and not result.length_dependent and differ:
+        out += ["", f"  Note      the replay below took a different position on {differ} days,",
+                "            so check how the strategy treats its newest row"]
     if backtest and honest:
         out += [
             "",
@@ -88,7 +91,7 @@ def describe(result: Result, df, path: str, backtest, honest) -> str:
     return "\n".join(out)
 
 
-def as_dict(result: Result, df, path, backtest, honest) -> dict:
+def as_dict(result: Result, df, path, backtest, honest, differ: int = 0) -> dict:
     data = {
         "file": path,
         "verdict": result.verdict,
@@ -109,6 +112,7 @@ def as_dict(result: Result, df, path, backtest, honest) -> dict:
                          "position_date": day(df, k.row), "before": k.before, "after": k.after}
     if backtest and honest:
         data["backtest"] = {"return": backtest.total, "sharpe": backtest.sharpe}
+        data["days_replay_differs"] = differ
         data["replayed"] = {"return": honest.total, "sharpe": honest.sharpe}
     return data
 
@@ -148,15 +152,17 @@ def main(argv: list[str] | None = None) -> int:
             code = 2
             continue
         backtest = honest = None
+        differ = 0
         if not args.no_replay and result.verdict in ("LEAK", "CLEAN"):
             positions = replay(strategy, df, args.timing)
             if positions is not None:
                 backtest = score(result.positions, df, args.timing, args.cost)
                 honest = score(positions, df, args.timing, args.cost)
+                differ = len(moved(result.positions, positions, len(df)))
         if args.json:
-            report.append(as_dict(result, df, path, backtest, honest))
+            report.append(as_dict(result, df, path, backtest, honest, differ))
         else:
-            print(describe(result, df, path, backtest, honest), end="\n\n")
+            print(describe(result, df, path, backtest, honest, differ), end="\n\n")
         code = max(code, EXIT.get(result.verdict, 2))
     if args.json:
         print(json.dumps(report, indent=2))

@@ -314,23 +314,51 @@ def _walk_back(src, rows, numbers, func, line, inside=()) -> list[int]:
     return trail
 
 
-def _writes(node: ast.stmt, name: str) -> bool:
-    """Whether a statement assigns to `name`, writes into it, or appends to it."""
+def _place(node: ast.AST) -> tuple[str, str | None] | None:
+    """`x` is ("x", None). `df["a"]`, `df.a` and `df.loc[rows, "a"]` are ("df", "a")."""
+    col = None
+    while isinstance(node, (ast.Subscript, ast.Attribute)):
+        if isinstance(node, ast.Subscript):
+            labels = [
+                n.value for n in (node.slice, *getattr(node.slice, "elts", ()))
+                if isinstance(n, ast.Constant) and isinstance(n.value, str)
+            ]
+            col = labels[-1] if labels else col
+        elif node.attr not in ("loc", "iloc", "at", "iat", "values"):
+            col = col or node.attr
+        node = node.value
+    return (node.id, col) if isinstance(node, ast.Name) else None
+
+
+def _writes(node: ast.stmt, name: str, col: str | None = None) -> bool:
+    """Whether a statement assigns to `name` (or its column), writes into it, or appends to it."""
+    places = []
     if isinstance(node, (ast.Assign, ast.AugAssign, ast.AnnAssign)):
         targets = node.targets if isinstance(node, ast.Assign) else [node.target]
         for target in targets:
-            for part in target.elts if isinstance(target, ast.Tuple) else [target]:
+            places += [_place(t) for t in getattr(target, "elts", [target])]
+    elif isinstance(node, ast.Expr) and isinstance(node.value, ast.Call):
+        f = node.value.func
+        if isinstance(f, ast.Attribute) and f.attr in ("append", "extend"):
+            places.append(_place(f.value))
+    return any(p and p[0] == name and (not col or not p[1] or p[1] == col) for p in places)
+
+
+def _reads(node: ast.stmt) -> set[tuple[str, str | None]]:
+    """The variables and columns whose values a statement uses."""
+    found, inner = set(), set()
+    for sub in ast.walk(node):
+        if isinstance(sub, (ast.Subscript, ast.Attribute)) and sub not in inner:
+            place = _place(sub)
+            if place:
+                found.add(place)
+                part = sub
                 while isinstance(part, (ast.Subscript, ast.Attribute)):
                     part = part.value
-                if isinstance(part, ast.Name) and part.id == name:
-                    return True
-    if isinstance(node, ast.Expr) and isinstance(node.value, ast.Call):
-        f = node.value.func
-        return (
-            isinstance(f, ast.Attribute) and f.attr in ("append", "extend")
-            and isinstance(f.value, ast.Name) and f.value.id == name
-        )
-    return False
+                    inner.add(part)
+        elif isinstance(sub, ast.Name) and isinstance(sub.ctx, ast.Load) and sub not in inner:
+            found.add((sub.id, None))
+    return found
 
 
 def _inside_loop(src: _Source, line: int, name: str) -> int:
@@ -373,17 +401,21 @@ def _decision(src: _Source, line: int) -> int:
         node = src.owner.get(line)
         body = getattr(node, "value", None)
         parts = list(ast.walk(body)) if body is not None else []
-        if any(
+        masks = [
+            p for t in getattr(node, "targets", ()) for p in ast.walk(t)
+            if isinstance(p, (ast.Compare, ast.BoolOp))
+        ]
+        if masks or any(
             isinstance(p, DECIDES)
             or (isinstance(p, ast.Call) and getattr(p.func, "attr", "") in DECIDING_CALLS)
             for p in parts
         ):
             return line
-        names, _ = src.uses(line)
+        reads = _reads(body) if body is not None else set()
         before = [
             n.lineno
             for n in {id(v): v for v in src.owner.values()}.values()
-            if n.lineno < line and any(_writes(n, name) for name in names)
+            if n.lineno < line and any(_writes(n, *place) for place in reads)
         ]
         inside = src.functions.values()
         home = next((f for f in inside if f.lineno <= line <= f.end_lineno), None)

@@ -18,7 +18,7 @@ TIMINGS = {
     "open": "position chosen at the open, once the open price is known",
     "signal": "position chosen at the close, earning the next day's return",
 }
-FUTURES = ("up", "down", "walk")
+FUTURES = ("up", "down", "walk", "flat")
 
 Strategy = Callable[[pd.DataFrame], object]
 

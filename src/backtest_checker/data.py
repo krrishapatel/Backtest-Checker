@@ -59,6 +59,8 @@ def rewrite_future(df: pd.DataFrame, cut: int, kind: str, seed: int, timing: str
         factor = np.full(m, 1.35)
     elif kind == "down":
         factor = np.full(m, 0.65)
+    elif kind == "flat":
+        factor = np.ones(m)
     else:
         step = max(float(df["close"].pct_change().std()), 1e-4) * 3
         factor = np.exp(np.cumsum(rng.normal(0, step, m)))
@@ -69,8 +71,13 @@ def rewrite_future(df: pd.DataFrame, cut: int, kind: str, seed: int, timing: str
         old = df[col].to_numpy(dtype=float, copy=True)
         if col in PRICES or col == "adj close":
             new = old[first:] * factor
+            if kind == "flat":  # trading stops: every later price equals the last known close
+                new = np.full(m, float(df["open" if timing == "open" else "close"].iloc[cut]))
+            elif kind == "walk" and col in ("open", "high", "low"):  # days of a new shape
+                new = new * np.exp(rng.normal(0, 2 * step, m))
         elif col == "volume":
-            new = np.round(old[first:] * np.exp(rng.normal(0, 1, m)))
+            new = old[first:] * np.exp(rng.normal(0, 1, m)) if kind != "flat" else np.zeros(m)
+            new = np.round(new)
         else:
             spread = float(np.nanstd(old)) or 1.0
             new = old[first:] + rng.normal(0, 2 * spread, m)
@@ -78,8 +85,12 @@ def rewrite_future(df: pd.DataFrame, cut: int, kind: str, seed: int, timing: str
             new[0] = old[cut]
         old[first:] = new
         out[col] = old
-    if timing == "open" and {"open", "high", "low", "close"} <= set(out.columns):
-        row = out.iloc[cut]
-        out.iloc[cut, out.columns.get_loc("high")] = max(row["high"], row["open"], row["close"])
-        out.iloc[cut, out.columns.get_loc("low")] = min(row["low"], row["open"], row["close"])
+    # Keep every rewritten day possible: the high is the highest price, the low the lowest.
+    have = [c for c in PRICES if c in out.columns]
+    later = out[have].iloc[first:].to_numpy(dtype=float)
+    for col, pick in (("high", np.max), ("low", np.min)):
+        if col in have:
+            values = out[col].to_numpy(dtype=float, copy=True)
+            values[first:] = pick(later, axis=1)
+            out[col] = values
     return out

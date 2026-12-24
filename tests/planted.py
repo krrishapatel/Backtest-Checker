@@ -198,6 +198,27 @@ def leaky_weekly_bar(df):
     return daily.shift(1)
 
 
+def leaky_todays_range(df):
+    width = (df["high"] - df["low"]) / df["close"]
+    wide = width > width.shift(1).rolling(20).mean()  # LEAK
+    return wide.astype(int)
+
+
+def leaky_mask_assignment(df):
+    df["change"] = df["close"].diff()
+    df["usual"] = df["change"].abs().rolling(20).mean() * 2
+    pos = pd.Series(0, index=df.index)
+    pos[df["change"] < 0] = 1  # LEAK
+    return pos
+
+
+def leaky_other_column_written_later(df):
+    before = df["close"].shift(1)
+    df["position"] = np.where(df["close"] > before, 1, 0)  # LEAK
+    df["earned"] = df["position"].shift(1) * (df["close"] / before - 1)
+    return df["position"]
+
+
 # ---------------------------------------------------------------- clean
 
 
