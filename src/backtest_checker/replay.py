@@ -2,8 +2,10 @@
 
 from __future__ import annotations
 
+import os
 import time
 from collections.abc import Callable
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 
 import numpy as np
@@ -65,13 +67,19 @@ def replay(
     df = df.copy()
     for col in df.select_dtypes("integer").columns:
         df[col] = df[col].astype(float)
-    out = np.zeros(len(df))
-    start = time.monotonic()
-    for day in range(len(df)):
+
+    def position(day: int) -> float:
         try:
-            out[day] = run(strategy, as_known(df, day, timing))[-1]
+            return run(strategy, as_known(df, day, timing))[-1]
         except StrategyError:
-            out[day] = 0.0  # not enough history yet
-        if day == 40 and (time.monotonic() - start) / 41 * len(df) > max_seconds:
+            return 0.0  # not enough history yet
+
+    # Other programs run in their own process, so several days can be replayed at once.
+    workers = min(4, os.cpu_count() or 1) if getattr(strategy, "is_program", False) else 1
+    start = time.monotonic()
+    with ThreadPoolExecutor(workers) as pool:
+        out = list(pool.map(position, range(40)))
+        if (time.monotonic() - start) / 40 * len(df) > max_seconds:
             return None
-    return out
+        out += pool.map(position, range(40, len(df)))
+    return np.array(out)

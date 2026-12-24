@@ -11,6 +11,7 @@ from pathlib import Path
 
 from .check import TIMINGS, Result, check, moved
 from .data import load_csv, random_prices
+from .program import is_program, load_program
 from .replay import replay, score
 
 EXIT = {"CLEAN": 0, "LEAK": 1}
@@ -20,6 +21,8 @@ def load_strategy(path: str, name: str | None):
     file = Path(path)
     if not file.is_file():
         raise ValueError(f"no such file: {path}")
+    if is_program(file):
+        return load_program(file)
     spec = importlib.util.spec_from_file_location("user_strategy", file)
     module = importlib.util.module_from_spec(spec)
     sys.path.insert(0, str(file.parent.resolve()))
@@ -125,7 +128,9 @@ def main(argv: list[str] | None = None) -> int:
         epilog="Runs the strategy's code, so only check files you trust. "
         "Exit code: 0 clean, 1 leak, 2 couldn't check.",
     )
-    p.add_argument("strategies", nargs="+", metavar="strategy.py")
+    p.add_argument("strategies", nargs="+", metavar="strategy",
+                   help="a .py, .java or .cpp file, or any program that reads prices as CSV "
+                   "and prints one position per day")
     p.add_argument("--prices", help="CSV with date and close columns (default: random prices)")
     p.add_argument("--timing", choices=TIMINGS, default="held",
                    help="; ".join(f"{k}: {v}" for k, v in TIMINGS.items()))

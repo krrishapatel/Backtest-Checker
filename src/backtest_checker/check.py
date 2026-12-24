@@ -6,6 +6,7 @@ import random
 import time
 import warnings
 from collections.abc import Callable
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 
 import numpy as np
@@ -127,6 +128,21 @@ def choose_cuts(base: np.ndarray, n: int, even: int = 8, busy: int = 12) -> list
     return sorted(cuts)
 
 
+def try_futures(strategy, df, cut, timing):
+    """The strategy's positions under each rewritten future. None where it crashed."""
+
+    def attempt(kind):
+        try:
+            return run(strategy, rewrite_future(df, cut, kind, cut, timing))
+        except StrategyError:
+            return None
+
+    if getattr(strategy, "is_program", False):  # its own process, so run all four at once
+        with ThreadPoolExecutor(len(FUTURES)) as pool:
+            return list(zip(FUTURES, pool.map(attempt, FUTURES), strict=True))
+    return ((kind, attempt(kind)) for kind in FUTURES)
+
+
 def measure_reach(strategy, df, base, leaks, timing) -> tuple[int, bool, bool, int]:
     """Leave the next h-1 days alone and change the rest. The largest h that still moves
     the past is how far ahead the strategy sees."""
@@ -203,11 +219,9 @@ def check(
             result.message = f"stopped at the time limit after {i} of {len(order)} dates"
             break
         done += 1
-        for kind in FUTURES:
+        for kind, alt in try_futures(strategy, df, cut, timing):
             result.runs += 1
-            try:
-                alt = run(strategy, rewrite_future(df, cut, kind, cut, timing))
-            except StrategyError:
+            if alt is None:
                 crashed += 1
                 continue
             rows = moved(base, alt, protected(cut, timing))
@@ -221,7 +235,7 @@ def check(
             strategy, df, base, result.leaks, timing
         )
         result.runs += extra
-        if explain:
+        if explain and not getattr(strategy, "is_program", False):
             from .blame import find_cause
 
             result.cause = find_cause(strategy, df, result)
