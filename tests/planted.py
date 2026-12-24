@@ -219,6 +219,12 @@ def leaky_other_column_written_later(df):
     return df["position"]
 
 
+def leaky_returns_a_table(df):
+    df["position"] = np.where(df["close"] > df["open"], 1, 0)  # LEAK
+    df["return"] = df["close"].pct_change()
+    return df[["position", "return"]].dropna()
+
+
 # ---------------------------------------------------------------- clean
 
 

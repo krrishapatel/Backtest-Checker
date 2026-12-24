@@ -323,7 +323,8 @@ def _place(node: ast.AST) -> tuple[str, str | None] | None:
                 n.value for n in (node.slice, *getattr(node.slice, "elts", ()))
                 if isinstance(n, ast.Constant) and isinstance(n.value, str)
             ]
-            col = labels[-1] if labels else col
+            chosen = [x for x in labels if x.lower().startswith(("position", "signal"))]
+            col = (chosen or labels or [col])[-1]
         elif node.attr not in ("loc", "iloc", "at", "iat", "values"):
             col = col or node.attr
         node = node.value
