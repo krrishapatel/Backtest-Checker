@@ -6,7 +6,7 @@
   "file": "",
   "verdict": "CLEAN",
   "timing": "held",
-  "runs": 77,
+  "runs": 100,
   "message": "",
   "same_day": false,
   "days_ahead": null,
@@ -16,6 +16,7 @@
    "return": -0.054335538056627275,
    "sharpe": -0.07808610908759797
   },
+  "days_replay_differs": 0,
   "replayed": {
    "return": -0.054335538056627275,
    "sharpe": -0.07808610908759797
@@ -28,7 +29,7 @@
   "file": "",
   "verdict": "CLEAN",
   "timing": "held",
-  "runs": 77,
+  "runs": 100,
   "message": "",
   "same_day": false,
   "days_ahead": null,
@@ -38,6 +39,7 @@
    "return": -0.08024798501715602,
    "sharpe": -0.18897151086450995
   },
+  "days_replay_differs": 0,
   "replayed": {
    "return": -0.08024798501715602,
    "sharpe": -0.18897151086450995
@@ -50,7 +52,7 @@
   "file": "",
   "verdict": "CLEAN",
   "timing": "held",
-  "runs": 77,
+  "runs": 100,
   "message": "",
   "same_day": false,
   "days_ahead": null,
@@ -60,6 +62,7 @@
    "return": -0.13590802526993406,
    "sharpe": -0.3341839604788266
   },
+  "days_replay_differs": 0,
   "replayed": {
    "return": -0.13590802526993406,
    "sharpe": -0.3341839604788266
@@ -72,7 +75,7 @@
   "file": "",
   "verdict": "CLEAN",
   "timing": "held",
-  "runs": 51,
+  "runs": 66,
   "message": "",
   "same_day": false,
   "days_ahead": null,
@@ -82,6 +85,7 @@
    "return": 0.11105845198195019,
    "sharpe": 1.0090020780439708
   },
+  "days_replay_differs": 0,
   "replayed": {
    "return": 0.11105845198195019,
    "sharpe": 1.0090020780439708
@@ -90,2658 +94,6 @@
  {
   "model": "claude_sonnet",
   "strategy": "02",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 44,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.01790940497820781,
-   "sharpe": 0.17986455181908012
-  },
-  "replayed": {
-   "return": 0.01790940497820781,
-   "sharpe": 0.17986455181908012
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "02",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.28730525167131216,
-   "sharpe": 1.0064637320046002
-  },
-  "replayed": {
-   "return": 0.28730525167131216,
-   "sharpe": 1.0064637320046002
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "03",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 73,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.08903366110680588,
-   "sharpe": 0.3572909974958735
-  },
-  "replayed": {
-   "return": 0.08903366110680588,
-   "sharpe": 0.3572909974958735
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "03",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.486785296083144,
-   "sharpe": 1.407097718735662
-  },
-  "replayed": {
-   "return": 0.486785296083144,
-   "sharpe": 1.407097718735662
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "03",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.060675094643172,
-   "sharpe": -0.09227947531247989
-  },
-  "replayed": {
-   "return": -0.060675094643172,
-   "sharpe": -0.09227947531247989
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "04",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 73,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.3309423925142556,
-   "sharpe": -0.7848232306943059
-  },
-  "replayed": {
-   "return": -0.3309423925142556,
-   "sharpe": -0.7848232306943059
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "04",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 73,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.3916204525002198,
-   "sharpe": -0.9910488503568194
-  },
-  "replayed": {
-   "return": -0.3916204525002198,
-   "sharpe": -0.9910488503568194
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "04",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.13256043078319635,
-   "sharpe": -0.17600143647958372
-  },
-  "replayed": {
-   "return": -0.13256043078319635,
-   "sharpe": -0.17600143647958372
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "05",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 73,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.2680093165330384,
-   "sharpe": -0.5826857160640234
-  },
-  "replayed": {
-   "return": -0.2680093165330384,
-   "sharpe": -0.5826857160640234
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "05",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.37540468757374046,
-   "sharpe": -0.9411032141703571
-  },
-  "replayed": {
-   "return": -0.37540468757374046,
-   "sharpe": -0.9411032141703571
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "05",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.41284577917024157,
-   "sharpe": -0.9821742775937903
-  },
-  "replayed": {
-   "return": -0.41284577917024157,
-   "sharpe": -0.9821742775937903
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "06",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 73,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.0626217803757052,
-   "sharpe": 0.30015510012046004
-  },
-  "replayed": {
-   "return": 0.0626217803757052,
-   "sharpe": 0.30015510012046004
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "06",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 73,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.5087079548903852,
-   "sharpe": 1.8422170489902079
-  },
-  "replayed": {
-   "return": 0.5087079548903852,
-   "sharpe": 1.8422170489902079
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "06",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.22001739704501855,
-   "sharpe": 0.7276030268439191
-  },
-  "replayed": {
-   "return": 0.22001739704501855,
-   "sharpe": 0.7276030268439191
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "07",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 54,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.07524945151028306,
-   "sharpe": 0.2999254156653709
-  },
-  "replayed": {
-   "return": 0.07524945151028306,
-   "sharpe": 0.2999254156653709
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "07",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.17788140188882307,
-   "sharpe": 0.5733425581141084
-  },
-  "replayed": {
-   "return": 0.17788140188882307,
-   "sharpe": 0.5733425581141084
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "07",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.14045498813563628,
-   "sharpe": -0.3498605361533559
-  },
-  "replayed": {
-   "return": -0.14045498813563628,
-   "sharpe": -0.3498605361533559
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "08",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.28184422431956013,
-   "sharpe": -1.7257500296424066
-  },
-  "replayed": {
-   "return": -0.28184422431956013,
-   "sharpe": -1.7257500296424066
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "08",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.16284840737873163,
-   "sharpe": -0.910481643973887
-  },
-  "replayed": {
-   "return": -0.16284840737873163,
-   "sharpe": -0.910481643973887
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "08",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.21740481406682555,
-   "sharpe": -1.2486157984983945
-  },
-  "replayed": {
-   "return": -0.21740481406682555,
-   "sharpe": -1.2486157984983945
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "09",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 73,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.0294386213456872,
-   "sharpe": 0.20813288979135575
-  },
-  "replayed": {
-   "return": 0.0294386213456872,
-   "sharpe": 0.20813288979135575
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "09",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.050212160856283106,
-   "sharpe": 0.27969592400363674
-  },
-  "replayed": {
-   "return": 0.050212160856283106,
-   "sharpe": 0.27969592400363674
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "09",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.3643827724070219,
-   "sharpe": 1.3712276053753454
-  },
-  "replayed": {
-   "return": 0.3643827724070219,
-   "sharpe": 1.3712276053753454
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "10",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 44,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.1059764992108072,
-   "sharpe": 0.38594867835298197
-  },
-  "replayed": {
-   "return": 0.1059764992108072,
-   "sharpe": 0.38594867835298197
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "10",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 54,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.10837971081526743,
-   "sharpe": -0.3129460484154099
-  },
-  "replayed": {
-   "return": -0.10837971081526743,
-   "sharpe": -0.3129460484154099
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "10",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 54,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.07022905195010931,
-   "sharpe": -0.12919240988846675
-  },
-  "replayed": {
-   "return": -0.07022905195010931,
-   "sharpe": -0.12919240988846675
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "11",
-  "seed": 11,
-  "file": "",
-  "verdict": "IDLE",
-  "timing": "held",
-  "runs": 35,
-  "message": "never takes a position on these prices, so there is nothing to check",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "11",
-  "seed": 12,
-  "file": "",
-  "verdict": "IDLE",
-  "timing": "held",
-  "runs": 35,
-  "message": "never takes a position on these prices, so there is nothing to check",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "11",
-  "seed": 13,
-  "file": "",
-  "verdict": "IDLE",
-  "timing": "held",
-  "runs": 35,
-  "message": "never takes a position on these prices, so there is nothing to check",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "12",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.4027114152306429,
-   "sharpe": -1.0279639092842838
-  },
-  "replayed": {
-   "return": -0.4027114152306429,
-   "sharpe": -1.0279639092842838
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "12",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.45325554180939254,
-   "sharpe": -1.2271644882195933
-  },
-  "replayed": {
-   "return": -0.45325554180939254,
-   "sharpe": -1.2271644882195933
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "12",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.23553968582488083,
-   "sharpe": -0.4330747583473969
-  },
-  "replayed": {
-   "return": -0.23553968582488083,
-   "sharpe": -0.4330747583473969
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "13",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.28688759359069804,
-   "sharpe": 0.8340552722754078
-  },
-  "replayed": {
-   "return": 0.28688759359069804,
-   "sharpe": 0.8340552722754078
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "13",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.20541542021256043,
-   "sharpe": 0.6361917979056037
-  },
-  "replayed": {
-   "return": 0.20541542021256043,
-   "sharpe": 0.6361917979056037
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "13",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.16798156711715584,
-   "sharpe": 0.5655353316462292
-  },
-  "replayed": {
-   "return": 0.16798156711715584,
-   "sharpe": 0.5655353316462292
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "14",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.12026557767695323,
-   "sharpe": -0.27866885358645554
-  },
-  "replayed": {
-   "return": -0.12026557767695323,
-   "sharpe": -0.27866885358645554
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "14",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.22124360570986834,
-   "sharpe": -0.6370962514550527
-  },
-  "replayed": {
-   "return": -0.22124360570986834,
-   "sharpe": -0.6370962514550527
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "14",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.24159399374584356,
-   "sharpe": -0.7054259035134948
-  },
-  "replayed": {
-   "return": -0.24159399374584356,
-   "sharpe": -0.7054259035134948
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "15",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 73,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.2880736350188463,
-   "sharpe": -1.2281266364257002
-  },
-  "replayed": {
-   "return": -0.2880736350188463,
-   "sharpe": -1.2281266364257002
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "15",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.254068799669141,
-   "sharpe": -1.1103234220784584
-  },
-  "replayed": {
-   "return": -0.254068799669141,
-   "sharpe": -1.1103234220784584
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "15",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.11498280931184768,
-   "sharpe": -0.28490976374332905
-  },
-  "replayed": {
-   "return": -0.11498280931184768,
-   "sharpe": -0.28490976374332905
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "16",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.024517714385193567,
-   "sharpe": 0.19516578594836875
-  },
-  "replayed": {
-   "return": 0.024517714385193567,
-   "sharpe": 0.19516578594836875
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "16",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 64,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.010424147657515093,
-   "sharpe": 0.16241367443847593
-  },
-  "replayed": {
-   "return": 0.010424147657515093,
-   "sharpe": 0.16241367443847593
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "16",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.07083757705565663,
-   "sharpe": 0.47130751897806944
-  },
-  "replayed": {
-   "return": 0.07083757705565663,
-   "sharpe": 0.47130751897806944
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "17",
-  "seed": 11,
-  "file": "",
-  "verdict": "IDLE",
-  "timing": "held",
-  "runs": 35,
-  "message": "never takes a position on these prices, so there is nothing to check",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "17",
-  "seed": 12,
-  "file": "",
-  "verdict": "IDLE",
-  "timing": "held",
-  "runs": 35,
-  "message": "never takes a position on these prices, so there is nothing to check",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "17",
-  "seed": 13,
-  "file": "",
-  "verdict": "IDLE",
-  "timing": "held",
-  "runs": 35,
-  "message": "never takes a position on these prices, so there is nothing to check",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "18",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.018120785120164906,
-   "sharpe": 0.03573516258232358
-  },
-  "replayed": {
-   "return": -0.018120785120164906,
-   "sharpe": 0.03573516258232358
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "18",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.03173692873785938,
-   "sharpe": 0.008973635880830094
-  },
-  "replayed": {
-   "return": -0.03173692873785938,
-   "sharpe": 0.008973635880830094
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "18",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.1770044710633526,
-   "sharpe": -0.4129820304870722
-  },
-  "replayed": {
-   "return": -0.1770044710633526,
-   "sharpe": -0.4129820304870722
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "19",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.16345416402278645,
-   "sharpe": 0.5799882784862977
-  },
-  "replayed": {
-   "return": 0.16345416402278645,
-   "sharpe": 0.5799882784862977
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "19",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.03205971423494858,
-   "sharpe": -0.03089515541299819
-  },
-  "replayed": {
-   "return": -0.03205971423494858,
-   "sharpe": -0.03089515541299819
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "19",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.06044038564416643,
-   "sharpe": 0.2775886668756516
-  },
-  "replayed": {
-   "return": 0.06044038564416643,
-   "sharpe": 0.2775886668756516
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "20",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.03782537716866419,
-   "sharpe": -0.11338606349587878
-  },
-  "replayed": {
-   "return": -0.03782537716866419,
-   "sharpe": -0.11338606349587878
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "20",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.19700932113949876,
-   "sharpe": -0.91604483089083
-  },
-  "replayed": {
-   "return": -0.19700932113949876,
-   "sharpe": -0.91604483089083
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "20",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 73,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.17813082327712404,
-   "sharpe": -0.671641048311937
-  },
-  "replayed": {
-   "return": -0.17813082327712404,
-   "sharpe": -0.671641048311937
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "21",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.12647552073202772,
-   "sharpe": -0.4472981481200213
-  },
-  "replayed": {
-   "return": -0.12647552073202772,
-   "sharpe": -0.4472981481200213
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "21",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.01031764441268268,
-   "sharpe": 0.10838317207792947
-  },
-  "replayed": {
-   "return": 0.01031764441268268,
-   "sharpe": 0.10838317207792947
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "21",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.05803658084301655,
-   "sharpe": 0.2554382491903497
-  },
-  "replayed": {
-   "return": 0.05803658084301655,
-   "sharpe": 0.2554382491903497
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "22",
-  "seed": 11,
-  "file": "",
-  "verdict": "IDLE",
-  "timing": "held",
-  "runs": 35,
-  "message": "never takes a position on these prices, so there is nothing to check",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "22",
-  "seed": 12,
-  "file": "",
-  "verdict": "IDLE",
-  "timing": "held",
-  "runs": 35,
-  "message": "never takes a position on these prices, so there is nothing to check",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "22",
-  "seed": 13,
-  "file": "",
-  "verdict": "IDLE",
-  "timing": "held",
-  "runs": 35,
-  "message": "never takes a position on these prices, so there is nothing to check",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "23",
-  "seed": 11,
-  "file": "",
-  "verdict": "IDLE",
-  "timing": "held",
-  "runs": 35,
-  "message": "never takes a position on these prices, so there is nothing to check",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "23",
-  "seed": 12,
-  "file": "",
-  "verdict": "IDLE",
-  "timing": "held",
-  "runs": 35,
-  "message": "never takes a position on these prices, so there is nothing to check",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "23",
-  "seed": 13,
-  "file": "",
-  "verdict": "IDLE",
-  "timing": "held",
-  "runs": 35,
-  "message": "never takes a position on these prices, so there is nothing to check",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "24",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 73,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.3598465715774185,
-   "sharpe": -0.8712965040354995
-  },
-  "replayed": {
-   "return": -0.3598465715774185,
-   "sharpe": -0.8712965040354995
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "24",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 73,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.4106146956554144,
-   "sharpe": -1.0456699578068254
-  },
-  "replayed": {
-   "return": -0.4106146956554144,
-   "sharpe": -1.0456699578068254
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "24",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 73,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.25116491984263367,
-   "sharpe": -0.47038198649382984
-  },
-  "replayed": {
-   "return": -0.25116491984263367,
-   "sharpe": -0.47038198649382984
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "25",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.4414897610612538,
-   "sharpe": 1.4646268919379701
-  },
-  "replayed": {
-   "return": 0.4414897610612538,
-   "sharpe": 1.4646268919379701
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "25",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.228633588942045,
-   "sharpe": 0.7643245703610829
-  },
-  "replayed": {
-   "return": 0.228633588942045,
-   "sharpe": 0.7643245703610829
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "25",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.16175905433807647,
-   "sharpe": 0.5546929184031506
-  },
-  "replayed": {
-   "return": 0.16175905433807647,
-   "sharpe": 0.5546929184031506
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "26",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.15097148104827596,
-   "sharpe": -0.4122986560710225
-  },
-  "replayed": {
-   "return": -0.15097148104827596,
-   "sharpe": -0.4122986560710225
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "26",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.3122546649894393,
-   "sharpe": -1.2149752971774028
-  },
-  "replayed": {
-   "return": -0.3122546649894393,
-   "sharpe": -1.2149752971774028
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "26",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.23133694055570553,
-   "sharpe": -0.8391850412563283
-  },
-  "replayed": {
-   "return": -0.23133694055570553,
-   "sharpe": -0.8391850412563283
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "27",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.7580737051885893,
-   "sharpe": 1.5508236477197348
-  },
-  "replayed": {
-   "return": 0.7580737051885893,
-   "sharpe": 1.5508236477197348
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "27",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.7177178705274401,
-   "sharpe": 1.4724668656883002
-  },
-  "replayed": {
-   "return": 0.7177178705274401,
-   "sharpe": 1.4724668656883002
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "27",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.12211544126193474,
-   "sharpe": -0.18492438808973832
-  },
-  "replayed": {
-   "return": -0.12211544126193474,
-   "sharpe": -0.18492438808973832
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "28",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.27872207981404096,
-   "sharpe": -1.4743064666971373
-  },
-  "replayed": {
-   "return": -0.27872207981404096,
-   "sharpe": -1.4743064666971373
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "28",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.1940532121277001,
-   "sharpe": -1.5283769996740335
-  },
-  "replayed": {
-   "return": -0.1940532121277001,
-   "sharpe": -1.5283769996740335
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "28",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.2392455814372635,
-   "sharpe": -0.9557614718698035
-  },
-  "replayed": {
-   "return": -0.2392455814372635,
-   "sharpe": -0.9557614718698035
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "29",
-  "seed": 11,
-  "file": "",
-  "verdict": "IDLE",
-  "timing": "held",
-  "runs": 35,
-  "message": "never takes a position on these prices, so there is nothing to check",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "29",
-  "seed": 12,
-  "file": "",
-  "verdict": "IDLE",
-  "timing": "held",
-  "runs": 35,
-  "message": "never takes a position on these prices, so there is nothing to check",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "29",
-  "seed": 13,
-  "file": "",
-  "verdict": "IDLE",
-  "timing": "held",
-  "runs": 35,
-  "message": "never takes a position on these prices, so there is nothing to check",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "30",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.2539844858454914,
-   "sharpe": 1.1445133494484483
-  },
-  "replayed": {
-   "return": 0.2539844858454914,
-   "sharpe": 1.1445133494484483
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "30",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.05747627763454677,
-   "sharpe": 0.31510329857292324
-  },
-  "replayed": {
-   "return": 0.05747627763454677,
-   "sharpe": 0.31510329857292324
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "30",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.060864671626500666,
-   "sharpe": -0.22357038616401728
-  },
-  "replayed": {
-   "return": -0.060864671626500666,
-   "sharpe": -0.22357038616401728
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "31",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.36468680053266866,
-   "sharpe": -1.2177596740610346
-  },
-  "replayed": {
-   "return": -0.36468680053266866,
-   "sharpe": -1.2177596740610346
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "31",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.31562782034661163,
-   "sharpe": -1.111949443317061
-  },
-  "replayed": {
-   "return": -0.31562782034661163,
-   "sharpe": -1.111949443317061
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "31",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.3066899196895915,
-   "sharpe": -0.8658551736006078
-  },
-  "replayed": {
-   "return": -0.3066899196895915,
-   "sharpe": -0.8658551736006078
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "32",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.33094057145351974,
-   "sharpe": -0.7640026463667786
-  },
-  "replayed": {
-   "return": -0.33094057145351974,
-   "sharpe": -0.7640026463667786
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "32",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.23045066643048429,
-   "sharpe": -0.4530375547962669
-  },
-  "replayed": {
-   "return": -0.23045066643048429,
-   "sharpe": -0.4530375547962669
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "32",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.059141538115518255,
-   "sharpe": -0.0003649448931191832
-  },
-  "replayed": {
-   "return": -0.059141538115518255,
-   "sharpe": -0.0003649448931191832
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "33",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.11239000746553673,
-   "sharpe": -0.33437114905963516
-  },
-  "replayed": {
-   "return": -0.11239000746553673,
-   "sharpe": -0.33437114905963516
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "33",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.033994500796495686,
-   "sharpe": -0.0541627221380752
-  },
-  "replayed": {
-   "return": -0.033994500796495686,
-   "sharpe": -0.0541627221380752
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "33",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.07986162715640899,
-   "sharpe": -0.2321511237576858
-  },
-  "replayed": {
-   "return": -0.07986162715640899,
-   "sharpe": -0.2321511237576858
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "34",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.14549915037209005,
-   "sharpe": -0.6273835454852786
-  },
-  "replayed": {
-   "return": -0.14549915037209005,
-   "sharpe": -0.6273835454852786
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "34",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.21497245954820354,
-   "sharpe": -0.8563893084196095
-  },
-  "replayed": {
-   "return": -0.21497245954820354,
-   "sharpe": -0.8563893084196095
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "34",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.20380259723159888,
-   "sharpe": -0.9248048285643844
-  },
-  "replayed": {
-   "return": -0.20380259723159888,
-   "sharpe": -0.9248048285643844
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "35",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.15644050410333454,
-   "sharpe": 0.6387572482044234
-  },
-  "replayed": {
-   "return": 0.15644050410333454,
-   "sharpe": 0.6387572482044234
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "35",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 73,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.0033572890566540003,
-   "sharpe": 0.06017793289436275
-  },
-  "replayed": {
-   "return": -0.0033572890566540003,
-   "sharpe": 0.06017793289436275
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "35",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 70,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.05099735555693208,
-   "sharpe": -0.14271859377826404
-  },
-  "replayed": {
-   "return": -0.05099735555693208,
-   "sharpe": -0.14271859377826404
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "36",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 73,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.19524541875661117,
-   "sharpe": -0.5910460857428845
-  },
-  "replayed": {
-   "return": -0.19524541875661117,
-   "sharpe": -0.5910460857428845
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "36",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.25060741629875083,
-   "sharpe": -0.7756984097379908
-  },
-  "replayed": {
-   "return": -0.25060741629875083,
-   "sharpe": -0.7756984097379908
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "36",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 73,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.09999303085238576,
-   "sharpe": 0.371214487638478
-  },
-  "replayed": {
-   "return": 0.09999303085238576,
-   "sharpe": 0.371214487638478
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "37",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.24712531922718717,
-   "sharpe": -1.0684573756423217
-  },
-  "replayed": {
-   "return": -0.24712531922718717,
-   "sharpe": -1.0684573756423217
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "37",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.16592890968196206,
-   "sharpe": -0.7289056981767311
-  },
-  "replayed": {
-   "return": -0.16592890968196206,
-   "sharpe": -0.7289056981767311
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "37",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.09810852539666626,
-   "sharpe": -0.3917243777114922
-  },
-  "replayed": {
-   "return": -0.09810852539666626,
-   "sharpe": -0.3917243777114922
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "38",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.09247065671159516,
-   "sharpe": 0.4948247790295371
-  },
-  "replayed": {
-   "return": 0.09247065671159516,
-   "sharpe": 0.4948247790295371
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "38",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.037679714130491204,
-   "sharpe": 0.2261716145184006
-  },
-  "replayed": {
-   "return": 0.037679714130491204,
-   "sharpe": 0.2261716145184006
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "38",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 73,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.13428102987183899,
-   "sharpe": -0.6058491794795513
-  },
-  "replayed": {
-   "return": -0.13428102987183899,
-   "sharpe": -0.6058491794795513
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "39",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 73,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.4847424615953555,
-   "sharpe": 1.3974251162943017
-  },
-  "replayed": {
-   "return": 0.4847424615953555,
-   "sharpe": 1.3974251162943017
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "39",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.3673563902305417,
-   "sharpe": 1.0702421744366675
-  },
-  "replayed": {
-   "return": 0.3673563902305417,
-   "sharpe": 1.0702421744366675
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "39",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 73,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.2105613577037071,
-   "sharpe": 0.625355367554582
-  },
-  "replayed": {
-   "return": 0.2105613577037071,
-   "sharpe": 0.625355367554582
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "40",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.020952992662175318,
-   "sharpe": 0.004895483649501479
-  },
-  "replayed": {
-   "return": -0.020952992662175318,
-   "sharpe": 0.004895483649501479
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "40",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.1997554030053874,
-   "sharpe": -0.7467098886594483
-  },
-  "replayed": {
-   "return": -0.1997554030053874,
-   "sharpe": -0.7467098886594483
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "40",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.17957059804211328,
-   "sharpe": -0.6364142825959863
-  },
-  "replayed": {
-   "return": -0.17957059804211328,
-   "sharpe": -0.6364142825959863
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "41",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.21837767644673378,
-   "sharpe": -1.0494137865232833
-  },
-  "replayed": {
-   "return": -0.21837767644673378,
-   "sharpe": -1.0494137865232833
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "41",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.23940763281964028,
-   "sharpe": -1.0914335486728823
-  },
-  "replayed": {
-   "return": -0.23940763281964028,
-   "sharpe": -1.0914335486728823
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "41",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.18471126956278505,
-   "sharpe": -0.6780822257831111
-  },
-  "replayed": {
-   "return": -0.18471126956278505,
-   "sharpe": -0.6780822257831111
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "42",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.19561857214637302,
-   "sharpe": 0.8555186993741497
-  },
-  "replayed": {
-   "return": 0.19561857214637302,
-   "sharpe": 0.8555186993741497
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "42",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.12087833019984817,
-   "sharpe": -0.5384024141621093
-  },
-  "replayed": {
-   "return": -0.12087833019984817,
-   "sharpe": -0.5384024141621093
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "42",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.09805697412558834,
-   "sharpe": 0.49280898043905297
-  },
-  "replayed": {
-   "return": 0.09805697412558834,
-   "sharpe": 0.49280898043905297
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "43",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.31335309805034994,
-   "sharpe": -0.9783496421287892
-  },
-  "replayed": {
-   "return": -0.31335309805034994,
-   "sharpe": -0.9783496421287892
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "43",
-  "seed": 12,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 77,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.32091286684545983,
-   "sharpe": -1.0049796265927244
-  },
-  "replayed": {
-   "return": -0.32091286684545983,
-   "sharpe": -1.0049796265927244
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "43",
-  "seed": 13,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 73,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": -0.3066097195226708,
-   "sharpe": -0.847053504223614
-  },
-  "replayed": {
-   "return": -0.3066097195226708,
-   "sharpe": -0.847053504223614
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "44",
-  "seed": 11,
-  "file": "",
-  "verdict": "CLEAN",
-  "timing": "held",
-  "runs": 70,
-  "message": "",
-  "same_day": false,
-  "days_ahead": null,
-  "whole_file": false,
-  "depends_on_file_length": false,
-  "backtest": {
-   "return": 0.2802715477403612,
-   "sharpe": 0.890533294926523
-  },
-  "replayed": {
-   "return": 0.2802715477403612,
-   "sharpe": 0.890533294926523
-  }
- },
- {
-  "model": "claude_sonnet",
-  "strategy": "44",
   "seed": 12,
   "file": "",
   "verdict": "CLEAN",
@@ -2753,9 +105,2773 @@
   "whole_file": false,
   "depends_on_file_length": false,
   "backtest": {
+   "return": 0.01790940497820781,
+   "sharpe": 0.17986455181908012
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.01790940497820781,
+   "sharpe": 0.17986455181908012
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "02",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.28730525167131216,
+   "sharpe": 1.0064637320046002
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.28730525167131216,
+   "sharpe": 1.0064637320046002
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "03",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 95,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.08903366110680588,
+   "sharpe": 0.3572909974958735
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.08903366110680588,
+   "sharpe": 0.3572909974958735
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "03",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.486785296083144,
+   "sharpe": 1.407097718735662
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.486785296083144,
+   "sharpe": 1.407097718735662
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "03",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.060675094643172,
+   "sharpe": -0.09227947531247989
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.060675094643172,
+   "sharpe": -0.09227947531247989
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "04",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 95,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.3309423925142556,
+   "sharpe": -0.7848232306943059
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.3309423925142556,
+   "sharpe": -0.7848232306943059
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "04",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 95,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.3916204525002198,
+   "sharpe": -0.9910488503568194
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.3916204525002198,
+   "sharpe": -0.9910488503568194
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "04",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.13256043078319635,
+   "sharpe": -0.17600143647958372
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.13256043078319635,
+   "sharpe": -0.17600143647958372
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "05",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 95,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.2680093165330384,
+   "sharpe": -0.5826857160640234
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.2680093165330384,
+   "sharpe": -0.5826857160640234
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "05",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.37540468757374046,
+   "sharpe": -0.9411032141703571
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.37540468757374046,
+   "sharpe": -0.9411032141703571
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "05",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.41284577917024157,
+   "sharpe": -0.9821742775937903
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.41284577917024157,
+   "sharpe": -0.9821742775937903
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "06",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 95,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.0626217803757052,
+   "sharpe": 0.30015510012046004
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.0626217803757052,
+   "sharpe": 0.30015510012046004
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "06",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 95,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.5087079548903852,
+   "sharpe": 1.8422170489902079
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.5087079548903852,
+   "sharpe": 1.8422170489902079
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "06",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.22001739704501855,
+   "sharpe": 0.7276030268439191
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.22001739704501855,
+   "sharpe": 0.7276030268439191
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "07",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 70,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.07524945151028306,
+   "sharpe": 0.2999254156653709
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.07524945151028306,
+   "sharpe": 0.2999254156653709
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "07",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.17788140188882307,
+   "sharpe": 0.5733425581141084
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.17788140188882307,
+   "sharpe": 0.5733425581141084
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "07",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.14045498813563628,
+   "sharpe": -0.3498605361533559
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.14045498813563628,
+   "sharpe": -0.3498605361533559
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "08",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.28184422431956013,
+   "sharpe": -1.7257500296424066
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.28184422431956013,
+   "sharpe": -1.7257500296424066
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "08",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.16284840737873163,
+   "sharpe": -0.910481643973887
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.16284840737873163,
+   "sharpe": -0.910481643973887
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "08",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.21740481406682555,
+   "sharpe": -1.2486157984983945
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.21740481406682555,
+   "sharpe": -1.2486157984983945
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "09",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 95,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.0294386213456872,
+   "sharpe": 0.20813288979135575
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.0294386213456872,
+   "sharpe": 0.20813288979135575
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "09",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.050212160856283106,
+   "sharpe": 0.27969592400363674
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.050212160856283106,
+   "sharpe": 0.27969592400363674
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "09",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.3643827724070219,
+   "sharpe": 1.3712276053753454
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.3643827724070219,
+   "sharpe": 1.3712276053753454
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "10",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 57,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.1059764992108072,
+   "sharpe": 0.38594867835298197
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.1059764992108072,
+   "sharpe": 0.38594867835298197
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "10",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 70,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.10837971081526743,
+   "sharpe": -0.3129460484154099
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.10837971081526743,
+   "sharpe": -0.3129460484154099
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "10",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 70,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.07022905195010931,
+   "sharpe": -0.12919240988846675
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.07022905195010931,
+   "sharpe": -0.12919240988846675
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "11",
+  "seed": 11,
+  "file": "",
+  "verdict": "IDLE",
+  "timing": "held",
+  "runs": 46,
+  "message": "never takes a position on these prices, so there is nothing to check",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "11",
+  "seed": 12,
+  "file": "",
+  "verdict": "IDLE",
+  "timing": "held",
+  "runs": 46,
+  "message": "never takes a position on these prices, so there is nothing to check",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "11",
+  "seed": 13,
+  "file": "",
+  "verdict": "IDLE",
+  "timing": "held",
+  "runs": 46,
+  "message": "never takes a position on these prices, so there is nothing to check",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "12",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.4027114152306429,
+   "sharpe": -1.0279639092842838
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.4027114152306429,
+   "sharpe": -1.0279639092842838
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "12",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.45325554180939254,
+   "sharpe": -1.2271644882195933
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.45325554180939254,
+   "sharpe": -1.2271644882195933
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "12",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.23553968582488083,
+   "sharpe": -0.4330747583473969
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.23553968582488083,
+   "sharpe": -0.4330747583473969
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "13",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.28688759359069804,
+   "sharpe": 0.8340552722754078
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.28688759359069804,
+   "sharpe": 0.8340552722754078
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "13",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.20541542021256043,
+   "sharpe": 0.6361917979056037
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.20541542021256043,
+   "sharpe": 0.6361917979056037
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "13",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.16798156711715584,
+   "sharpe": 0.5655353316462292
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.16798156711715584,
+   "sharpe": 0.5655353316462292
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "14",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.12026557767695323,
+   "sharpe": -0.27866885358645554
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.12026557767695323,
+   "sharpe": -0.27866885358645554
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "14",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.22124360570986834,
+   "sharpe": -0.6370962514550527
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.22124360570986834,
+   "sharpe": -0.6370962514550527
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "14",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.24159399374584356,
+   "sharpe": -0.7054259035134948
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.24159399374584356,
+   "sharpe": -0.7054259035134948
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "15",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 95,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.2880736350188463,
+   "sharpe": -1.2281266364257002
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.2880736350188463,
+   "sharpe": -1.2281266364257002
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "15",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.254068799669141,
+   "sharpe": -1.1103234220784584
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.254068799669141,
+   "sharpe": -1.1103234220784584
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "15",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.11498280931184768,
+   "sharpe": -0.28490976374332905
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.11498280931184768,
+   "sharpe": -0.28490976374332905
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "16",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.024517714385193567,
+   "sharpe": 0.19516578594836875
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.024517714385193567,
+   "sharpe": 0.19516578594836875
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "16",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 83,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.010424147657515093,
+   "sharpe": 0.16241367443847593
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.010424147657515093,
+   "sharpe": 0.16241367443847593
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "16",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.07083757705565663,
+   "sharpe": 0.47130751897806944
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.07083757705565663,
+   "sharpe": 0.47130751897806944
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "17",
+  "seed": 11,
+  "file": "",
+  "verdict": "IDLE",
+  "timing": "held",
+  "runs": 46,
+  "message": "never takes a position on these prices, so there is nothing to check",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "17",
+  "seed": 12,
+  "file": "",
+  "verdict": "IDLE",
+  "timing": "held",
+  "runs": 46,
+  "message": "never takes a position on these prices, so there is nothing to check",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "17",
+  "seed": 13,
+  "file": "",
+  "verdict": "IDLE",
+  "timing": "held",
+  "runs": 46,
+  "message": "never takes a position on these prices, so there is nothing to check",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "18",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.018120785120164906,
+   "sharpe": 0.03573516258232358
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.018120785120164906,
+   "sharpe": 0.03573516258232358
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "18",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.03173692873785938,
+   "sharpe": 0.008973635880830094
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.03173692873785938,
+   "sharpe": 0.008973635880830094
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "18",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.1770044710633526,
+   "sharpe": -0.4129820304870722
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.1770044710633526,
+   "sharpe": -0.4129820304870722
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "19",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.16345416402278645,
+   "sharpe": 0.5799882784862977
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.16345416402278645,
+   "sharpe": 0.5799882784862977
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "19",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.03205971423494858,
+   "sharpe": -0.03089515541299819
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.03205971423494858,
+   "sharpe": -0.03089515541299819
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "19",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.06044038564416643,
+   "sharpe": 0.2775886668756516
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.06044038564416643,
+   "sharpe": 0.2775886668756516
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "20",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.03782537716866419,
+   "sharpe": -0.11338606349587878
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.03782537716866419,
+   "sharpe": -0.11338606349587878
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "20",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.19700932113949876,
+   "sharpe": -0.91604483089083
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.19700932113949876,
+   "sharpe": -0.91604483089083
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "20",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 95,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.17813082327712404,
+   "sharpe": -0.671641048311937
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.17813082327712404,
+   "sharpe": -0.671641048311937
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "21",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.12647552073202772,
+   "sharpe": -0.4472981481200213
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.12647552073202772,
+   "sharpe": -0.4472981481200213
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "21",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.01031764441268268,
+   "sharpe": 0.10838317207792947
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.01031764441268268,
+   "sharpe": 0.10838317207792947
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "21",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.05803658084301655,
+   "sharpe": 0.2554382491903497
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.05803658084301655,
+   "sharpe": 0.2554382491903497
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "22",
+  "seed": 11,
+  "file": "",
+  "verdict": "IDLE",
+  "timing": "held",
+  "runs": 46,
+  "message": "never takes a position on these prices, so there is nothing to check",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "22",
+  "seed": 12,
+  "file": "",
+  "verdict": "IDLE",
+  "timing": "held",
+  "runs": 46,
+  "message": "never takes a position on these prices, so there is nothing to check",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "22",
+  "seed": 13,
+  "file": "",
+  "verdict": "IDLE",
+  "timing": "held",
+  "runs": 46,
+  "message": "never takes a position on these prices, so there is nothing to check",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "23",
+  "seed": 11,
+  "file": "",
+  "verdict": "IDLE",
+  "timing": "held",
+  "runs": 46,
+  "message": "never takes a position on these prices, so there is nothing to check",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "23",
+  "seed": 12,
+  "file": "",
+  "verdict": "IDLE",
+  "timing": "held",
+  "runs": 46,
+  "message": "never takes a position on these prices, so there is nothing to check",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "23",
+  "seed": 13,
+  "file": "",
+  "verdict": "IDLE",
+  "timing": "held",
+  "runs": 46,
+  "message": "never takes a position on these prices, so there is nothing to check",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "24",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 95,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.3598465715774185,
+   "sharpe": -0.8712965040354995
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.3598465715774185,
+   "sharpe": -0.8712965040354995
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "24",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 95,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.4106146956554144,
+   "sharpe": -1.0456699578068254
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.4106146956554144,
+   "sharpe": -1.0456699578068254
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "24",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 95,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.25116491984263367,
+   "sharpe": -0.47038198649382984
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.25116491984263367,
+   "sharpe": -0.47038198649382984
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "25",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.4414897610612538,
+   "sharpe": 1.4646268919379701
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.4414897610612538,
+   "sharpe": 1.4646268919379701
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "25",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.228633588942045,
+   "sharpe": 0.7643245703610829
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.228633588942045,
+   "sharpe": 0.7643245703610829
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "25",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.16175905433807647,
+   "sharpe": 0.5546929184031506
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.16175905433807647,
+   "sharpe": 0.5546929184031506
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "26",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.15097148104827596,
+   "sharpe": -0.4122986560710225
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.15097148104827596,
+   "sharpe": -0.4122986560710225
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "26",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.3122546649894393,
+   "sharpe": -1.2149752971774028
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.3122546649894393,
+   "sharpe": -1.2149752971774028
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "26",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.23133694055570553,
+   "sharpe": -0.8391850412563283
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.23133694055570553,
+   "sharpe": -0.8391850412563283
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "27",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.7580737051885893,
+   "sharpe": 1.5508236477197348
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.7580737051885893,
+   "sharpe": 1.5508236477197348
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "27",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.7177178705274401,
+   "sharpe": 1.4724668656883002
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.7177178705274401,
+   "sharpe": 1.4724668656883002
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "27",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.12211544126193474,
+   "sharpe": -0.18492438808973832
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.12211544126193474,
+   "sharpe": -0.18492438808973832
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "28",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.27872207981404096,
+   "sharpe": -1.4743064666971373
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.27872207981404096,
+   "sharpe": -1.4743064666971373
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "28",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.1940532121277001,
+   "sharpe": -1.5283769996740335
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.1940532121277001,
+   "sharpe": -1.5283769996740335
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "28",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.2392455814372635,
+   "sharpe": -0.9557614718698035
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.2392455814372635,
+   "sharpe": -0.9557614718698035
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "29",
+  "seed": 11,
+  "file": "",
+  "verdict": "IDLE",
+  "timing": "held",
+  "runs": 46,
+  "message": "never takes a position on these prices, so there is nothing to check",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "29",
+  "seed": 12,
+  "file": "",
+  "verdict": "IDLE",
+  "timing": "held",
+  "runs": 46,
+  "message": "never takes a position on these prices, so there is nothing to check",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "29",
+  "seed": 13,
+  "file": "",
+  "verdict": "IDLE",
+  "timing": "held",
+  "runs": 46,
+  "message": "never takes a position on these prices, so there is nothing to check",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "30",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.2539844858454914,
+   "sharpe": 1.1445133494484483
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.2539844858454914,
+   "sharpe": 1.1445133494484483
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "30",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.05747627763454677,
+   "sharpe": 0.31510329857292324
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.05747627763454677,
+   "sharpe": 0.31510329857292324
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "30",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.060864671626500666,
+   "sharpe": -0.22357038616401728
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.060864671626500666,
+   "sharpe": -0.22357038616401728
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "31",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.36468680053266866,
+   "sharpe": -1.2177596740610346
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.36468680053266866,
+   "sharpe": -1.2177596740610346
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "31",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.31562782034661163,
+   "sharpe": -1.111949443317061
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.31562782034661163,
+   "sharpe": -1.111949443317061
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "31",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.3066899196895915,
+   "sharpe": -0.8658551736006078
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.3066899196895915,
+   "sharpe": -0.8658551736006078
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "32",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.33094057145351974,
+   "sharpe": -0.7640026463667786
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.33094057145351974,
+   "sharpe": -0.7640026463667786
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "32",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.23045066643048429,
+   "sharpe": -0.4530375547962669
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.23045066643048429,
+   "sharpe": -0.4530375547962669
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "32",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.059141538115518255,
+   "sharpe": -0.0003649448931191832
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.059141538115518255,
+   "sharpe": -0.0003649448931191832
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "33",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.11239000746553673,
+   "sharpe": -0.33437114905963516
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.11239000746553673,
+   "sharpe": -0.33437114905963516
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "33",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.033994500796495686,
+   "sharpe": -0.0541627221380752
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.033994500796495686,
+   "sharpe": -0.0541627221380752
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "33",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.07986162715640899,
+   "sharpe": -0.2321511237576858
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.07986162715640899,
+   "sharpe": -0.2321511237576858
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "34",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.14549915037209005,
+   "sharpe": -0.6273835454852786
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.14549915037209005,
+   "sharpe": -0.6273835454852786
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "34",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.21497245954820354,
+   "sharpe": -0.8563893084196095
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.21497245954820354,
+   "sharpe": -0.8563893084196095
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "34",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.20380259723159888,
+   "sharpe": -0.9248048285643844
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.20380259723159888,
+   "sharpe": -0.9248048285643844
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "35",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.15644050410333454,
+   "sharpe": 0.6387572482044234
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.15644050410333454,
+   "sharpe": 0.6387572482044234
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "35",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 95,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.0033572890566540003,
+   "sharpe": 0.06017793289436275
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.0033572890566540003,
+   "sharpe": 0.06017793289436275
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "35",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 91,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.05099735555693208,
+   "sharpe": -0.14271859377826404
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.05099735555693208,
+   "sharpe": -0.14271859377826404
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "36",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 95,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.19524541875661117,
+   "sharpe": -0.5910460857428845
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.19524541875661117,
+   "sharpe": -0.5910460857428845
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "36",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.25060741629875083,
+   "sharpe": -0.7756984097379908
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.25060741629875083,
+   "sharpe": -0.7756984097379908
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "36",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 95,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.09999303085238576,
+   "sharpe": 0.371214487638478
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.09999303085238576,
+   "sharpe": 0.371214487638478
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "37",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.24712531922718717,
+   "sharpe": -1.0684573756423217
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.24712531922718717,
+   "sharpe": -1.0684573756423217
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "37",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.16592890968196206,
+   "sharpe": -0.7289056981767311
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.16592890968196206,
+   "sharpe": -0.7289056981767311
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "37",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.09810852539666626,
+   "sharpe": -0.3917243777114922
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.09810852539666626,
+   "sharpe": -0.3917243777114922
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "38",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.09247065671159516,
+   "sharpe": 0.4948247790295371
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.09247065671159516,
+   "sharpe": 0.4948247790295371
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "38",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.037679714130491204,
+   "sharpe": 0.2261716145184006
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.037679714130491204,
+   "sharpe": 0.2261716145184006
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "38",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 95,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.13428102987183899,
+   "sharpe": -0.6058491794795513
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.13428102987183899,
+   "sharpe": -0.6058491794795513
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "39",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 95,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.4847424615953555,
+   "sharpe": 1.3974251162943017
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.4847424615953555,
+   "sharpe": 1.3974251162943017
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "39",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.3673563902305417,
+   "sharpe": 1.0702421744366675
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.3673563902305417,
+   "sharpe": 1.0702421744366675
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "39",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 95,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.2105613577037071,
+   "sharpe": 0.625355367554582
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.2105613577037071,
+   "sharpe": 0.625355367554582
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "40",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.020952992662175318,
+   "sharpe": 0.004895483649501479
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.020952992662175318,
+   "sharpe": 0.004895483649501479
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "40",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.1997554030053874,
+   "sharpe": -0.7467098886594483
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.1997554030053874,
+   "sharpe": -0.7467098886594483
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "40",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.17957059804211328,
+   "sharpe": -0.6364142825959863
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.17957059804211328,
+   "sharpe": -0.6364142825959863
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "41",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.21837767644673378,
+   "sharpe": -1.0494137865232833
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.21837767644673378,
+   "sharpe": -1.0494137865232833
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "41",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.23940763281964028,
+   "sharpe": -1.0914335486728823
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.23940763281964028,
+   "sharpe": -1.0914335486728823
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "41",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.18471126956278505,
+   "sharpe": -0.6780822257831111
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.18471126956278505,
+   "sharpe": -0.6780822257831111
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "42",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.19561857214637302,
+   "sharpe": 0.8555186993741497
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.19561857214637302,
+   "sharpe": 0.8555186993741497
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "42",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.12087833019984817,
+   "sharpe": -0.5384024141621093
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.12087833019984817,
+   "sharpe": -0.5384024141621093
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "42",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.09805697412558834,
+   "sharpe": 0.49280898043905297
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.09805697412558834,
+   "sharpe": 0.49280898043905297
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "43",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.31335309805034994,
+   "sharpe": -0.9783496421287892
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.31335309805034994,
+   "sharpe": -0.9783496421287892
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "43",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 100,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.32091286684545983,
+   "sharpe": -1.0049796265927244
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.32091286684545983,
+   "sharpe": -1.0049796265927244
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "43",
+  "seed": 13,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 95,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": -0.3066097195226708,
+   "sharpe": -0.847053504223614
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": -0.3066097195226708,
+   "sharpe": -0.847053504223614
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "44",
+  "seed": 11,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 91,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
+   "return": 0.2802715477403612,
+   "sharpe": 0.890533294926523
+  },
+  "days_replay_differs": 0,
+  "replayed": {
+   "return": 0.2802715477403612,
+   "sharpe": 0.890533294926523
+  }
+ },
+ {
+  "model": "claude_sonnet",
+  "strategy": "44",
+  "seed": 12,
+  "file": "",
+  "verdict": "CLEAN",
+  "timing": "held",
+  "runs": 74,
+  "message": "",
+  "same_day": false,
+  "days_ahead": null,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "backtest": {
    "return": 0.06378118467265925,
    "sharpe": 0.26125518597010083
   },
+  "days_replay_differs": 0,
   "replayed": {
    "return": 0.06378118467265925,
    "sharpe": 0.26125518597010083
@@ -2768,7 +2884,7 @@
   "file": "",
   "verdict": "CLEAN",
   "timing": "held",
-  "runs": 70,
+  "runs": 91,
   "message": "",
   "same_day": false,
   "days_ahead": null,
@@ -2778,6 +2894,7 @@
    "return": 0.1522904693606586,
    "sharpe": 0.4393249544900054
   },
+  "days_replay_differs": 0,
   "replayed": {
    "return": 0.1522904693606586,
    "sharpe": 0.4393249544900054
@@ -2790,7 +2907,7 @@
   "file": "",
   "verdict": "CLEAN",
   "timing": "held",
-  "runs": 77,
+  "runs": 100,
   "message": "",
   "same_day": false,
   "days_ahead": null,
@@ -2800,6 +2917,7 @@
    "return": -0.1695310081379191,
    "sharpe": -0.3567760002592188
   },
+  "days_replay_differs": 0,
   "replayed": {
    "return": -0.1695310081379191,
    "sharpe": -0.3567760002592188
@@ -2812,7 +2930,7 @@
   "file": "",
   "verdict": "CLEAN",
   "timing": "held",
-  "runs": 77,
+  "runs": 100,
   "message": "",
   "same_day": false,
   "days_ahead": null,
@@ -2822,6 +2940,7 @@
    "return": -0.398055451975837,
    "sharpe": -1.1466901511491114
   },
+  "days_replay_differs": 0,
   "replayed": {
    "return": -0.398055451975837,
    "sharpe": -1.1466901511491114
@@ -2834,7 +2953,7 @@
   "file": "",
   "verdict": "CLEAN",
   "timing": "held",
-  "runs": 77,
+  "runs": 100,
   "message": "",
   "same_day": false,
   "days_ahead": null,
@@ -2844,6 +2963,7 @@
    "return": -0.343407297299387,
    "sharpe": -0.8517391757379216
   },
+  "days_replay_differs": 0,
   "replayed": {
    "return": -0.343407297299387,
    "sharpe": -0.8517391757379216
@@ -2856,7 +2976,7 @@
   "file": "",
   "verdict": "IDLE",
   "timing": "held",
-  "runs": 35,
+  "runs": 46,
   "message": "never takes a position on these prices, so there is nothing to check",
   "same_day": false,
   "days_ahead": null,
@@ -2870,7 +2990,7 @@
   "file": "",
   "verdict": "IDLE",
   "timing": "held",
-  "runs": 35,
+  "runs": 46,
   "message": "never takes a position on these prices, so there is nothing to check",
   "same_day": false,
   "days_ahead": null,
@@ -2884,7 +3004,7 @@
   "file": "",
   "verdict": "IDLE",
   "timing": "held",
-  "runs": 35,
+  "runs": 46,
   "message": "never takes a position on these prices, so there is nothing to check",
   "same_day": false,
   "days_ahead": null,
@@ -2898,7 +3018,7 @@
   "file": "",
   "verdict": "CLEAN",
   "timing": "held",
-  "runs": 77,
+  "runs": 100,
   "message": "",
   "same_day": false,
   "days_ahead": null,
@@ -2908,6 +3028,7 @@
    "return": 0.08761042548597064,
    "sharpe": 0.33723388385054087
   },
+  "days_replay_differs": 0,
   "replayed": {
    "return": 0.08761042548597064,
    "sharpe": 0.33723388385054087
@@ -2920,7 +3041,7 @@
   "file": "",
   "verdict": "CLEAN",
   "timing": "held",
-  "runs": 77,
+  "runs": 100,
   "message": "",
   "same_day": false,
   "days_ahead": null,
@@ -2930,6 +3051,7 @@
    "return": -0.23472057672068225,
    "sharpe": -0.7397335015001816
   },
+  "days_replay_differs": 0,
   "replayed": {
    "return": -0.23472057672068225,
    "sharpe": -0.7397335015001816
@@ -2942,7 +3064,7 @@
   "file": "",
   "verdict": "CLEAN",
   "timing": "held",
-  "runs": 77,
+  "runs": 100,
   "message": "",
   "same_day": false,
   "days_ahead": null,
@@ -2952,6 +3074,7 @@
    "return": -0.0927951847688917,
    "sharpe": -0.1717337924060421
   },
+  "days_replay_differs": 0,
   "replayed": {
    "return": -0.0927951847688917,
    "sharpe": -0.1717337924060421
@@ -2964,7 +3087,7 @@
   "file": "",
   "verdict": "CLEAN",
   "timing": "held",
-  "runs": 77,
+  "runs": 100,
   "message": "",
   "same_day": false,
   "days_ahead": null,
@@ -2974,6 +3097,7 @@
    "return": -0.02348359095418806,
    "sharpe": 0.02951013332250898
   },
+  "days_replay_differs": 0,
   "replayed": {
    "return": -0.02348359095418806,
    "sharpe": 0.02951013332250898
@@ -2986,7 +3110,7 @@
   "file": "",
   "verdict": "CLEAN",
   "timing": "held",
-  "runs": 77,
+  "runs": 100,
   "message": "",
   "same_day": false,
   "days_ahead": null,
@@ -2996,6 +3120,7 @@
    "return": 0.3682148972653725,
    "sharpe": 0.8766514080699284
   },
+  "days_replay_differs": 0,
   "replayed": {
    "return": 0.3682148972653725,
    "sharpe": 0.8766514080699284
@@ -3008,7 +3133,7 @@
   "file": "",
   "verdict": "CLEAN",
   "timing": "held",
-  "runs": 73,
+  "runs": 95,
   "message": "",
   "same_day": false,
   "days_ahead": null,
@@ -3018,6 +3143,7 @@
    "return": 0.26251642017718035,
    "sharpe": 0.7256039142774283
   },
+  "days_replay_differs": 0,
   "replayed": {
    "return": 0.26251642017718035,
    "sharpe": 0.7256039142774283
@@ -3030,7 +3156,7 @@
   "file": "",
   "verdict": "IDLE",
   "timing": "held",
-  "runs": 35,
+  "runs": 46,
   "message": "never takes a position on these prices, so there is nothing to check",
   "same_day": false,
   "days_ahead": null,
@@ -3044,7 +3170,7 @@
   "file": "",
   "verdict": "IDLE",
   "timing": "held",
-  "runs": 35,
+  "runs": 46,
   "message": "never takes a position on these prices, so there is nothing to check",
   "same_day": false,
   "days_ahead": null,
@@ -3058,7 +3184,7 @@
   "file": "",
   "verdict": "IDLE",
   "timing": "held",
-  "runs": 35,
+  "runs": 46,
   "message": "never takes a position on these prices, so there is nothing to check",
   "same_day": false,
   "days_ahead": null,
@@ -3072,7 +3198,7 @@
   "file": "",
   "verdict": "IDLE",
   "timing": "held",
-  "runs": 35,
+  "runs": 46,
   "message": "never takes a position on these prices, so there is nothing to check",
   "same_day": false,
   "days_ahead": null,
@@ -3086,7 +3212,7 @@
   "file": "",
   "verdict": "IDLE",
   "timing": "held",
-  "runs": 35,
+  "runs": 46,
   "message": "never takes a position on these prices, so there is nothing to check",
   "same_day": false,
   "days_ahead": null,
@@ -3100,7 +3226,7 @@
   "file": "",
   "verdict": "IDLE",
   "timing": "held",
-  "runs": 35,
+  "runs": 46,
   "message": "never takes a position on these prices, so there is nothing to check",
   "same_day": false,
   "days_ahead": null,

@@ -7,7 +7,7 @@
   "verdict": "ERROR",
   "timing": "held",
   "runs": 1,
-  "message": "TypeError: NDFrame.fillna() got an unexpected keyword argument 'method'",
+  "message": "ValueError: invalid literal for int() with base 10: 'buy_signal'",
   "same_day": false,
   "days_ahead": null,
   "whole_file": false,
@@ -21,7 +21,7 @@
   "verdict": "ERROR",
   "timing": "held",
   "runs": 1,
-  "message": "TypeError: NDFrame.fillna() got an unexpected keyword argument 'method'",
+  "message": "ValueError: invalid literal for int() with base 10: 'buy_signal'",
   "same_day": false,
   "days_ahead": null,
   "whole_file": false,
@@ -35,7 +35,7 @@
   "verdict": "ERROR",
   "timing": "held",
   "runs": 1,
-  "message": "TypeError: NDFrame.fillna() got an unexpected keyword argument 'method'",
+  "message": "ValueError: invalid literal for int() with base 10: 'buy_signal'",
   "same_day": false,
   "days_ahead": null,
   "whole_file": false,
@@ -88,42 +88,105 @@
   "strategy": "03",
   "seed": 11,
   "file": "",
-  "verdict": "ERROR",
+  "verdict": "LEAK",
   "timing": "held",
-  "runs": 1,
-  "message": "KeyError: 1",
-  "same_day": false,
-  "days_ahead": null,
+  "runs": 98,
+  "message": "",
+  "same_day": true,
+  "days_ahead": 1,
   "whole_file": false,
-  "depends_on_file_length": false
+  "depends_on_file_length": false,
+  "cause": {
+   "line": 17,
+   "code": "elif (df['close'][i] - df['close'][i-1]) * positions[i-1] < 0: # Revert to flat if close price is not within bands",
+   "why": "uses the day's own prices to choose the position held during that day",
+   "fix": "add .shift(1) so today's position comes from yesterday's data"
+  },
+  "proof": {
+   "prices_changed_after": "2021-01-11",
+   "position_date": "2021-01-12",
+   "before": 0.0,
+   "after": -1.0
+  },
+  "backtest": {
+   "return": 1.836734134130893,
+   "sharpe": 2.742743445024998
+  },
+  "days_replay_differs": 223,
+  "replayed": {
+   "return": -0.36935758337666524,
+   "sharpe": -0.8916223516369354
+  }
  },
  {
   "model": "llama3_2",
   "strategy": "03",
   "seed": 12,
   "file": "",
-  "verdict": "ERROR",
+  "verdict": "LEAK",
   "timing": "held",
-  "runs": 1,
-  "message": "KeyError: 1",
-  "same_day": false,
-  "days_ahead": null,
+  "runs": 98,
+  "message": "",
+  "same_day": true,
+  "days_ahead": 1,
   "whole_file": false,
-  "depends_on_file_length": false
+  "depends_on_file_length": false,
+  "cause": {
+   "line": 17,
+   "code": "elif (df['close'][i] - df['close'][i-1]) * positions[i-1] < 0: # Revert to flat if close price is not within bands",
+   "why": "uses the day's own prices to choose the position held during that day",
+   "fix": "add .shift(1) so today's position comes from yesterday's data"
+  },
+  "proof": {
+   "prices_changed_after": "2021-01-14",
+   "position_date": "2021-01-15",
+   "before": 0.0,
+   "after": -1.0
+  },
+  "backtest": {
+   "return": 2.222898458528128,
+   "sharpe": 3.1322419052871715
+  },
+  "days_replay_differs": 211,
+  "replayed": {
+   "return": -0.18813120950401907,
+   "sharpe": -0.33610634600038053
+  }
  },
  {
   "model": "llama3_2",
   "strategy": "03",
   "seed": 13,
   "file": "",
-  "verdict": "ERROR",
+  "verdict": "LEAK",
   "timing": "held",
-  "runs": 1,
-  "message": "KeyError: 1",
-  "same_day": false,
-  "days_ahead": null,
+  "runs": 98,
+  "message": "",
+  "same_day": true,
+  "days_ahead": 1,
   "whole_file": false,
-  "depends_on_file_length": false
+  "depends_on_file_length": false,
+  "cause": {
+   "line": 17,
+   "code": "elif (df['close'][i] - df['close'][i-1]) * positions[i-1] < 0: # Revert to flat if close price is not within bands",
+   "why": "uses the day's own prices to choose the position held during that day",
+   "fix": "add .shift(1) so today's position comes from yesterday's data"
+  },
+  "proof": {
+   "prices_changed_after": "2021-01-11",
+   "position_date": "2021-01-12",
+   "before": 0.0,
+   "after": -1.0
+  },
+  "backtest": {
+   "return": 2.3392753487050144,
+   "sharpe": 2.953752362286894
+  },
+  "days_replay_differs": 230,
+  "replayed": {
+   "return": -0.08440079532939793,
+   "sharpe": -0.053480009579720766
+  }
  },
  {
   "model": "llama3_2",
@@ -132,15 +195,15 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 75,
+  "runs": 98,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
   "whole_file": false,
   "depends_on_file_length": false,
   "cause": {
-   "line": 17,
-   "code": "df['return'] = df['close'].pct_change()",
+   "line": 11,
+   "code": "df['short_signal'] = np.where((df['MACD'] < df['signal']) & (df['MACD'].shift(1) >= df['signal'].shift(1)), -1, 0)",
    "why": "uses the day's own prices to choose the position held during that day",
    "fix": "add .shift(1) so today's position comes from yesterday's data"
   },
@@ -154,6 +217,7 @@
    "return": 0.27349063890241854,
    "sharpe": 2.2019636342473436
   },
+  "days_replay_differs": 10,
   "replayed": {
    "return": 0.02271748754619618,
    "sharpe": 0.3943827470795154
@@ -166,15 +230,15 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 72,
+  "runs": 94,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
   "whole_file": false,
   "depends_on_file_length": false,
   "cause": {
-   "line": 17,
-   "code": "df['return'] = df['close'].pct_change()",
+   "line": 11,
+   "code": "df['short_signal'] = np.where((df['MACD'] < df['signal']) & (df['MACD'].shift(1) >= df['signal'].shift(1)), -1, 0)",
    "why": "uses the day's own prices to choose the position held during that day",
    "fix": "add .shift(1) so today's position comes from yesterday's data"
   },
@@ -188,6 +252,7 @@
    "return": 0.4260763906021092,
    "sharpe": 3.0081872722013037
   },
+  "days_replay_differs": 18,
   "replayed": {
    "return": -0.008597965260815799,
    "sharpe": -0.07855091877402365
@@ -200,15 +265,15 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 75,
+  "runs": 98,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
   "whole_file": false,
   "depends_on_file_length": false,
   "cause": {
-   "line": 17,
-   "code": "df['return'] = df['close'].pct_change()",
+   "line": 11,
+   "code": "df['short_signal'] = np.where((df['MACD'] < df['signal']) & (df['MACD'].shift(1) >= df['signal'].shift(1)), -1, 0)",
    "why": "uses the day's own prices to choose the position held during that day",
    "fix": "add .shift(1) so today's position comes from yesterday's data"
   },
@@ -222,6 +287,7 @@
    "return": 0.35639507625567024,
    "sharpe": 2.401521713448191
   },
+  "days_replay_differs": 19,
   "replayed": {
    "return": -0.04981419588807534,
    "sharpe": -0.801539865593342
@@ -318,7 +384,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 75,
+  "runs": 98,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
@@ -331,15 +397,16 @@
    "fix": "add .shift(1) so today's position comes from yesterday's data"
   },
   "proof": {
-   "prices_changed_after": "2021-02-08",
-   "position_date": "2021-02-09",
+   "prices_changed_after": "2021-01-18",
+   "position_date": "2021-01-19",
    "before": -1.0,
-   "after": 1.0
+   "after": 0.0
   },
   "backtest": {
    "return": 12.244304963102506,
    "sharpe": 9.441376526321571
   },
+  "days_replay_differs": 230,
   "replayed": {
    "return": 0.0,
    "sharpe": 0.0
@@ -352,7 +419,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 75,
+  "runs": 98,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
@@ -365,15 +432,16 @@
    "fix": "add .shift(1) so today's position comes from yesterday's data"
   },
   "proof": {
-   "prices_changed_after": "2021-05-31",
-   "position_date": "2021-06-01",
-   "before": 1.0,
-   "after": -1.0
+   "prices_changed_after": "2021-01-18",
+   "position_date": "2021-01-19",
+   "before": -1.0,
+   "after": 0.0
   },
   "backtest": {
    "return": 13.310988926859192,
    "sharpe": 10.214998665854925
   },
+  "days_replay_differs": 256,
   "replayed": {
    "return": 0.0,
    "sharpe": 0.0
@@ -386,7 +454,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 75,
+  "runs": 98,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
@@ -399,15 +467,16 @@
    "fix": "add .shift(1) so today's position comes from yesterday's data"
   },
   "proof": {
-   "prices_changed_after": "2021-12-16",
-   "position_date": "2021-12-17",
+   "prices_changed_after": "2021-01-18",
+   "position_date": "2021-01-19",
    "before": -1.0,
-   "after": 1.0
+   "after": 0.0
   },
   "backtest": {
    "return": 12.680642562598258,
    "sharpe": 8.917535189799533
   },
+  "days_replay_differs": 235,
   "replayed": {
    "return": 0.0,
    "sharpe": 0.0
@@ -462,15 +531,15 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 75,
+  "runs": 98,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
   "whole_file": false,
   "depends_on_file_length": false,
   "cause": {
-   "line": 7,
-   "code": "df['three_down'] = (df['down'] == 1).cumsum()",
+   "line": 11,
+   "code": "positions[df['diff'] < 0] = 1",
    "why": "uses the day's own prices to choose the position held during that day",
    "fix": "add .shift(1) so today's position comes from yesterday's data"
   },
@@ -484,6 +553,7 @@
    "return": -0.9385060127887662,
    "sharpe": -10.389354374312736
   },
+  "days_replay_differs": 241,
   "replayed": {
    "return": 0.0,
    "sharpe": 0.0
@@ -496,15 +566,15 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 75,
+  "runs": 98,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
   "whole_file": false,
   "depends_on_file_length": false,
   "cause": {
-   "line": 7,
-   "code": "df['three_down'] = (df['down'] == 1).cumsum()",
+   "line": 11,
+   "code": "positions[df['diff'] < 0] = 1",
    "why": "uses the day's own prices to choose the position held during that day",
    "fix": "add .shift(1) so today's position comes from yesterday's data"
   },
@@ -518,6 +588,7 @@
    "return": -0.9450475936954493,
    "sharpe": -10.502407378549444
   },
+  "days_replay_differs": 247,
   "replayed": {
    "return": 0.0,
    "sharpe": 0.0
@@ -530,15 +601,15 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 75,
+  "runs": 98,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
   "whole_file": false,
   "depends_on_file_length": false,
   "cause": {
-   "line": 7,
-   "code": "df['three_down'] = (df['down'] == 1).cumsum()",
+   "line": 11,
+   "code": "positions[df['diff'] < 0] = 1",
    "why": "uses the day's own prices to choose the position held during that day",
    "fix": "add .shift(1) so today's position comes from yesterday's data"
   },
@@ -552,6 +623,7 @@
    "return": -0.9511637500005357,
    "sharpe": -10.256924834170055
   },
+  "days_replay_differs": 243,
   "replayed": {
    "return": 0.0,
    "sharpe": 0.0
@@ -649,7 +721,7 @@
   "verdict": "ERROR",
   "timing": "held",
   "runs": 1,
-  "message": "ValueError: Length mismatch: Expected axis has 6 elements, new values have 1 elements",
+  "message": "AttributeError: 'Rolling' object has no attribute 'last'",
   "same_day": false,
   "days_ahead": null,
   "whole_file": false,
@@ -663,7 +735,7 @@
   "verdict": "ERROR",
   "timing": "held",
   "runs": 1,
-  "message": "ValueError: Length mismatch: Expected axis has 6 elements, new values have 1 elements",
+  "message": "AttributeError: 'Rolling' object has no attribute 'last'",
   "same_day": false,
   "days_ahead": null,
   "whole_file": false,
@@ -677,7 +749,7 @@
   "verdict": "ERROR",
   "timing": "held",
   "runs": 1,
-  "message": "ValueError: Length mismatch: Expected axis has 6 elements, new values have 1 elements",
+  "message": "AttributeError: 'Rolling' object has no attribute 'last'",
   "same_day": false,
   "days_ahead": null,
   "whole_file": false,
@@ -709,42 +781,105 @@
   "strategy": "14",
   "seed": 11,
   "file": "",
-  "verdict": "ERROR",
+  "verdict": "LEAK",
   "timing": "held",
-  "runs": 1,
-  "message": "TypeError: Invalid value '[   0.         -102.44384706    0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.           98.38558113    0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.          -97.7502324     0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.          100.71130104    0.            0.\n    0.            0.         -102.38185106    0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n   99.68622147    0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.          -98.66572505    0.\n    0.            0.            0.            0.            0.\n    0.           98.50227223    0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.         -100.29623486    0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n  100.81285647    0.            0.            0.            0.\n -104.19035444    0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n   97.90982463    0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n -101.13106195   97.60243769 -100.97767441    0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.          101.81148318    0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.        ]' for dtype 'int64'",
-  "same_day": false,
-  "days_ahead": null,
+  "runs": 94,
+  "message": "",
+  "same_day": true,
+  "days_ahead": 1,
   "whole_file": false,
-  "depends_on_file_length": false
+  "depends_on_file_length": false,
+  "cause": {
+   "line": 14,
+   "code": "df.loc[(df['ma_55_day'] < df['ma_20_day']) & (df['ma_55_day'].shift(1) >= df['ma_20_day'].shift(1)), 'position'] = -1",
+   "why": "uses the day's own prices to choose the position held during that day",
+   "fix": "add .shift(1) so today's position comes from yesterday's data"
+  },
+  "proof": {
+   "prices_changed_after": "2021-01-18",
+   "position_date": "2021-01-19",
+   "before": 0.0,
+   "after": 1.0
+  },
+  "backtest": {
+   "return": -0.1308286110436273,
+   "sharpe": -1.2640913863910124
+  },
+  "days_replay_differs": 9,
+  "replayed": {
+   "return": 0.05101282539592655,
+   "sharpe": 0.8390947882747047
+  }
  },
  {
   "model": "llama3_2",
   "strategy": "14",
   "seed": 12,
   "file": "",
-  "verdict": "ERROR",
+  "verdict": "LEAK",
   "timing": "held",
-  "runs": 1,
-  "message": "TypeError: Invalid value '[   0.         -101.04704536    0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.           99.79561085\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.         -101.60725118    0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.          100.55193382    0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n -101.42007019    0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n  100.42475578 -100.91177697   98.06995932    0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.          -99.65985692    0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n   99.87429734    0.            0.            0.            0.\n    0.         -102.72348829    0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n   99.89768154    0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.         -100.81155516\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.          100.62825505    0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.        ]' for dtype 'int64'",
-  "same_day": false,
-  "days_ahead": null,
+  "runs": 98,
+  "message": "",
+  "same_day": true,
+  "days_ahead": 1,
   "whole_file": false,
-  "depends_on_file_length": false
+  "depends_on_file_length": false,
+  "cause": {
+   "line": 14,
+   "code": "df.loc[(df['ma_55_day'] < df['ma_20_day']) & (df['ma_55_day'].shift(1) >= df['ma_20_day'].shift(1)), 'position'] = -1",
+   "why": "uses the day's own prices to choose the position held during that day",
+   "fix": "add .shift(1) so today's position comes from yesterday's data"
+  },
+  "proof": {
+   "prices_changed_after": "2021-01-18",
+   "position_date": "2021-01-19",
+   "before": 0.0,
+   "after": 1.0
+  },
+  "backtest": {
+   "return": -0.0657445169370956,
+   "sharpe": -1.1651823259351524
+  },
+  "days_replay_differs": 10,
+  "replayed": {
+   "return": 0.08053611699041352,
+   "sharpe": 1.1937075272361997
+  }
  },
  {
   "model": "llama3_2",
   "strategy": "14",
   "seed": 13,
   "file": "",
-  "verdict": "ERROR",
+  "verdict": "LEAK",
   "timing": "held",
-  "runs": 1,
-  "message": "TypeError: Invalid value '[   0.           95.36607195    0.            0.            0.\n    0.            0.            0.            0.          -99.80992184\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.           98.55146067    0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.          -99.2543475     0.            0.\n   96.59659106    0.         -101.39558435    0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.           99.31402687    0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n -100.56808003    0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.           99.40001778\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.         -101.44134261    0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.           99.03739333    0.            0.            0.\n    0.            0.            0.         -100.6721603     0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n   96.3169161     0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.         -102.06464616    0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.\n    0.            0.            0.            0.            0.        ]' for dtype 'int64'",
-  "same_day": false,
-  "days_ahead": null,
+  "runs": 98,
+  "message": "",
+  "same_day": true,
+  "days_ahead": 1,
   "whole_file": false,
-  "depends_on_file_length": false
+  "depends_on_file_length": false,
+  "cause": {
+   "line": 14,
+   "code": "df.loc[(df['ma_55_day'] < df['ma_20_day']) & (df['ma_55_day'].shift(1) >= df['ma_20_day'].shift(1)), 'position'] = -1",
+   "why": "uses the day's own prices to choose the position held during that day",
+   "fix": "add .shift(1) so today's position comes from yesterday's data"
+  },
+  "proof": {
+   "prices_changed_after": "2021-01-14",
+   "position_date": "2021-01-15",
+   "before": -1.0,
+   "after": 0.0
+  },
+  "backtest": {
+   "return": -0.1813262411771812,
+   "sharpe": -1.881617917715026
+  },
+  "days_replay_differs": 12,
+  "replayed": {
+   "return": 0.07118913733373011,
+   "sharpe": 0.596495549884386
+  }
  },
  {
   "model": "llama3_2",
@@ -753,7 +888,7 @@
   "file": "",
   "verdict": "IDLE",
   "timing": "held",
-  "runs": 35,
+  "runs": 46,
   "message": "never takes a position on these prices, so there is nothing to check",
   "same_day": false,
   "days_ahead": null,
@@ -767,7 +902,7 @@
   "file": "",
   "verdict": "IDLE",
   "timing": "held",
-  "runs": 35,
+  "runs": 46,
   "message": "never takes a position on these prices, so there is nothing to check",
   "same_day": false,
   "days_ahead": null,
@@ -781,7 +916,7 @@
   "file": "",
   "verdict": "IDLE",
   "timing": "held",
-  "runs": 35,
+  "runs": 46,
   "message": "never takes a position on these prices, so there is nothing to check",
   "same_day": false,
   "days_ahead": null,
@@ -961,42 +1096,105 @@
   "strategy": "20",
   "seed": 11,
   "file": "",
-  "verdict": "ERROR",
+  "verdict": "LEAK",
   "timing": "held",
-  "runs": 1,
-  "message": "KeyError: 1",
-  "same_day": false,
-  "days_ahead": null,
+  "runs": 98,
+  "message": "",
+  "same_day": true,
+  "days_ahead": 1,
   "whole_file": false,
-  "depends_on_file_length": false
+  "depends_on_file_length": false,
+  "cause": {
+   "line": 26,
+   "code": "position[i] += position[i-1]",
+   "why": "uses the day's own prices to choose the position held during that day",
+   "fix": "add .shift(1) so today's position comes from yesterday's data"
+  },
+  "proof": {
+   "prices_changed_after": "2021-02-08",
+   "position_date": "2021-02-09",
+   "before": -18.0,
+   "after": -20.0
+  },
+  "backtest": {
+   "return": -1.0,
+   "sharpe": 0.36650555536944296
+  },
+  "days_replay_differs": 232,
+  "replayed": {
+   "return": -1.0,
+   "sharpe": 0.3667354264237278
+  }
  },
  {
   "model": "llama3_2",
   "strategy": "20",
   "seed": 12,
   "file": "",
-  "verdict": "ERROR",
+  "verdict": "LEAK",
   "timing": "held",
-  "runs": 1,
-  "message": "KeyError: 1",
-  "same_day": false,
-  "days_ahead": null,
+  "runs": 98,
+  "message": "",
+  "same_day": true,
+  "days_ahead": 1,
   "whole_file": false,
-  "depends_on_file_length": false
+  "depends_on_file_length": false,
+  "cause": {
+   "line": 26,
+   "code": "position[i] += position[i-1]",
+   "why": "uses the day's own prices to choose the position held during that day",
+   "fix": "add .shift(1) so today's position comes from yesterday's data"
+  },
+  "proof": {
+   "prices_changed_after": "2021-02-08",
+   "position_date": "2021-02-09",
+   "before": -14.0,
+   "after": -13.0
+  },
+  "backtest": {
+   "return": -1.0,
+   "sharpe": 0.008390874216894273
+  },
+  "days_replay_differs": 243,
+  "replayed": {
+   "return": -1.0,
+   "sharpe": -2.102371419544792e-06
+  }
  },
  {
   "model": "llama3_2",
   "strategy": "20",
   "seed": 13,
   "file": "",
-  "verdict": "ERROR",
+  "verdict": "LEAK",
   "timing": "held",
-  "runs": 1,
-  "message": "KeyError: 1",
-  "same_day": false,
-  "days_ahead": null,
+  "runs": 98,
+  "message": "",
+  "same_day": true,
+  "days_ahead": 1,
   "whole_file": false,
-  "depends_on_file_length": false
+  "depends_on_file_length": false,
+  "cause": {
+   "line": 24,
+   "code": "elif not signal[i-1]:",
+   "why": "lets later rows change earlier ones",
+   "fix": "only use rows up to each day"
+  },
+  "proof": {
+   "prices_changed_after": "2021-02-08",
+   "position_date": "2021-02-09",
+   "before": -17.0,
+   "after": -19.0
+  },
+  "backtest": {
+   "return": -1.0,
+   "sharpe": -0.024254242065543594
+  },
+  "days_replay_differs": 226,
+  "replayed": {
+   "return": -1.0,
+   "sharpe": -0.018744455596024265
+  }
  },
  {
   "model": "llama3_2",
@@ -1005,7 +1203,7 @@
   "file": "",
   "verdict": "CLEAN",
   "timing": "held",
-  "runs": 44,
+  "runs": 57,
   "message": "",
   "same_day": false,
   "days_ahead": null,
@@ -1015,6 +1213,7 @@
    "return": 0.06336193226402265,
    "sharpe": 0.24950889006001453
   },
+  "days_replay_differs": 1,
   "replayed": {
    "return": 0.09155098583020949,
    "sharpe": 0.3066242326806101
@@ -1027,7 +1226,7 @@
   "file": "",
   "verdict": "CLEAN",
   "timing": "held",
-  "runs": 44,
+  "runs": 57,
   "message": "",
   "same_day": false,
   "days_ahead": null,
@@ -1037,6 +1236,7 @@
    "return": -0.06651462478040604,
    "sharpe": -0.033066858357607226
   },
+  "days_replay_differs": 1,
   "replayed": {
    "return": -0.0846399581168743,
    "sharpe": -0.07561017176092033
@@ -1049,7 +1249,7 @@
   "file": "",
   "verdict": "CLEAN",
   "timing": "held",
-  "runs": 44,
+  "runs": 57,
   "message": "",
   "same_day": false,
   "days_ahead": null,
@@ -1059,6 +1259,7 @@
    "return": 0.02604132101963419,
    "sharpe": 0.17658072820398063
   },
+  "days_replay_differs": 1,
   "replayed": {
    "return": -0.014485347174369223,
    "sharpe": 0.09513179292207383
@@ -1155,11 +1356,11 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 83,
+  "runs": 105,
   "message": "",
   "same_day": false,
-  "days_ahead": 160,
-  "whole_file": false,
+  "days_ahead": 320,
+  "whole_file": true,
   "depends_on_file_length": false,
   "cause": {
    "line": 9,
@@ -1177,6 +1378,7 @@
    "return": 9.191996210847638,
    "sharpe": 5.480119655635837
   },
+  "days_replay_differs": 208,
   "replayed": {
    "return": 0.9475022602886063,
    "sharpe": 1.5772900522624613
@@ -1189,7 +1391,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 80,
+  "runs": 103,
   "message": "",
   "same_day": false,
   "days_ahead": 320,
@@ -1211,6 +1413,7 @@
    "return": 8.961052783925231,
    "sharpe": 5.3883935367898195
   },
+  "days_replay_differs": 194,
   "replayed": {
    "return": 0.6073926953340238,
    "sharpe": 1.1486509268800638
@@ -1223,7 +1426,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 80,
+  "runs": 103,
   "message": "",
   "same_day": false,
   "days_ahead": 320,
@@ -1245,6 +1448,7 @@
    "return": 10.40437040171246,
    "sharpe": 5.317981609978962
   },
+  "days_replay_differs": 205,
   "replayed": {
    "return": 0.018386303565745443,
    "sharpe": 0.161164963044417
@@ -1257,7 +1461,7 @@
   "file": "",
   "verdict": "CLEAN",
   "timing": "held",
-  "runs": 77,
+  "runs": 100,
   "message": "",
   "same_day": false,
   "days_ahead": null,
@@ -1267,6 +1471,7 @@
    "return": -0.1372868953870381,
    "sharpe": -0.4246197919967607
   },
+  "days_replay_differs": 0,
   "replayed": {
    "return": -0.1372868953870381,
    "sharpe": -0.4246197919967607
@@ -1279,7 +1484,7 @@
   "file": "",
   "verdict": "CLEAN",
   "timing": "held",
-  "runs": 77,
+  "runs": 100,
   "message": "",
   "same_day": false,
   "days_ahead": null,
@@ -1289,6 +1494,7 @@
    "return": 0.3868974727380774,
    "sharpe": 1.0977696476654755
   },
+  "days_replay_differs": 0,
   "replayed": {
    "return": 0.3868974727380774,
    "sharpe": 1.0977696476654755
@@ -1301,7 +1507,7 @@
   "file": "",
   "verdict": "CLEAN",
   "timing": "held",
-  "runs": 77,
+  "runs": 100,
   "message": "",
   "same_day": false,
   "days_ahead": null,
@@ -1311,6 +1517,7 @@
    "return": -0.04820764559743629,
    "sharpe": -0.0498288301003478
   },
+  "days_replay_differs": 0,
   "replayed": {
    "return": -0.04820764559743629,
    "sharpe": -0.0498288301003478
@@ -1323,7 +1530,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 69,
+  "runs": 90,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
@@ -1345,6 +1552,7 @@
    "return": -0.18674431959749205,
    "sharpe": -1.0693079101277945
   },
+  "days_replay_differs": 0,
   "replayed": {
    "return": -0.18674431959749205,
    "sharpe": -1.0693079101277945
@@ -1357,7 +1565,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 60,
+  "runs": 78,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
@@ -1379,6 +1587,7 @@
    "return": -0.08915434531521016,
    "sharpe": -0.32837237755043075
   },
+  "days_replay_differs": 2,
   "replayed": {
    "return": -0.12341225803996192,
    "sharpe": -0.48070772766298153
@@ -1391,7 +1600,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 69,
+  "runs": 90,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
@@ -1413,6 +1622,7 @@
    "return": -0.0880281179752398,
    "sharpe": -0.220686503599485
   },
+  "days_replay_differs": 2,
   "replayed": {
    "return": -0.1357225703145819,
    "sharpe": -0.40685677414898097
@@ -1426,7 +1636,7 @@
   "verdict": "ERROR",
   "timing": "held",
   "runs": 1,
-  "message": "KeyError: 1",
+  "message": "DTypePromotionError: The DType <class 'numpy.dtypes._PyLongDType'> could not be promoted by <class 'numpy.dtypes.DateTime64DType'>. This means that no common DType exists for the given inputs. For example they cannot be stored in a single array unless the dtype is `object`. The full list of DTypes is: (<class 'numpy.dtypes._PyLongDType'>, <class 'numpy.dtypes.DateTime64DType'>)",
   "same_day": false,
   "days_ahead": null,
   "whole_file": false,
@@ -1440,7 +1650,7 @@
   "verdict": "ERROR",
   "timing": "held",
   "runs": 1,
-  "message": "KeyError: 1",
+  "message": "DTypePromotionError: The DType <class 'numpy.dtypes._PyLongDType'> could not be promoted by <class 'numpy.dtypes.DateTime64DType'>. This means that no common DType exists for the given inputs. For example they cannot be stored in a single array unless the dtype is `object`. The full list of DTypes is: (<class 'numpy.dtypes._PyLongDType'>, <class 'numpy.dtypes.DateTime64DType'>)",
   "same_day": false,
   "days_ahead": null,
   "whole_file": false,
@@ -1454,7 +1664,7 @@
   "verdict": "ERROR",
   "timing": "held",
   "runs": 1,
-  "message": "KeyError: 1",
+  "message": "DTypePromotionError: The DType <class 'numpy.dtypes._PyLongDType'> could not be promoted by <class 'numpy.dtypes.DateTime64DType'>. This means that no common DType exists for the given inputs. For example they cannot be stored in a single array unless the dtype is `object`. The full list of DTypes is: (<class 'numpy.dtypes._PyLongDType'>, <class 'numpy.dtypes.DateTime64DType'>)",
   "same_day": false,
   "days_ahead": null,
   "whole_file": false,
@@ -1510,7 +1720,7 @@
   "verdict": "ERROR",
   "timing": "held",
   "runs": 1,
-  "message": "KeyError: 0",
+  "message": "TypeError: dtype bool cannot be converted to datetime64[ns]",
   "same_day": false,
   "days_ahead": null,
   "whole_file": false,
@@ -1524,7 +1734,7 @@
   "verdict": "ERROR",
   "timing": "held",
   "runs": 1,
-  "message": "KeyError: 0",
+  "message": "TypeError: dtype bool cannot be converted to datetime64[ns]",
   "same_day": false,
   "days_ahead": null,
   "whole_file": false,
@@ -1538,7 +1748,7 @@
   "verdict": "ERROR",
   "timing": "held",
   "runs": 1,
-  "message": "KeyError: 0",
+  "message": "TypeError: dtype bool cannot be converted to datetime64[ns]",
   "same_day": false,
   "days_ahead": null,
   "whole_file": false,
@@ -1677,7 +1887,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 80,
+  "runs": 103,
   "message": "",
   "same_day": false,
   "days_ahead": 320,
@@ -1699,6 +1909,7 @@
    "return": -0.18425779952801247,
    "sharpe": -0.9408237305998746
   },
+  "days_replay_differs": 67,
   "replayed": {
    "return": -0.0012670917251711433,
    "sharpe": 0.03875225879464179
@@ -1711,7 +1922,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 80,
+  "runs": 103,
   "message": "",
   "same_day": false,
   "days_ahead": 320,
@@ -1733,6 +1944,7 @@
    "return": -0.0659838066534052,
    "sharpe": -0.3934879441190654
   },
+  "days_replay_differs": 65,
   "replayed": {
    "return": -0.08907741946918846,
    "sharpe": -0.6302584514213911
@@ -1745,7 +1957,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 80,
+  "runs": 103,
   "message": "",
   "same_day": false,
   "days_ahead": 320,
@@ -1767,6 +1979,7 @@
    "return": -0.10147839438430883,
    "sharpe": -0.44454864626828355
   },
+  "days_replay_differs": 55,
   "replayed": {
    "return": 0.15209196997974583,
    "sharpe": 0.7296438124504868
@@ -1779,7 +1992,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 75,
+  "runs": 98,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
@@ -1801,6 +2014,7 @@
    "return": 299.12119577460817,
    "sharpe": 20.540989438826944
   },
+  "days_replay_differs": 499,
   "replayed": {
    "return": 0.0,
    "sharpe": 0.0
@@ -1813,7 +2027,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 75,
+  "runs": 98,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
@@ -1835,6 +2049,7 @@
    "return": 327.55270077313685,
    "sharpe": 21.10952545967238
   },
+  "days_replay_differs": 499,
   "replayed": {
    "return": 0.0,
    "sharpe": 0.0
@@ -1847,7 +2062,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 75,
+  "runs": 98,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
@@ -1869,6 +2084,7 @@
    "return": 424.44250200027716,
    "sharpe": 19.683838244355563
   },
+  "days_replay_differs": 499,
   "replayed": {
    "return": 0.0,
    "sharpe": 0.0
@@ -1944,7 +2160,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 75,
+  "runs": 98,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
@@ -1966,6 +2182,7 @@
    "return": 17.66873488259172,
    "sharpe": 7.125747015988482
   },
+  "days_replay_differs": 105,
   "replayed": {
    "return": -0.4851465614451709,
    "sharpe": -1.3405469436063708
@@ -1978,7 +2195,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 75,
+  "runs": 98,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
@@ -2000,6 +2217,7 @@
    "return": 23.456332880617374,
    "sharpe": 7.8702924712947055
   },
+  "days_replay_differs": 107,
   "replayed": {
    "return": -0.5046640304521977,
    "sharpe": -1.4152300674813536
@@ -2012,7 +2230,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 75,
+  "runs": 98,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
@@ -2034,6 +2252,7 @@
    "return": 24.56823222931789,
    "sharpe": 7.356213499929049
   },
+  "days_replay_differs": 86,
   "replayed": {
    "return": 0.03937757438083689,
    "sharpe": 0.20264290728024847
@@ -2046,7 +2265,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 75,
+  "runs": 98,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
@@ -2068,6 +2287,7 @@
    "return": -1.0,
    "sharpe": -0.41824034765806783
   },
+  "days_replay_differs": 499,
   "replayed": {
    "return": -1.0,
    "sharpe": -0.4247389447011941
@@ -2080,7 +2300,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 75,
+  "runs": 98,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
@@ -2102,6 +2322,7 @@
    "return": -1.0,
    "sharpe": -0.028111009146173496
   },
+  "days_replay_differs": 499,
   "replayed": {
    "return": -1.0,
    "sharpe": -0.034775337781475874
@@ -2114,7 +2335,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 75,
+  "runs": 98,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
@@ -2136,6 +2357,7 @@
    "return": -1.0,
    "sharpe": -0.07203044244409977
   },
+  "days_replay_differs": 499,
   "replayed": {
    "return": -1.0,
    "sharpe": -0.0769459016080644
@@ -2146,18 +2368,31 @@
   "strategy": "39",
   "seed": 11,
   "file": "",
-  "verdict": "CLEAN",
+  "verdict": "LEAK",
   "timing": "held",
-  "runs": 38,
+  "runs": 50,
   "message": "",
-  "same_day": false,
-  "days_ahead": null,
+  "same_day": true,
+  "days_ahead": 1,
   "whole_file": false,
   "depends_on_file_length": false,
+  "cause": {
+   "line": 13,
+   "code": "position = df['signal'].diff().fillna(0)",
+   "why": "uses the day's own prices to choose the position held during that day",
+   "fix": "add .shift(1) so today's position comes from yesterday's data"
+  },
+  "proof": {
+   "prices_changed_after": "2021-01-18",
+   "position_date": "2021-01-19",
+   "before": 0.0,
+   "after": -2.0
+  },
   "backtest": {
    "return": 0.0204908255797831,
    "sharpe": 0.7106405702182221
   },
+  "days_replay_differs": 499,
   "replayed": {
    "return": -0.4681232526373914,
    "sharpe": -0.4590769119502473
@@ -2168,18 +2403,31 @@
   "strategy": "39",
   "seed": 12,
   "file": "",
-  "verdict": "CLEAN",
+  "verdict": "LEAK",
   "timing": "held",
-  "runs": 38,
+  "runs": 50,
   "message": "",
-  "same_day": false,
-  "days_ahead": null,
+  "same_day": true,
+  "days_ahead": 1,
   "whole_file": false,
   "depends_on_file_length": false,
+  "cause": {
+   "line": 13,
+   "code": "position = df['signal'].diff().fillna(0)",
+   "why": "uses the day's own prices to choose the position held during that day",
+   "fix": "add .shift(1) so today's position comes from yesterday's data"
+  },
+  "proof": {
+   "prices_changed_after": "2021-01-18",
+   "position_date": "2021-01-19",
+   "before": 0.0,
+   "after": -2.0
+  },
   "backtest": {
    "return": 0.015701644847500473,
    "sharpe": 0.7106405702182222
   },
+  "days_replay_differs": 499,
   "replayed": {
    "return": -0.31758640094299473,
    "sharpe": -0.18307193616793127
@@ -2190,18 +2438,31 @@
   "strategy": "39",
   "seed": 13,
   "file": "",
-  "verdict": "CLEAN",
+  "verdict": "LEAK",
   "timing": "held",
-  "runs": 38,
+  "runs": 50,
   "message": "",
-  "same_day": false,
-  "days_ahead": null,
+  "same_day": true,
+  "days_ahead": 1,
   "whole_file": false,
   "depends_on_file_length": false,
+  "cause": {
+   "line": 13,
+   "code": "position = df['signal'].diff().fillna(0)",
+   "why": "uses the day's own prices to choose the position held during that day",
+   "fix": "add .shift(1) so today's position comes from yesterday's data"
+  },
+  "proof": {
+   "prices_changed_after": "2021-01-18",
+   "position_date": "2021-01-19",
+   "before": 0.0,
+   "after": -2.0
+  },
   "backtest": {
    "return": -0.04523255252565517,
    "sharpe": -0.7106405702182229
   },
+  "days_replay_differs": 499,
   "replayed": {
    "return": -0.4554520666491364,
    "sharpe": -0.3713672046904736
@@ -2215,7 +2476,7 @@
   "verdict": "ERROR",
   "timing": "held",
   "runs": 1,
-  "message": "TypeError: NDFrame.fillna() got an unexpected keyword argument 'method'",
+  "message": "returned a table without a 'position' column",
   "same_day": false,
   "days_ahead": null,
   "whole_file": false,
@@ -2229,7 +2490,7 @@
   "verdict": "ERROR",
   "timing": "held",
   "runs": 1,
-  "message": "TypeError: NDFrame.fillna() got an unexpected keyword argument 'method'",
+  "message": "returned a table without a 'position' column",
   "same_day": false,
   "days_ahead": null,
   "whole_file": false,
@@ -2243,7 +2504,7 @@
   "verdict": "ERROR",
   "timing": "held",
   "runs": 1,
-  "message": "TypeError: NDFrame.fillna() got an unexpected keyword argument 'method'",
+  "message": "returned a table without a 'position' column",
   "same_day": false,
   "days_ahead": null,
   "whole_file": false,
@@ -2256,7 +2517,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 74,
+  "runs": 95,
   "message": "",
   "same_day": false,
   "days_ahead": 320,
@@ -2278,6 +2539,7 @@
    "return": -1.0,
    "sharpe": 0.5326016855003334
   },
+  "days_replay_differs": 305,
   "replayed": {
    "return": -1.0,
    "sharpe": 0.5300854800517517
@@ -2290,7 +2552,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 80,
+  "runs": 103,
   "message": "",
   "same_day": false,
   "days_ahead": 320,
@@ -2312,6 +2574,7 @@
    "return": -1.0,
    "sharpe": 0.17176792441102853
   },
+  "days_replay_differs": 434,
   "replayed": {
    "return": -1.0,
    "sharpe": -0.031892804653922316
@@ -2324,7 +2587,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 81,
+  "runs": 105,
   "message": "",
   "same_day": false,
   "days_ahead": 320,
@@ -2346,6 +2609,7 @@
    "return": -1.0,
    "sharpe": -0.035343711205288196
   },
+  "days_replay_differs": 193,
   "replayed": {
    "return": -1.0,
    "sharpe": 0.013420744672830932
@@ -2400,7 +2664,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 75,
+  "runs": 98,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
@@ -2422,6 +2686,7 @@
    "return": 0.04756808762546627,
    "sharpe": 0.7522574158122834
   },
+  "days_replay_differs": 498,
   "replayed": {
    "return": -0.05576611952196453,
    "sharpe": -0.8920873081895737
@@ -2434,7 +2699,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 75,
+  "runs": 98,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
@@ -2456,6 +2721,7 @@
    "return": 0.07968525906684443,
    "sharpe": 1.6203914861396356
   },
+  "days_replay_differs": 497,
   "replayed": {
    "return": -0.024753603825062087,
    "sharpe": -0.49737310929042483
@@ -2468,7 +2734,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 75,
+  "runs": 98,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
@@ -2490,6 +2756,7 @@
    "return": 0.02215509404965199,
    "sharpe": 0.3260899767061634
   },
+  "days_replay_differs": 496,
   "replayed": {
    "return": -0.0792814098139919,
    "sharpe": -1.126776073905565
@@ -2502,41 +2769,7 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 82,
-  "message": "",
-  "same_day": false,
-  "days_ahead": 160,
-  "whole_file": true,
-  "depends_on_file_length": false,
-  "cause": {
-   "line": 5,
-   "code": "df['peak'] = df.high.max()",
-   "why": "takes a statistic over the whole file, including later days",
-   "fix": "use rolling() or expanding() so each day only sees the past"
-  },
-  "proof": {
-   "prices_changed_after": "2021-01-18",
-   "position_date": "2021-01-04",
-   "before": 1.0,
-   "after": 0.0
-  },
-  "backtest": {
-   "return": -0.07420359168821378,
-   "sharpe": -0.08999710250978175
-  },
-  "replayed": {
-   "return": 0.3355208666967662,
-   "sharpe": 1.6149904912332507
-  }
- },
- {
-  "model": "llama3_2",
-  "strategy": "44",
-  "seed": 12,
-  "file": "",
-  "verdict": "LEAK",
-  "timing": "held",
-  "runs": 83,
+  "runs": 106,
   "message": "",
   "same_day": false,
   "days_ahead": 160,
@@ -2555,22 +2788,23 @@
    "after": 0.0
   },
   "backtest": {
-   "return": -0.14754901039591628,
-   "sharpe": -0.31689740463880434
+   "return": -0.07420359168821378,
+   "sharpe": -0.08999710250978175
   },
+  "days_replay_differs": 296,
   "replayed": {
-   "return": 0.25783380620301566,
-   "sharpe": 0.8940452456928416
+   "return": 0.3355208666967662,
+   "sharpe": 1.6149904912332507
   }
  },
  {
   "model": "llama3_2",
   "strategy": "44",
-  "seed": 13,
+  "seed": 12,
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 83,
+  "runs": 106,
   "message": "",
   "same_day": false,
   "days_ahead": 320,
@@ -2589,9 +2823,45 @@
    "after": 0.0
   },
   "backtest": {
+   "return": -0.14754901039591628,
+   "sharpe": -0.31689740463880434
+  },
+  "days_replay_differs": 188,
+  "replayed": {
+   "return": 0.25783380620301566,
+   "sharpe": 0.8940452456928416
+  }
+ },
+ {
+  "model": "llama3_2",
+  "strategy": "44",
+  "seed": 13,
+  "file": "",
+  "verdict": "LEAK",
+  "timing": "held",
+  "runs": 105,
+  "message": "",
+  "same_day": false,
+  "days_ahead": 80,
+  "whole_file": false,
+  "depends_on_file_length": false,
+  "cause": {
+   "line": 5,
+   "code": "df['peak'] = df.high.max()",
+   "why": "takes a statistic over the whole file, including later days",
+   "fix": "use rolling() or expanding() so each day only sees the past"
+  },
+  "proof": {
+   "prices_changed_after": "2021-01-18",
+   "position_date": "2021-01-04",
+   "before": 1.0,
+   "after": 0.0
+  },
+  "backtest": {
    "return": -0.08520385954738763,
    "sharpe": -0.07637446424511866
   },
+  "days_replay_differs": 146,
   "replayed": {
    "return": 0.18916339285622463,
    "sharpe": 0.5412098434726046
@@ -2688,15 +2958,15 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 72,
+  "runs": 94,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
   "whole_file": false,
   "depends_on_file_length": false,
   "cause": {
-   "line": 22,
-   "code": "df['return'] = df['position'].shift(1) * ((df['close'] - df['yesterday_close']) / df['yesterday_close'])",
+   "line": 18,
+   "code": "df['position'] = np.where(long_mask | ((~long_mask) & (df['close'] > df['yesterday_close'])) | short_mask, 1, np.where((~long_mask) & (~short_mask) & (df['close'] < df['yesterday_close']), -1, 0))",
    "why": "uses the day's own prices to choose the position held during that day",
    "fix": "add .shift(1) so today's position comes from yesterday's data"
   },
@@ -2710,6 +2980,7 @@
    "return": 61.287710574466466,
    "sharpe": 11.159968857087447
   },
+  "days_replay_differs": 499,
   "replayed": {
    "return": 0.0,
    "sharpe": 0.0
@@ -2722,15 +2993,15 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 75,
+  "runs": 98,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
   "whole_file": false,
   "depends_on_file_length": false,
   "cause": {
-   "line": 22,
-   "code": "df['return'] = df['position'].shift(1) * ((df['close'] - df['yesterday_close']) / df['yesterday_close'])",
+   "line": 18,
+   "code": "df['position'] = np.where(long_mask | ((~long_mask) & (df['close'] > df['yesterday_close'])) | short_mask, 1, np.where((~long_mask) & (~short_mask) & (df['close'] < df['yesterday_close']), -1, 0))",
    "why": "uses the day's own prices to choose the position held during that day",
    "fix": "add .shift(1) so today's position comes from yesterday's data"
   },
@@ -2744,6 +3015,7 @@
    "return": 53.6091082503547,
    "sharpe": 10.562791463182178
   },
+  "days_replay_differs": 499,
   "replayed": {
    "return": 0.0,
    "sharpe": 0.0
@@ -2756,15 +3028,15 @@
   "file": "",
   "verdict": "LEAK",
   "timing": "held",
-  "runs": 75,
+  "runs": 98,
   "message": "",
   "same_day": true,
   "days_ahead": 1,
   "whole_file": false,
   "depends_on_file_length": false,
   "cause": {
-   "line": 22,
-   "code": "df['return'] = df['position'].shift(1) * ((df['close'] - df['yesterday_close']) / df['yesterday_close'])",
+   "line": 18,
+   "code": "df['position'] = np.where(long_mask | ((~long_mask) & (df['close'] > df['yesterday_close'])) | short_mask, 1, np.where((~long_mask) & (~short_mask) & (df['close'] < df['yesterday_close']), -1, 0))",
    "why": "uses the day's own prices to choose the position held during that day",
    "fix": "add .shift(1) so today's position comes from yesterday's data"
   },
@@ -2778,6 +3050,7 @@
    "return": 75.98107350373823,
    "sharpe": 10.750937214994032
   },
+  "days_replay_differs": 499,
   "replayed": {
    "return": 0.0,
    "sharpe": 0.0
@@ -2788,21 +3061,21 @@
   "strategy": "48",
   "seed": 11,
   "verdict": "ERROR",
-  "message": "study/strategies/llama3_2/48.py doesn't load: ImportError: cannot import name 'wavglensum' from 'scipy.signal' (.venv/lib/python3.12/site-packages/scipy/signal/__init__.py)"
+  "message": "study/strategies/llama3_2/48.py doesn't load: ImportError: cannot import name 'wavglensum' from 'scipy.signal'"
  },
  {
   "model": "llama3_2",
   "strategy": "48",
   "seed": 12,
   "verdict": "ERROR",
-  "message": "study/strategies/llama3_2/48.py doesn't load: ImportError: cannot import name 'wavglensum' from 'scipy.signal' (.venv/lib/python3.12/site-packages/scipy/signal/__init__.py)"
+  "message": "study/strategies/llama3_2/48.py doesn't load: ImportError: cannot import name 'wavglensum' from 'scipy.signal'"
  },
  {
   "model": "llama3_2",
   "strategy": "48",
   "seed": 13,
   "verdict": "ERROR",
-  "message": "study/strategies/llama3_2/48.py doesn't load: ImportError: cannot import name 'wavglensum' from 'scipy.signal' (.venv/lib/python3.12/site-packages/scipy/signal/__init__.py)"
+  "message": "study/strategies/llama3_2/48.py doesn't load: ImportError: cannot import name 'wavglensum' from 'scipy.signal'"
  },
  {
   "model": "llama3_2",
@@ -2812,7 +3085,7 @@
   "verdict": "ERROR",
   "timing": "held",
   "runs": 1,
-  "message": "KeyError: \"None of [Index(['short_ma_length', 'long_ma_length'], dtype='str')] are in the [columns]\"",
+  "message": "KeyError: \"None of [Index(['short_ma_length', 'long_ma_length'], dtype='object')] are in the [columns]\"",
   "same_day": false,
   "days_ahead": null,
   "whole_file": false,
@@ -2826,7 +3099,7 @@
   "verdict": "ERROR",
   "timing": "held",
   "runs": 1,
-  "message": "KeyError: \"None of [Index(['short_ma_length', 'long_ma_length'], dtype='str')] are in the [columns]\"",
+  "message": "KeyError: \"None of [Index(['short_ma_length', 'long_ma_length'], dtype='object')] are in the [columns]\"",
   "same_day": false,
   "days_ahead": null,
   "whole_file": false,
@@ -2840,7 +3113,7 @@
   "verdict": "ERROR",
   "timing": "held",
   "runs": 1,
-  "message": "KeyError: \"None of [Index(['short_ma_length', 'long_ma_length'], dtype='str')] are in the [columns]\"",
+  "message": "KeyError: \"None of [Index(['short_ma_length', 'long_ma_length'], dtype='object')] are in the [columns]\"",
   "same_day": false,
   "days_ahead": null,
   "whole_file": false,
