@@ -44,6 +44,7 @@ class Result:
     leaks: list[Leak] = field(default_factory=list)
     reach: int | None = None  # how many days ahead it sees
     whole_file: bool = False
+    same_day: bool = False  # only the day's own prices leak, nothing later
     length_dependent: bool = False
     message: str = ""
     positions: np.ndarray | None = None
@@ -97,7 +98,7 @@ def run(strategy: Strategy, df: pd.DataFrame) -> np.ndarray:
         warnings.simplefilter("ignore")
         try:
             out = strategy(df.copy())
-        except Exception as e:  # noqa: BLE001 - any crash in user code is a result
+        except Exception as e:
             raise StrategyError(f"{type(e).__name__}: {e}") from e
     return as_positions(out, df)
 
@@ -125,7 +126,7 @@ def choose_cuts(base: np.ndarray, n: int, even: int = 8, busy: int = 12) -> list
     return sorted(cuts)
 
 
-def measure_reach(strategy, df, base, leaks, timing) -> tuple[int, bool, int]:
+def measure_reach(strategy, df, base, leaks, timing) -> tuple[int, bool, bool, int]:
     """Leave the next h-1 days alone and change the rest. The largest h that still moves
     the past is how far ahead the strategy sees."""
     n, best, whole, runs = len(df), 1, False, 0
@@ -145,7 +146,23 @@ def measure_reach(strategy, df, base, leaks, timing) -> tuple[int, bool, int]:
                 break
             best = h
         whole = whole or (len(steps) > 3 and best >= steps[-1])
-    return best, whole, runs
+    return best, whole, best == 1 and only_same_day(strategy, df, base, leaks, timing), runs
+
+
+def only_same_day(strategy, df, base, leaks, timing) -> bool:
+    """True when the strategy uses the day's own prices but nothing after that day."""
+    if timing == "held":
+        return all(leak.row == leak.cut + 1 for leak in leaks)
+    if timing == "open":
+        for leak in leaks[:6]:
+            later = rewrite_future(df, leak.cut, leak.kind, leak.cut, "signal")
+            try:
+                if len(moved(base, run(strategy, later), leak.cut + 1)):
+                    return False
+            except StrategyError:
+                continue
+        return True
+    return False
 
 
 def check(
@@ -193,12 +210,12 @@ def check(
                 continue
             rows = moved(base, alt, protected(cut, timing))
             if len(rows):
-                r = int(rows[-1])
+                r = int(rows[0])
                 result.leaks.append(Leak(cut, kind, r, float(base[r]), float(alt[r])))
 
     if result.leaks:
         result.verdict = "LEAK"
-        result.reach, result.whole_file, extra = measure_reach(
+        result.reach, result.whole_file, result.same_day, extra = measure_reach(
             strategy, df, base, result.leaks, timing
         )
         result.runs += extra
