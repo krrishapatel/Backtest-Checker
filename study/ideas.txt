@@ -1,0 +1,50 @@
+moving average crossover with a 10-day and a 50-day average
+buy when RSI(14) is below 30 and exit when it is above 70
+Bollinger Band mean reversion with a 20-day window and 2 standard deviations
+MACD line crossing its signal line
+20-day breakout that goes long at new highs and short at new lows
+z-score mean reversion on the closing price
+12-month momentum that skips the most recent month
+volatility targeting at 10 percent yearly volatility on top of a trend signal
+buy after three down days in a row and hold for two days
+logistic regression that predicts whether the day goes up from recent returns
+random forest that predicts the direction from technical indicators
+linear regression slope of the last 20 closes as a trend signal
+stochastic oscillator with oversold and overbought levels
+turtle trading with a 55-day entry and a 20-day exit
+Keltner channel breakout using average true range
+buy when volume is unusually high and the price closes up
+gap trading based on the open against the previous close
+support and resistance levels found from local minima and maxima
+double bottom pattern detection
+hold only when the 5-day average is above the 20-day average and volume is rising
+regime filter that is long in low volatility and flat in high volatility
+gradient boosting model that predicts the next move from lagged features
+k-means clustering of market regimes, long in the best regime
+smooth the price with a filter and trade its turning points
+buy when the price is in the lowest 20 percent of its range
+trend following with a trailing stop of 5 percent
+mean reversion to VWAP
+ADX above 25 as a trend filter with directional movement for direction
+seasonality strategy that holds in the months with the best average return
+day of week strategy that holds on the weekdays with the best average return
+Ichimoku cloud strategy
+parabolic SAR trend following
+on-balance volume trend confirmation
+Donchian channel with a volatility filter
+pairs-style spread between the price and its 100-day average with entry and exit thresholds
+Kalman filter estimate of the trend, long when the slope is positive
+weekly trend filter built from daily prices, with daily entries
+candlestick strategy that buys bullish engulfing patterns
+Williams %R mean reversion
+rate of change momentum with a threshold chosen from the data
+position size scaled between -1 and 1 by normalized momentum
+Fibonacci retracement levels from the recent swing high and swing low
+exponential moving average ribbon using 8, 13, 21 and 55 days
+buy the dip when the price is 10 percent below its peak and sell at a new peak
+ensemble vote of momentum, mean reversion and breakout signals
+support vector machine classifier on scaled indicators
+overnight strategy that depends on yesterday's close against the day's range
+Hurst exponent that switches between trend following and mean reversion
+grid search for the best moving average lengths, then trade the best pair
+neural network style model with scikit-learn MLPClassifier on the last 10 returns

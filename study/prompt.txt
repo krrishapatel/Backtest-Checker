@@ -1,0 +1,5 @@
+Write a Python trading strategy: {idea}.
+
+Write one function, strategy(df). df is a pandas DataFrame of daily prices for one stock, with a date index and the columns open, high, low, close, volume.
+Return a pandas Series with the same index as df: the position held during each day (1 long, 0 flat, -1 short, fractions allowed). The position on a day earns that day's return, from the previous close to that day's close.
+You can use numpy, pandas and scikit-learn. Reply with only the Python code.
