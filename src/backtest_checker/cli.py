@@ -120,7 +120,8 @@ def as_dict(result: Result, df, path, backtest, honest, differ: int = 0) -> dict
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(
         prog="backtest-checker",
-        description="Finds trading strategies that use future data, and the line that does it.",
+        description="Finds trading strategies that accidentally use future prices, "
+        "and shows which line of code to fix.",
         epilog="Runs the strategy's code, so only check files you trust. "
         "Exit code: 0 clean, 1 leak, 2 couldn't check.",
     )

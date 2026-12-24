@@ -1,6 +1,6 @@
 # Backtest Checker
 
-Finds trading strategies that use future data, and the line that does it.
+Finds trading strategies that accidentally use future prices, and shows which line of code to fix.
 
 A backtest replays a strategy on old prices. If the code uses a price before that day had happened, the results look great and mean nothing. One missing `.shift(1)` is enough. Here is a simple strategy with that mistake, run on random prices that nobody could predict:
 

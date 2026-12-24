@@ -1,7 +1,7 @@
 [project]
 name = "backtest-checker"
 version = "0.1.0"
-description = "Finds trading strategies that use future data, and the line that does it."
+description = "Finds trading strategies that accidentally use future prices, and shows which line of code to fix."
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.26", "pandas>=2.1"]
 

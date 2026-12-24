@@ -1,4 +1,7 @@
-"""Finds trading strategies that use future data, and the line that does it."""
+"""Finds trading strategies that accidentally use future prices.
+
+Shows which line of code to fix.
+"""
 
 from .check import Leak, Result, StrategyError, check
 from .data import load_csv, random_prices

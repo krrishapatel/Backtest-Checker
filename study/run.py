@@ -48,7 +48,7 @@ def one(job):
     base = {"model": file.parent.name, "strategy": file.stem, "seed": seed}
     try:
         p = subprocess.run(cmd, capture_output=True, text=True, timeout=300)
-        text = p.stdout.split("@@")[-1].strip()
+        text = p.stdout.split("@@")[-1].strip().replace(f"{HERE.parent}/", "")
         return base | json.loads(text)
     except subprocess.TimeoutExpired:
         return base | {"verdict": "ERROR", "message": "took too long"}
