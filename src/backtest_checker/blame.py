@@ -79,6 +79,10 @@ class _Source:
         except (OSError, TypeError, SyntaxError) as e:
             raise LookupError("source not available") from e
         self.lines = text.splitlines()
+        self.functions = {n.name: n for n in ast.walk(tree) if isinstance(n, ast.FunctionDef)}
+        self.parent: dict[ast.AST, ast.AST] = {
+            child: node for node in ast.walk(tree) for child in ast.iter_child_nodes(node)
+        }
         self.owner: dict[int, ast.stmt] = {}
         for node in ast.walk(tree):
             if isinstance(node, ast.stmt):
@@ -242,19 +246,21 @@ def _differs(a, b) -> bool:
 
 
 def _changes(one: _Recorder, two: _Recorder):
-    """First statement at which each variable's known rows differ, in execution order."""
+    """First statement at which each variable's known rows differ, in execution order.
+
+    Both maps are keyed by (function, variable, column).
+    """
     rows, numbers = {}, {}
     for key, at in sorted(one.order.items(), key=lambda kv: kv[1]):
-        pairs = [
-            (one.first.get((*key, i)), two.first.get((*key, i))) for i in range(KEEP_FIRST)
-        ]
+        pairs = [(one.first.get((*key, i)), two.first.get((*key, i))) for i in range(KEEP_FIRST)]
         pairs.append((one.last.get(key), two.last.get(key)))
         for a, b in pairs:
             if a is None or b is None:
                 continue
             for label in a.keys() & b.keys():
                 if _differs(a[label], b[label]):
-                    (numbers if label[1] == "scalar" else rows).setdefault(label, (at, key[1]))
+                    found = numbers if label[1] == "scalar" else rows
+                    found.setdefault((key[0], *label), (at, key[1]))
     return rows, numbers
 
 
@@ -272,26 +278,123 @@ def _fitted_before(src: _Source, names: set[str], line: int) -> int | None:
     return None
 
 
-def _walk_back(src, rows, numbers, line) -> list[int]:
+def _walk_back(src, rows, numbers, func, line, inside=()) -> list[int]:
+    """Follow changed variables from `line` back to the first statement that changed one."""
     trail = [line]
     while True:
         names, labels = src.uses(trail[-1])
-        options = []
-        for (name, col), (at, where) in rows.items():
-            if name in names and (col is None or col in labels or col.isdigit()):
-                if where not in trail:
-                    options.append((at, where))
-        if not options:
-            for (name, _), (at, where) in numbers.items():
-                if name in names and where not in trail:
-                    options.append((at, where))
-        if not options:
-            fitted = _fitted_before(src, names, trail[-1])
-            if fitted and fitted not in trail:
-                trail.append(fitted)
-            return trail
-        earlier = [o for o in options if o[1] < trail[-1]] or options
-        trail.append(max(earlier)[1])
+        for found in (rows, numbers):
+            options = [
+                (at, where, name)
+                for (f, name, col), (at, where) in found.items()
+                if f == func and name in names and where not in trail
+                and (found is numbers or col is None or col in labels or col.isdigit())
+            ]
+            if options:
+                break
+        if options:
+            _, where, name = max([o for o in options if o[1] < trail[-1]] or options)
+            where = _inside_loop(src, where, name)
+            if where not in trail:
+                trail.append(where)
+                continue
+        fitted = _fitted_before(src, names, trail[-1])
+        if fitted and fitted not in trail:
+            trail.append(fitted)
+        break
+
+    # The line may only be calling a helper in the same file. Look inside it.
+    names, _ = src.uses(trail[-1])
+    for helper in names & src.functions.keys():
+        hit = rows.get((helper, "return", None))
+        if hit and helper not in (func, *inside) and hit[1] not in trail:
+            trail += _walk_back(src, rows, numbers, helper, hit[1], (func, *inside))
+            break
+    trail[-1] = _enclosing_test(src, trail[-1])
+    return trail
+
+
+def _writes(node: ast.stmt, name: str) -> bool:
+    """Whether a statement assigns to `name`, writes into it, or appends to it."""
+    if isinstance(node, (ast.Assign, ast.AugAssign, ast.AnnAssign)):
+        targets = node.targets if isinstance(node, ast.Assign) else [node.target]
+        for target in targets:
+            for part in target.elts if isinstance(target, ast.Tuple) else [target]:
+                while isinstance(part, (ast.Subscript, ast.Attribute)):
+                    part = part.value
+                if isinstance(part, ast.Name) and part.id == name:
+                    return True
+    if isinstance(node, ast.Expr) and isinstance(node.value, ast.Call):
+        f = node.value.func
+        return (
+            isinstance(f, ast.Attribute) and f.attr in ("append", "extend")
+            and isinstance(f.value, ast.Name) and f.value.id == name
+        )
+    return False
+
+
+def _inside_loop(src: _Source, line: int, name: str) -> int:
+    """A change noticed at a loop header was made by a statement in its body."""
+    node = src.owner.get(line)
+    if isinstance(node, (ast.For, ast.While)):
+        inside = [n.lineno for n in ast.walk(node) if isinstance(n, ast.stmt) and _writes(n, name)]
+        if inside:
+            return max(inside)
+    return line
+
+
+def _enclosing_test(src: _Source, line: int) -> int:
+    """`pos[i] = 1` under an `if` isn't the mistake; the test that allowed it is."""
+    node = src.owner.get(line)
+    value = getattr(node, "value", None)
+    if value is None or isinstance(node, ast.Return):
+        return line
+    if isinstance(value, ast.Call) and isinstance(node, ast.Expr):
+        value = value.args[0] if value.args else value
+    if any(isinstance(n, (ast.Name, ast.Subscript)) for n in ast.walk(value)):
+        return line
+    while node in src.parent:
+        node = src.parent[node]
+        if isinstance(node, ast.If):
+            return node.lineno
+        if isinstance(node, ast.FunctionDef):
+            break
+    return line
+
+
+DECIDES = (ast.Compare, ast.BinOp, ast.BoolOp, ast.IfExp)
+DECIDING_CALLS = {"where", "select", "sign", "predict", "diff", "pct_change", "clip", "tanh"}
+
+
+def _decision(src: _Source, line: int) -> int:
+    """Walk back from the return to the statement that actually picks the position."""
+    seen = {line}
+    while True:
+        node = src.owner.get(line)
+        body = getattr(node, "value", None)
+        parts = list(ast.walk(body)) if body is not None else []
+        if any(
+            isinstance(p, DECIDES)
+            or (isinstance(p, ast.Call) and getattr(p.func, "attr", "") in DECIDING_CALLS)
+            for p in parts
+        ):
+            return line
+        names, _ = src.uses(line)
+        before = [
+            n.lineno
+            for n in {id(v): v for v in src.owner.values()}.values()
+            if n.lineno < line and any(_writes(n, name) for name in names)
+        ]
+        inside = src.functions.values()
+        home = next((f for f in inside if f.lineno <= line <= f.end_lineno), None)
+        before = [b for b in before if home is None or b > home.lineno]
+        if not before or max(before) in seen:
+            return _enclosing_test(src, line)
+        line = max(before)
+        seen.add(line)
+        test = _enclosing_test(src, line)
+        if test != line:
+            return test
 
 
 def find_cause(strategy, df: pd.DataFrame, result) -> Cause | None:
@@ -314,20 +417,19 @@ def find_cause(strategy, df: pd.DataFrame, result) -> Cause | None:
     except Exception:
         return None
 
-    rows, numbers = _changes(one, two)
     entry = inspect.unwrap(strategy).__name__
-    outputs = [k[1] for k in one.order if k[0] == entry and "return" in src.code(k[1])]
-    if not outputs:
+    ends = [k[1] for k in one.order if k[0] == entry and src.code(k[1]).startswith("return")]
+    if not ends:
         return None
-    end = outputs[-1]
+    end = ends[-1]
+    rows, numbers = _changes(one, two)
+    trail = _walk_back(src, rows, numbers, entry, end)
 
-    if result.same_day or not rows:
+    if len(trail) == 1 and (entry, "return", None) not in rows:
         why, fix = SAME_DAY.get(timing, ("uses data from later days", "only use earlier rows"))
-        names, _ = src.uses(end)
-        line = _last_assignment(src, names, end)
-        return Cause(line, src.code(line), why, fix)
+        line = _decision(src, end)
+        return Cause(line, src.code(line), why, fix, [(line, src.code(line))])
 
-    trail = _walk_back(src, rows, numbers, end)
     line = trail[-1]
     code = src.code(line)
     for pattern, why, fix in PATTERNS:
@@ -336,24 +438,3 @@ def find_cause(strategy, df: pd.DataFrame, result) -> Cause | None:
     else:
         why, fix = "lets later rows change earlier ones", "only use rows up to each day"
     return Cause(line, code, why, fix, [(i, src.code(i)) for i in sorted(set(trail))])
-
-
-def _last_assignment(src: _Source, names: set[str], end: int) -> int:
-    """For a missing shift, point at the line that builds the returned positions."""
-    if re.search(r"[(\[]", src.code(end).replace("return", "", 1)):
-        code = src.code(end)
-        if not re.fullmatch(r"return \w+(\[['\"]\w+['\"]\]|\.\w+\(.*\))*", code):
-            return end
-    for i in range(end - 1, 0, -1):
-        node = src.owner.get(i)
-        if node is None or node.lineno != i:
-            continue
-        if isinstance(node, (ast.Assign, ast.AugAssign, ast.AnnAssign)):
-            targets = node.targets if isinstance(node, ast.Assign) else [node.target]
-            for t in targets:
-                for sub in ast.walk(t):
-                    if isinstance(sub, ast.Name) and sub.id in names:
-                        return i
-        elif isinstance(node, ast.FunctionDef):
-            break
-    return end

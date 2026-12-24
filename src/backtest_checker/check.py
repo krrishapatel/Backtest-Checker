@@ -115,8 +115,9 @@ def moved(a: np.ndarray, b: np.ndarray, upto: int) -> np.ndarray:
 
 def choose_cuts(base: np.ndarray, n: int, even: int = 8, busy: int = 12) -> list[int]:
     """Evenly spaced days, plus days next to a trade, where decisions are easiest to tip."""
-    lo, hi = max(5, n // 8), n - 3
-    cuts = set(np.linspace(lo, hi, even).astype(int).tolist())
+    lo, hi = 5, n - 3
+    cuts = set(np.linspace(n // 8, hi, even).astype(int).tolist())
+    cuts.update(c for c in (10, 25, 45) if c < hi)  # warm-up days, where gaps get filled
     trades = np.flatnonzero(np.diff(base)) + 1
     trades = trades[(trades > lo) & (trades < hi)]
     if len(trades):
