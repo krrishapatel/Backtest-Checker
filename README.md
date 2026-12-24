@@ -65,7 +65,7 @@ Pass a `.java` or `.cpp` file and it gets compiled for you. Any other program wo
 backtest-checker examples/MissingShift.java examples/clean.cpp
 ```
 
-You get the same check, proof and replay. Naming the exact line works for Python.
+You get the same check, proof and replay. Naming the exact line works for Python. Java takes a moment to start, so its replay needs `--max-seconds 300`.
 
 From Python:
 
@@ -102,6 +102,12 @@ It tests what the code does, so it works on loops, helper functions, pandas, Num
 | Used future data | **0 of 50** | **17 of 19** |
 
 Llama's most common mistake, 13 of the 17, was using a day's own prices to choose that day's position. Its weekly trend strategy showed a Sharpe ratio of 7.1 on random prices. Replayed day by day, it was -1.3.
+
+**Strategies people share on GitHub.** I ran 139 strategies from 7 public repos, and 121 of them traded enough to judge. Freqtrade keeps four strategies in a folder labelled as using future data, as a puzzle for readers. The checker flagged all four and pointed at the cause each time. It also found a new one in a repo with over 11,000 stars.
+
+**Indicator libraries.** I checked 523 indicators from 5 libraries and found bugs in three of them. A common one: `iloc[i - 2]` on the second row means row -1, which Python reads as the last day in the file.
+
+[Scripts and every result](study/public)
 
 ```bash
 python tests/scoreboard.py          # planted mistakes
