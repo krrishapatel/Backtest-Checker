@@ -1,0 +1,3537 @@
+[
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "aberration",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "accbands",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "ad",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "adosc",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "adx",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "alma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "amat",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "ao",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "aobv",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "apo",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "aroon",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "atr",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "bbands",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "bias",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "bop",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "brar",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "cci",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "cdl_pattern",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "cdl_z",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "cfo",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "cg",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "chop",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "cksp",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "cmf",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "cmo",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "coppock",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "cti",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "decay",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "decreasing",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "dema",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "donchian",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "dpo",
+  "verdict": "LEAK",
+  "columns": {
+   "DPO_20": {
+    "first_row": 110,
+    "last_row": 450,
+    "furthest_back": 10
+   }
+  }
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "ebsw",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "efi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "ema",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "entropy",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "eom",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "er",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "eri",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "fisher",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "fwma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "ha",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "hilo",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "hl2",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "hlc3",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "hma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "hwc",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "ichimoku",
+  "verdict": "LEAK",
+  "columns": {
+   "ICS_26": {
+    "first_row": 95,
+    "last_row": 450,
+    "furthest_back": 25
+   }
+  }
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "increasing",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "inertia",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "jma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "kama",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "kc",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "kdj",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "kst",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "kurtosis",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "kvo",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "linreg",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "log_return",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "long_run",
+  "verdict": "SKIPPED",
+  "message": "TypeError: needs fast"
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "macd",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "mad",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "massi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "mcgd",
+  "verdict": "SKIPPED",
+  "message": "AttributeError: 'Series' object has no attribute '_append'"
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "median",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "mfi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "midpoint",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "midprice",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "mom",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "natr",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "nvi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "obv",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "ohlc4",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "pdist",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "percent_return",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "pgo",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "ppo",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "psar",
+  "verdict": "LEAK",
+  "columns": {
+   "PSARs_0.02_0.2": {
+    "first_row": 14,
+    "last_row": 32,
+    "furthest_back": 436
+   },
+   "PSARl_0.02_0.2": {
+    "first_row": 1,
+    "last_row": 24,
+    "furthest_back": 449
+   },
+   "PSARr_0.02_0.2": {
+    "first_row": 14,
+    "last_row": 25,
+    "furthest_back": 436
+   },
+   "PSARaf_0.02_0.2": {
+    "first_row": 14,
+    "last_row": 32,
+    "furthest_back": 436
+   }
+  }
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "psl",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "pvi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "pvo",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "pvol",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "pvr",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "pvt",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "pwma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "qqe",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "qstick",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "quantile",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "rma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "roc",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "rsi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "rsx",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "rvgi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "rvi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "short_run",
+  "verdict": "SKIPPED",
+  "message": "TypeError: needs fast"
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "sinwma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "skew",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "slope",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "sma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "smi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "squeeze",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "squeeze_pro",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "ssf",
+  "verdict": "LEAK",
+  "columns": {
+   "SSF_10_2": {
+    "first_row": 0,
+    "last_row": 27,
+    "furthest_back": 450
+   }
+  }
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "stc",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "stdev",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "stoch",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "stochrsi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "supertrend",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "swma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "t3",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "td_seq",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "tema",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "thermo",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "tos_stdevall",
+  "verdict": "LEAK",
+  "columns": {
+   "TOS_STDEVALL_LR": {
+    "first_row": 0,
+    "last_row": 450,
+    "furthest_back": 450
+   },
+   "TOS_STDEVALL_U_1": {
+    "first_row": 0,
+    "last_row": 450,
+    "furthest_back": 450
+   },
+   "TOS_STDEVALL_U_3": {
+    "first_row": 0,
+    "last_row": 450,
+    "furthest_back": 450
+   },
+   "TOS_STDEVALL_L_1": {
+    "first_row": 0,
+    "last_row": 450,
+    "furthest_back": 450
+   },
+   "TOS_STDEVALL_L_2": {
+    "first_row": 0,
+    "last_row": 450,
+    "furthest_back": 450
+   },
+   "TOS_STDEVALL_U_2": {
+    "first_row": 0,
+    "last_row": 450,
+    "furthest_back": 450
+   },
+   "TOS_STDEVALL_L_3": {
+    "first_row": 0,
+    "last_row": 450,
+    "furthest_back": 450
+   }
+  }
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "trima",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "trix",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "true_range",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "tsi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "tsignals",
+  "verdict": "SKIPPED",
+  "message": "TypeError: needs trend"
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "ttm_trend",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "ui",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "uo",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "variance",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "vhf",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "vidya",
+  "verdict": "SKIPPED",
+  "message": "TypeError: Invalid value '1.7833917505992152' for dtype 'int64'"
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "vortex",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "vwap",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "vwma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "wcp",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "willr",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "wma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "xsignals",
+  "verdict": "SKIPPED",
+  "message": "TypeError: needs signal"
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "zlma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ft-pandas-ta",
+  "indicator": "zscore",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "aberration",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "accbands",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "acos",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ad",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "add",
+  "verdict": "SKIPPED",
+  "message": "TypeError: needs series_a"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "adosc",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "adx",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "adxr",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "alma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "amat",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ao",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "aobv",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "apo",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "aroon",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "asin",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "atan",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "atr",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "avgprice",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "avolume",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "bbands",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "beta",
+  "verdict": "SKIPPED",
+  "message": "ValueError: beta() requires a 'benchmark' Series; it has no default"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "bias",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "bop",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "brar",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cci",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_doji",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_inside",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_z",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ce",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ceil",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cfo",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cg",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "chop",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cksp",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cmf",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cmo",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "coppock",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "correl",
+  "verdict": "SKIPPED",
+  "message": "ValueError: correl() requires a 'benchmark' Series; it has no default"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cos",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cosh",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cpr",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cti",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cvi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "decay",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "decreasing",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "dema",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "div",
+  "verdict": "SKIPPED",
+  "message": "TypeError: needs series_a"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "dm",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "donchian",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "dpo",
+  "verdict": "LEAK",
+  "columns": {
+   "DPO_20": {
+    "first_row": 110,
+    "last_row": 450,
+    "furthest_back": 10
+   }
+  }
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "drawdown",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "dsp",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "dx",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ebsw",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "edecay",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "efi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ema",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "emv",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "entropy",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "eom",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "er",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "eri",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "exp",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "fisher",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "floor",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "fosc",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "fwma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ha",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "hilo",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "hl2",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "hlc3",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "hma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ht_dcperiod",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ht_dcphase",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ht_phasor",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ht_sine",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ht_trendline",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ht_trendmode",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "hvol",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "hwc",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "hwma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ichimoku",
+  "verdict": "LEAK",
+  "columns": {
+   "ICS_26": {
+    "first_row": 95,
+    "last_row": 450,
+    "furthest_back": 25
+   }
+  }
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "increasing",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "inertia",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "jma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "kama",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "kc",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "kdj",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "kst",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "kurtosis",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "kvo",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "linreg",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "linregangle",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "linregintercept",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "linregslope",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ln",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "log10",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "log_return",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "long_run",
+  "verdict": "SKIPPED",
+  "message": "TypeError: needs fast"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "lrsi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "macd",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "macdext",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "macdfix",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "mad",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "mama",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "marketfi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "massi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "mavp",
+  "verdict": "SKIPPED",
+  "message": "TypeError: needs periods"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "maxindex",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "mcgd",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "md",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "median",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "medprice",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "mfi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "midpoint",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "midprice",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "minindex",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "minmax",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "minmaxindex",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "minus_dm",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "mmar",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "mom",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "msw",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "mult",
+  "verdict": "SKIPPED",
+  "message": "TypeError: needs series_a"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "natr",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "npabs",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "npround",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "nvi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "obv",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ohlc4",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "pdist",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "percent_return",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "pgo",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "plus_dm",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "pmax",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "po",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ppo",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "psar",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "psl",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "pvi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "pvo",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "pvol",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "pvr",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "pvt",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "pwma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "qqe",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "qstick",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "quantile",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rainbow",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "roc",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rocp",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rocr",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rocr100",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rolling_max",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rolling_min",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rolling_sum",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rsi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rsx",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rvgi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rvi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "sarext",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "short_run",
+  "verdict": "SKIPPED",
+  "message": "TypeError: needs fast"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "sin",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "sinh",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "sinwma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "skew",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "slope",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "sma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "smc_sweep",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "smi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "sqrt",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "squeeze",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "squeeze_pro",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ssf",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "stc",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "stderr",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "stdev",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "stoch",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "stochf",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "stochrsi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "sub",
+  "verdict": "SKIPPED",
+  "message": "TypeError: needs series_a"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "supertrend",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "swma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "t3",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "tan",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "tanh",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "td_seq",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "tema",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "thermo",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "todeg",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "torad",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "tos_stdevall",
+  "verdict": "LEAK",
+  "columns": {
+   "TOS_STDEVALL_L_3": {
+    "first_row": 0,
+    "last_row": 450,
+    "furthest_back": 450
+   },
+   "TOS_STDEVALL_U_3": {
+    "first_row": 0,
+    "last_row": 450,
+    "furthest_back": 450
+   },
+   "TOS_STDEVALL_U_2": {
+    "first_row": 0,
+    "last_row": 450,
+    "furthest_back": 450
+   },
+   "TOS_STDEVALL_LR": {
+    "first_row": 0,
+    "last_row": 450,
+    "furthest_back": 450
+   },
+   "TOS_STDEVALL_L_1": {
+    "first_row": 0,
+    "last_row": 450,
+    "furthest_back": 450
+   },
+   "TOS_STDEVALL_U_1": {
+    "first_row": 0,
+    "last_row": 450,
+    "furthest_back": 450
+   },
+   "TOS_STDEVALL_L_2": {
+    "first_row": 0,
+    "last_row": 450,
+    "furthest_back": 450
+   }
+  }
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "trima",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "trix",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "trixh",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "true_range",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "trunc",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "tsf",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "tsi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "tsignals",
+  "verdict": "SKIPPED",
+  "message": "TypeError: needs trend"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ttm_trend",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "typprice",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ui",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "uo",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "variance",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "vfi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "vhf",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "vidya",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "vortex",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "vosc",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "vp",
+  "verdict": "LEAK",
+  "columns": {
+   "neg_volume": {
+    "first_row": 2,
+    "last_row": 9,
+    "furthest_back": 443
+   },
+   "high_close": {
+    "first_row": 2,
+    "last_row": 9,
+    "furthest_back": 443
+   },
+   "low_close": {
+    "first_row": 2,
+    "last_row": 9,
+    "furthest_back": 443
+   },
+   "mean_close": {
+    "first_row": 2,
+    "last_row": 9,
+    "furthest_back": 443
+   },
+   "pos_volume": {
+    "first_row": 2,
+    "last_row": 9,
+    "furthest_back": 443
+   },
+   "total_volume": {
+    "first_row": 2,
+    "last_row": 9,
+    "furthest_back": 443
+   }
+  }
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "vwap",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "vwma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "vwmacd",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "wad",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "wcp",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "willr",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "wma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "xsignals",
+  "verdict": "SKIPPED",
+  "message": "TypeError: needs signal"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "zlma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "zscore",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.adx",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.adx_neg",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.adx_pos",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.aroon_down",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.aroon_up",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.cci",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.dpo",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.ema_indicator",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.ichimoku_a",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.ichimoku_b",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.ichimoku_base_line",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.ichimoku_conversion_line",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.kst",
+  "verdict": "LEAK",
+  "columns": {
+   "kst": {
+    "first_row": 14,
+    "last_row": 43,
+    "furthest_back": 436
+   }
+  }
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.kst_sig",
+  "verdict": "LEAK",
+  "columns": {
+   "kst_sig": {
+    "first_row": 14,
+    "last_row": 51,
+    "furthest_back": 436
+   }
+  }
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.macd",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.macd_diff",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.macd_signal",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.mass_index",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.psar_down",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.psar_down_indicator",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.psar_up",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.psar_up_indicator",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.sma_indicator",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.stc",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.trix",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.vortex_indicator_neg",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.vortex_indicator_pos",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.trend.wma_indicator",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.momentum.awesome_oscillator",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.momentum.kama",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.momentum.ppo",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.momentum.ppo_hist",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.momentum.ppo_signal",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.momentum.pvo",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.momentum.pvo_hist",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.momentum.pvo_signal",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.momentum.roc",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.momentum.rsi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.momentum.stoch",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.momentum.stoch_signal",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.momentum.stochrsi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.momentum.stochrsi_d",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.momentum.stochrsi_k",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.momentum.tsi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.momentum.ultimate_oscillator",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.momentum.williams_r",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volatility.average_true_range",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volatility.bollinger_hband",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volatility.bollinger_hband_indicator",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volatility.bollinger_lband",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volatility.bollinger_lband_indicator",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volatility.bollinger_mavg",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volatility.bollinger_pband",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volatility.bollinger_wband",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volatility.donchian_channel_hband",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volatility.donchian_channel_lband",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volatility.donchian_channel_mband",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volatility.donchian_channel_pband",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volatility.donchian_channel_wband",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volatility.keltner_channel_hband",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volatility.keltner_channel_hband_indicator",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volatility.keltner_channel_lband",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volatility.keltner_channel_lband_indicator",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volatility.keltner_channel_mband",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volatility.keltner_channel_pband",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volatility.keltner_channel_wband",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volatility.ulcer_index",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volume.acc_dist_index",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volume.chaikin_money_flow",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volume.ease_of_movement",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volume.force_index",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volume.money_flow_index",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volume.negative_volume_index",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volume.on_balance_volume",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volume.sma_ease_of_movement",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volume.volume_price_trend",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.volume.volume_weighted_average_price",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.others.cumulative_return",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.others.daily_log_return",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "ta",
+  "indicator": "ta.others.daily_return",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "ADL",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "ADX",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "ALMA",
+  "verdict": "SKIPPED",
+  "message": "NotImplementedError: "
+ },
+ {
+  "library": "finta",
+  "indicator": "AO",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "APZ",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "ATR",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "BASP",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "BASPN",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "BBANDS",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "BBWIDTH",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "BOP",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "CCI",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "CFI",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "CHAIKIN",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "CHANDELIER",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "CMO",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "COPP",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "DEMA",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "DMI",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "DO",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "DYMI",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "EBBP",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "EFI",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "EMA",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "EMV",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "ER",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "EVSTC",
+  "verdict": "SKIPPED",
+  "message": "AttributeError: 'Series' object has no attribute 'iteritems'"
+ },
+ {
+  "library": "finta",
+  "indicator": "EVWMA",
+  "verdict": "SKIPPED",
+  "message": "AttributeError: 'Series' object has no attribute 'iteritems'"
+ },
+ {
+  "library": "finta",
+  "indicator": "EV_MACD",
+  "verdict": "SKIPPED",
+  "message": "AttributeError: 'Series' object has no attribute 'iteritems'"
+ },
+ {
+  "library": "finta",
+  "indicator": "FISH",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "FRAMA",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "FVE",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "HMA",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "ICHIMOKU",
+  "verdict": "LEAK",
+  "columns": {
+   "CHIKOU": {
+    "first_row": 95,
+    "last_row": 450,
+    "furthest_back": 25
+   }
+  }
+ },
+ {
+  "library": "finta",
+  "indicator": "IFT_RSI",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "KAMA",
+  "verdict": "SKIPPED",
+  "message": "AttributeError: 'Series' object has no attribute 'iteritems'"
+ },
+ {
+  "library": "finta",
+  "indicator": "KC",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "KST",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "LWMA",
+  "verdict": "SKIPPED",
+  "message": "TypeError: needs period"
+ },
+ {
+  "library": "finta",
+  "indicator": "MACD",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "MAMA",
+  "verdict": "SKIPPED",
+  "message": "NotImplementedError: "
+ },
+ {
+  "library": "finta",
+  "indicator": "MFI",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "MI",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "MOBO",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "MOM",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "MSD",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "OBV",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "PERCENT_B",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "PIVOT",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "PIVOT_FIB",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "PPO",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "PSAR",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "PZO",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "QSTICK",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "ROC",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "RSI",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "SAR",
+  "verdict": "LEAK",
+  "columns": {
+   "0": {
+    "first_row": 0,
+    "last_row": 22,
+    "furthest_back": 450
+   }
+  }
+ },
+ {
+  "library": "finta",
+  "indicator": "SMA",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "SMM",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "SMMA",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "SQZMI",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "SSMA",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "STC",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "STOCH",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "STOCHD",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "STOCHRSI",
+  "verdict": "LEAK",
+  "columns": {
+   "14 period stochastic RSI.": {
+    "first_row": 14,
+    "last_row": 450,
+    "furthest_back": 436
+   }
+  }
+ },
+ {
+  "library": "finta",
+  "indicator": "SWI",
+  "verdict": "SKIPPED",
+  "message": "NotImplementedError: "
+ },
+ {
+  "library": "finta",
+  "indicator": "TEMA",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "TMF",
+  "verdict": "SKIPPED",
+  "message": "NotImplementedError: "
+ },
+ {
+  "library": "finta",
+  "indicator": "TP",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "TR",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "TRIMA",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "TRIX",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "TSI",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "UO",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "VAMA",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "VBM",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "VFI",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "VIDYA",
+  "verdict": "SKIPPED",
+  "message": "NotImplementedError: "
+ },
+ {
+  "library": "finta",
+  "indicator": "VORTEX",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "VPT",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "VWAP",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "VW_MACD",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "VZO",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "WILLIAMS",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "WILLIAMS_FRACTAL",
+  "verdict": "LEAK",
+  "columns": {
+   "BearishFractal": {
+    "first_row": 120,
+    "last_row": 450,
+    "furthest_back": 0
+   },
+   "BullishFractal": {
+    "first_row": 119,
+    "last_row": 119,
+    "furthest_back": 1
+   }
+  }
+ },
+ {
+  "library": "finta",
+  "indicator": "WMA",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "WOBV",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "WTO",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "finta",
+  "indicator": "ZLEMA",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "technical",
+  "indicator": "technical.indicators.indicators.MADR",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "technical",
+  "indicator": "technical.indicators.indicators.PMAX",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "technical",
+  "indicator": "technical.indicators.indicators.RMI",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "technical",
+  "indicator": "technical.indicators.indicators.SSLChannels",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "technical",
+  "indicator": "technical.indicators.indicators.TKE",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "technical",
+  "indicator": "technical.indicators.indicators.VIDYA",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "technical",
+  "indicator": "technical.indicators.indicators.fibonacci_retracements",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "technical",
+  "indicator": "technical.indicators.indicators.ichimoku",
+  "verdict": "SKIPPED",
+  "message": "TypeError: returned nothing"
+ },
+ {
+  "library": "technical",
+  "indicator": "technical.indicators.indicators.laguerre",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "technical",
+  "indicator": "technical.indicators.indicators.madrid_sqz",
+  "verdict": "SKIPPED",
+  "message": "TypeError: needs datafame"
+ },
+ {
+  "library": "technical",
+  "indicator": "technical.indicators.indicators.mmar",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "technical",
+  "indicator": "technical.indicators.indicators.osc",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "technical",
+  "indicator": "technical.indicators.indicators.return_on_investment",
+  "verdict": "SKIPPED",
+  "message": "KeyError: 'buy'"
+ },
+ {
+  "library": "technical",
+  "indicator": "technical.indicators.indicators.stc",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "technical",
+  "indicator": "technical.indicators.indicators.td_sequential",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "technical",
+  "indicator": "technical.indicators.indicators.tv_alma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "technical",
+  "indicator": "technical.indicators.indicators.tv_hma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "technical",
+  "indicator": "technical.indicators.indicators.tv_trama",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "technical",
+  "indicator": "technical.indicators.indicators.tv_wma",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "technical",
+  "indicator": "technical.indicators.indicators.vfi",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "technical",
+  "indicator": "technical.indicators.indicators.vpci",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "technical",
+  "indicator": "technical.indicators.indicators.vpcii",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "technical",
+  "indicator": "technical.indicators.indicators.vwmacd",
+  "verdict": "CLEAN",
+  "columns": {}
+ },
+ {
+  "library": "technical",
+  "indicator": "technical.trendline.gentrends",
+  "verdict": "LEAK",
+  "columns": {
+   "Min Line": {
+    "first_row": 0,
+    "last_row": 450,
+    "furthest_back": 450
+   },
+   "Max Line": {
+    "first_row": 0,
+    "last_row": 450,
+    "furthest_back": 450
+   }
+  }
+ },
+ {
+  "library": "technical",
+  "indicator": "technical.trendline.segtrends",
+  "verdict": "LEAK",
+  "columns": {
+   "Min Line": {
+    "first_row": 0,
+    "last_row": 450,
+    "furthest_back": 450
+   },
+   "Max Line": {
+    "first_row": 0,
+    "last_row": 450,
+    "furthest_back": 450
+   }
+  }
+ }
+]

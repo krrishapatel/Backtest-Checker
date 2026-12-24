@@ -1,0 +1,1310 @@
+[
+ {
+  "repo": "bustillo/freqtrade-strategies",
+  "commit": "4734aa619a46",
+  "file": "ZaratustraDCA/ZaratustraDCA2_06.py",
+  "strategy": "ZaratustraDCA2_06",
+  "verdict": "CLEAN",
+  "signals": 44,
+  "columns_changed": []
+ },
+ {
+  "repo": "bustillo/freqtrade-strategies",
+  "commit": "4734aa619a46",
+  "file": "ZaratustraDCA/ZaratustraDCA2_07.py",
+  "strategy": "ZaratustraDCA2_07",
+  "verdict": "CLEAN",
+  "signals": 44,
+  "columns_changed": []
+ },
+ {
+  "repo": "bustillo/freqtrade-strategies",
+  "commit": "4734aa619a46",
+  "file": "ZaratustraDCA/ZaratustraDCA5.py",
+  "strategy": "ZaratustraDCA5",
+  "verdict": "CLEAN",
+  "signals": 411,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/AlmgrenChrissStrategy.py",
+  "strategy": "AlmgrenChrissStrategy",
+  "verdict": "CLEAN",
+  "signals": 1029,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/Bandtastic.py",
+  "strategy": "Bandtastic",
+  "verdict": "CLEAN",
+  "signals": 618,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/BreakEven.py",
+  "strategy": "BreakEven",
+  "verdict": "IDLE",
+  "signals": 0,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/CustomStoplossWithPSAR.py",
+  "strategy": "CustomStoplossWithPSAR",
+  "verdict": "CLEAN",
+  "signals": 800,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/Diamond.py",
+  "strategy": "Diamond",
+  "verdict": "CLEAN",
+  "signals": 48,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/FixedRiskRewardLoss.py",
+  "strategy": "FixedRiskRewardLoss",
+  "verdict": "CLEAN",
+  "signals": 1500,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/GodStra.py",
+  "strategy": "GodStra",
+  "verdict": "IDLE",
+  "signals": 0,
+  "columns_changed": [
+   "trend_vortex_ind_pos",
+   "trend_vortex_ind_neg",
+   "trend_vortex_ind_diff",
+   "trend_trix",
+   "trend_dpo",
+   "trend_kst",
+   "trend_kst_sig",
+   "trend_kst_diff",
+   "trend_visual_ichimoku_a",
+   "trend_visual_ichimoku_b",
+   "momentum_kama"
+  ]
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/Heracles.py",
+  "strategy": "Heracles",
+  "verdict": "CLEAN",
+  "signals": 714,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/HourBasedStrategy.py",
+  "strategy": "HourBasedStrategy",
+  "verdict": "CLEAN",
+  "signals": 1248,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/InformativeSample.py",
+  "strategy": "InformativeSample",
+  "verdict": "CLEAN",
+  "signals": 1327,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/MultiMa.py",
+  "strategy": "MultiMa",
+  "verdict": "CLEAN",
+  "signals": 971,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/PatternRecognition.py",
+  "strategy": "PatternRecognition",
+  "verdict": "CLEAN",
+  "signals": 52,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/PowerTower.py",
+  "strategy": "PowerTower",
+  "verdict": "CLEAN",
+  "signals": 1498,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/Strategy001.py",
+  "strategy": "Strategy001",
+  "verdict": "CLEAN",
+  "signals": 14,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/Strategy001_custom_exit.py",
+  "strategy": "Strategy001_custom_exit",
+  "verdict": "CLEAN",
+  "signals": 14,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/Strategy002.py",
+  "strategy": "Strategy002",
+  "verdict": "CLEAN",
+  "signals": 94,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/Strategy003.py",
+  "strategy": "Strategy003",
+  "verdict": "CLEAN",
+  "signals": 93,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/Strategy004.py",
+  "strategy": "Strategy004",
+  "verdict": "CLEAN",
+  "signals": 135,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/Strategy005.py",
+  "strategy": "Strategy005",
+  "verdict": "IDLE",
+  "signals": 0,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/Supertrend.py",
+  "strategy": "Supertrend",
+  "verdict": "CLEAN",
+  "signals": 717,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/SwingHighToSky.py",
+  "strategy": "SwingHighToSky",
+  "verdict": "CLEAN",
+  "signals": 108,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/TWAPStrategy.py",
+  "strategy": "TWAPStrategy",
+  "verdict": "CLEAN",
+  "signals": 1029,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/TrendRiderStrategy.py",
+  "strategy": "TrendRiderStrategy",
+  "verdict": "CLEAN",
+  "signals": 60,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/UniversalMACD.py",
+  "strategy": "UniversalMACD",
+  "verdict": "CLEAN",
+  "signals": 72,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/ADXMomentum.py",
+  "strategy": "ADXMomentum",
+  "verdict": "CLEAN",
+  "signals": 486,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/ASDTSRockwellTrading.py",
+  "strategy": "ASDTSRockwellTrading",
+  "verdict": "CLEAN",
+  "signals": 1007,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/AdxSmas.py",
+  "strategy": "AdxSmas",
+  "verdict": "CLEAN",
+  "signals": 136,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/AverageStrategy.py",
+  "strategy": "AverageStrategy",
+  "verdict": "CLEAN",
+  "signals": 70,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/AwesomeMacd.py",
+  "strategy": "AwesomeMacd",
+  "verdict": "CLEAN",
+  "signals": 47,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/BbandRsi.py",
+  "strategy": "BbandRsi",
+  "verdict": "CLEAN",
+  "signals": 88,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/BinHV27.py",
+  "strategy": "BinHV27",
+  "verdict": "CLEAN",
+  "signals": 404,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/BinHV45.py",
+  "strategy": "BinHV45",
+  "verdict": "CLEAN",
+  "signals": 39,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/CCIStrategy.py",
+  "strategy": "CCIStrategy",
+  "verdict": "CLEAN",
+  "signals": 20,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/CMCWinner.py",
+  "strategy": "CMCWinner",
+  "verdict": "CLEAN",
+  "signals": 18,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/ClucMay72018.py",
+  "strategy": "ClucMay72018",
+  "verdict": "CLEAN",
+  "signals": 640,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/CofiBitStrategy.py",
+  "strategy": "CofiBitStrategy",
+  "verdict": "CLEAN",
+  "signals": 482,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/CombinedBinHAndCluc.py",
+  "strategy": "CombinedBinHAndCluc",
+  "verdict": "CLEAN",
+  "signals": 657,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/DoesNothingStrategy.py",
+  "strategy": "DoesNothingStrategy",
+  "verdict": "IDLE",
+  "signals": 0,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/EMASkipPump.py",
+  "strategy": "EMASkipPump",
+  "verdict": "CLEAN",
+  "signals": 210,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/Freqtrade_backtest_validation_freqtrade1.py",
+  "strategy": "Freqtrade_backtest_validation_freqtrade1",
+  "verdict": "CLEAN",
+  "signals": 1473,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/Low_BB.py",
+  "strategy": "Low_BB",
+  "verdict": "CLEAN",
+  "signals": 12,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/MACDStrategy.py",
+  "strategy": "MACDStrategy",
+  "verdict": "CLEAN",
+  "signals": 108,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/MACDStrategy_crossed.py",
+  "strategy": "MACDStrategy_crossed",
+  "verdict": "CLEAN",
+  "signals": 11,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/MultiRSI.py",
+  "strategy": "MultiRSI",
+  "verdict": "CLEAN",
+  "signals": 725,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/Quickie.py",
+  "strategy": "Quickie",
+  "verdict": "CLEAN",
+  "signals": 82,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/ReinforcedAverageStrategy.py",
+  "strategy": "ReinforcedAverageStrategy",
+  "verdict": "CLEAN",
+  "signals": 47,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/ReinforcedQuickie.py",
+  "strategy": "ReinforcedQuickie",
+  "verdict": "CLEAN",
+  "signals": 22,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/ReinforcedSmoothScalp.py",
+  "strategy": "ReinforcedSmoothScalp",
+  "verdict": "CLEAN",
+  "signals": 39,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/Scalp.py",
+  "strategy": "Scalp",
+  "verdict": "CLEAN",
+  "signals": 483,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/Simple.py",
+  "strategy": "Simple",
+  "verdict": "CLEAN",
+  "signals": 112,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/SmoothOperator.py",
+  "strategy": "SmoothOperator",
+  "verdict": "CLEAN",
+  "signals": 30,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/SmoothScalp.py",
+  "strategy": "SmoothScalp",
+  "verdict": "CLEAN",
+  "signals": 80,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/TDSequentialStrategy.py",
+  "strategy": "TDSequentialStrategy",
+  "verdict": "CLEAN",
+  "signals": 164,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/berlinguyinca/TechnicalExampleStrategy.py",
+  "strategy": "TechnicalExampleStrategy",
+  "verdict": "CLEAN",
+  "signals": 1480,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/futures/FAdxSmaStrategy.py",
+  "strategy": "FAdxSmaStrategy",
+  "verdict": "CLEAN",
+  "signals": 1057,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/futures/FOttStrategy.py",
+  "strategy": "FOttStrategy",
+  "verdict": "IDLE",
+  "signals": 0,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/futures/FReinforcedStrategy.py",
+  "strategy": "FReinforcedStrategy",
+  "verdict": "ERROR",
+  "signals": 0,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/futures/FSampleStrategy.py",
+  "strategy": "FSampleStrategy",
+  "verdict": "CLEAN",
+  "signals": 17,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/futures/FSupertrendStrategy.py",
+  "strategy": "FSupertrendStrategy",
+  "verdict": "CLEAN",
+  "signals": 1214,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/futures/TrendFollowingStrategy.py",
+  "strategy": "TrendFollowingStrategy",
+  "verdict": "CLEAN",
+  "signals": 218,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/futures/VolatilitySystem.py",
+  "strategy": "VolatilitySystem",
+  "verdict": "CLEAN",
+  "signals": 7,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/hlhb.py",
+  "strategy": "hlhb",
+  "verdict": "CLEAN",
+  "signals": 15,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/lookahead_bias/DevilStra.py",
+  "strategy": "DevilStra",
+  "verdict": "IDLE",
+  "signals": 0,
+  "columns_changed": [
+   "MINUS_DI-50",
+   "BOP-4",
+   "MACD-0-50",
+   "DEMA-52",
+   "HT_TRENDLINE-14",
+   "LINEARREG-14"
+  ]
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/lookahead_bias/GodStraNew.py",
+  "strategy": "GodStraNew",
+  "verdict": "LEAK",
+  "signals": 2,
+  "columns_changed": [
+   "SMA-100",
+   "ADD-20",
+   "WILLR-50",
+   "enter_long",
+   "CDLUPSIDEGAP2CROWS-5",
+   "MAMA-1-100",
+   "CDL2CROWS-5"
+  ]
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/lookahead_bias/Zeus.py",
+  "strategy": "Zeus",
+  "verdict": "LEAK",
+  "signals": 59,
+  "columns_changed": [
+   "trend_ichimoku_base",
+   "trend_kst_diff",
+   "enter_long"
+  ]
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/lookahead_bias/wtc.py",
+  "strategy": "wtc",
+  "verdict": "LEAK",
+  "signals": 2,
+  "columns_changed": [
+   "wt1",
+   "wt2",
+   "slowk",
+   "def",
+   "enter_long"
+  ]
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/mabStra.py",
+  "strategy": "mabStra",
+  "verdict": "CLEAN",
+  "signals": 1473,
+  "columns_changed": []
+ },
+ {
+  "repo": "freqtrade/freqtrade-strategies",
+  "commit": "0e5ccccd543c",
+  "file": "user_data/strategies/multi_tf.py",
+  "strategy": "multi_tf",
+  "verdict": "ERROR",
+  "signals": 0,
+  "columns_changed": []
+ },
+ {
+  "repo": "paulcpk/freqtrade-strategies-that-work",
+  "commit": "1e154a2f6b9a",
+  "file": "DoubleEMACrossoverWithTrend.py",
+  "strategy": "DoubleEMACrossoverWithTrend",
+  "verdict": "CLEAN",
+  "signals": 981,
+  "columns_changed": []
+ },
+ {
+  "repo": "paulcpk/freqtrade-strategies-that-work",
+  "commit": "1e154a2f6b9a",
+  "file": "EMAPriceCrossoverWithThreshold.py",
+  "strategy": "EMAPriceCrossoverWithThreshold",
+  "verdict": "CLEAN",
+  "signals": 8,
+  "columns_changed": []
+ },
+ {
+  "repo": "paulcpk/freqtrade-strategies-that-work",
+  "commit": "1e154a2f6b9a",
+  "file": "MACDCrossoverWithTrend.py",
+  "strategy": "MACDCrossoverWithTrend",
+  "verdict": "CLEAN",
+  "signals": 999,
+  "columns_changed": []
+ },
+ {
+  "repo": "paulcpk/freqtrade-strategies-that-work",
+  "commit": "1e154a2f6b9a",
+  "file": "RSIDirectionalWithTrend.py",
+  "strategy": "RSIDirectionalWithTrend",
+  "verdict": "CLEAN",
+  "signals": 1007,
+  "columns_changed": []
+ },
+ {
+  "repo": "paulcpk/freqtrade-strategies-that-work",
+  "commit": "1e154a2f6b9a",
+  "file": "RSIDirectionalWithTrendSlow.py",
+  "strategy": "RSIDirectionalWithTrendSlow",
+  "verdict": "CLEAN",
+  "signals": 824,
+  "columns_changed": []
+ },
+ {
+  "repo": "hansen1015/freqtrade_strategy",
+  "commit": "4b7d342c2a5c",
+  "file": "HansenSmaOffsetV1.py",
+  "strategy": "HansenSmaOffsetV1",
+  "verdict": "CLEAN",
+  "signals": 82,
+  "columns_changed": []
+ },
+ {
+  "repo": "hansen1015/freqtrade_strategy",
+  "commit": "4b7d342c2a5c",
+  "file": "NoLost.py",
+  "strategy": "NoLost",
+  "verdict": "ERROR",
+  "signals": 0,
+  "columns_changed": []
+ },
+ {
+  "repo": "hansen1015/freqtrade_strategy",
+  "commit": "4b7d342c2a5c",
+  "file": "currently running/CombinedBinHClucAndMADV9.py",
+  "strategy": "CombinedBinHClucAndMADV9",
+  "verdict": "CLEAN",
+  "signals": 531,
+  "columns_changed": []
+ },
+ {
+  "repo": "hansen1015/freqtrade_strategy",
+  "commit": "4b7d342c2a5c",
+  "file": "hansencandlepatternV1.py",
+  "strategy": "hansencandlepatternV1",
+  "verdict": "CLEAN",
+  "signals": 885,
+  "columns_changed": []
+ },
+ {
+  "repo": "hansen1015/freqtrade_strategy",
+  "commit": "4b7d342c2a5c",
+  "file": "heikin.py",
+  "strategy": "heikin",
+  "verdict": "CLEAN",
+  "signals": 1493,
+  "columns_changed": []
+ },
+ {
+  "repo": "i1ya/freqtrade-strategies",
+  "commit": "4bf648ce0251",
+  "file": "BigZ03/BigZ03.py",
+  "strategy": "BigZ03",
+  "verdict": "CLEAN",
+  "signals": 41,
+  "columns_changed": []
+ },
+ {
+  "repo": "i1ya/freqtrade-strategies",
+  "commit": "4bf648ce0251",
+  "file": "BigZ04/BigZ04.py",
+  "strategy": "BigZ04",
+  "verdict": "CLEAN",
+  "signals": 41,
+  "columns_changed": []
+ },
+ {
+  "repo": "i1ya/freqtrade-strategies",
+  "commit": "4bf648ce0251",
+  "file": "BigZ06/BigZ06.py",
+  "strategy": "BigZ06",
+  "verdict": "CLEAN",
+  "signals": 41,
+  "columns_changed": []
+ },
+ {
+  "repo": "i1ya/freqtrade-strategies",
+  "commit": "4bf648ce0251",
+  "file": "BigZ07/BigZ07.py",
+  "strategy": "BigZ07",
+  "verdict": "CLEAN",
+  "signals": 41,
+  "columns_changed": []
+ },
+ {
+  "repo": "i1ya/freqtrade-strategies",
+  "commit": "4bf648ce0251",
+  "file": "CombinedBinHClucAndMADV3/CombinedBinHClucAndMADV3.py",
+  "strategy": "CombinedBinHClucAndMADV3",
+  "verdict": "CLEAN",
+  "signals": 427,
+  "columns_changed": []
+ },
+ {
+  "repo": "i1ya/freqtrade-strategies",
+  "commit": "4bf648ce0251",
+  "file": "CombinedBinHClucAndMADV5/CombinedBinHClucAndMADV5.py",
+  "strategy": "CombinedBinHClucAndMADV5",
+  "verdict": "CLEAN",
+  "signals": 402,
+  "columns_changed": []
+ },
+ {
+  "repo": "i1ya/freqtrade-strategies",
+  "commit": "4bf648ce0251",
+  "file": "CombinedBinHClucAndMADV6/CombinedBinHClucAndMADV6.py",
+  "strategy": "CombinedBinHClucAndMADV6",
+  "verdict": "CLEAN",
+  "signals": 402,
+  "columns_changed": []
+ },
+ {
+  "repo": "i1ya/freqtrade-strategies",
+  "commit": "4bf648ce0251",
+  "file": "CombinedBinHClucAndMADV9/CombinedBinHClucAndMADV9.py",
+  "strategy": "CombinedBinHClucAndMADV9",
+  "verdict": "CLEAN",
+  "signals": 443,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "BBRSITV.py",
+  "strategy": "BBRSITV",
+  "verdict": "CLEAN",
+  "signals": 68,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "BBRSITV.py",
+  "strategy": "BBRSITV1",
+  "verdict": "CLEAN",
+  "signals": 250,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "BBRSITV.py",
+  "strategy": "BBRSITV2",
+  "verdict": "CLEAN",
+  "signals": 90,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "BBRSITV.py",
+  "strategy": "BBRSITV3",
+  "verdict": "CLEAN",
+  "signals": 68,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "BBRSITV.py",
+  "strategy": "BBRSITV4",
+  "verdict": "CLEAN",
+  "signals": 67,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "BBRSITV.py",
+  "strategy": "BBRSITV5",
+  "verdict": "CLEAN",
+  "signals": 67,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "BB_RPB_TSL_RNG.py",
+  "strategy": "BB_RPB_TSL_RNG",
+  "verdict": "CLEAN",
+  "signals": 429,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "BB_RPB_TSL_RNG_2.py",
+  "strategy": "BB_RPB_TSL_RNG_2",
+  "verdict": "CLEAN",
+  "signals": 183,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "BigZ04_TSL4.py",
+  "strategy": "BigZ04_TSL4",
+  "verdict": "CLEAN",
+  "signals": 43,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "ClucHAnix.py",
+  "strategy": "ClucHAnix",
+  "verdict": "CLEAN",
+  "signals": 55,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "ClucHAnix.py",
+  "strategy": "ClucHAnix_BTC",
+  "verdict": "CLEAN",
+  "signals": 33,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "ClucHAnix.py",
+  "strategy": "ClucHAnix_ETH",
+  "verdict": "CLEAN",
+  "signals": 55,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "ClucHAnix.py",
+  "strategy": "ClucHAnix_USD",
+  "verdict": "CLEAN",
+  "signals": 16,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "ClucHAnix_5M_E0V1E_DYNAMIC_TB.py",
+  "strategy": "ClucHAnix_5M_E0V1E",
+  "verdict": "CLEAN",
+  "signals": 55,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "ClucHAnix_5M_E0V1E_DYNAMIC_TB.py",
+  "strategy": "ClucHAnix_5M_E0V1E_DYNAMIC_TB",
+  "verdict": "CLEAN",
+  "signals": 55,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "ClucHAnix_5mTB1.py",
+  "strategy": "ClucHAnix_5m1",
+  "verdict": "CLEAN",
+  "signals": 54,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "ClucHAnix_5mTB1.py",
+  "strategy": "ClucHAnix_5mTB1",
+  "verdict": "CLEAN",
+  "signals": 54,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "ClucHAnix_BB_RPB.py",
+  "strategy": "ClucHAnix_BB_RPB",
+  "verdict": "ERROR",
+  "signals": 0,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "ClucHAnix_BB_RPB_5M_MOD2_DYNAMIC_TB.py",
+  "strategy": "ClucHAnix_BB_RPB_MOD2_ROI",
+  "verdict": "CLEAN",
+  "signals": 245,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "ClucHAnix_BB_RPB_5M_MOD2_DYNAMIC_TB.py",
+  "strategy": "ClucHAnix_BB_RPB_MOD2_ROI_DYNAMIC_TB",
+  "verdict": "CLEAN",
+  "signals": 245,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "ClucHAnix_BB_RPB_HO2.py",
+  "strategy": "ClucHAnix_BB_RPB_HO2",
+  "verdict": "ERROR",
+  "signals": 0,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "ClucHAnix_BB_RPB_MOD.py",
+  "strategy": "ClucHAnix_BB_RPB_MOD",
+  "verdict": "CLEAN",
+  "signals": 245,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "ClucHAnix_BB_RPB_MOD2_DYNAMIC_TB.py",
+  "strategy": "ClucHAnix_BB_RPB_MOD2_ROI",
+  "verdict": "CLEAN",
+  "signals": 245,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "ClucHAnix_BB_RPB_MOD2_DYNAMIC_TB.py",
+  "strategy": "ClucHAnix_BB_RPB_MOD2_ROI_DYNAMIC_TB",
+  "verdict": "CLEAN",
+  "signals": 245,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "ClucHAnix_BB_RPB_MOD_CTT.py",
+  "strategy": "ClucHAnix_BB_RPB_MOD_CTT",
+  "verdict": "CLEAN",
+  "signals": 218,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "ClucHAnix_BB_RPB_MOD_CTT.py",
+  "strategy": "TrailingBuyStrat2",
+  "verdict": "CLEAN",
+  "signals": 218,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "ClucHAnix_hhll.py",
+  "strategy": "ClucHAnix_hhll",
+  "verdict": "CLEAN",
+  "signals": 28,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "ClucHAnix_hhll.py",
+  "strategy": "ClucHAnix_hhll_TB",
+  "verdict": "CLEAN",
+  "signals": 28,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "CombinedBinHAndClucV8XH.py",
+  "strategy": "CombinedBinHAndClucV8XH",
+  "verdict": "CLEAN",
+  "signals": 81,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "Combined_NFIv7_SMA.py",
+  "strategy": "Combined_NFIv7_SMA",
+  "verdict": "CLEAN",
+  "signals": 18,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "NASOSv5.py",
+  "strategy": "NASOSv5",
+  "verdict": "CLEAN",
+  "signals": 367,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "NFI5MOHO_WIP.py",
+  "strategy": "NFI5MOHO_WIP",
+  "verdict": "CLEAN",
+  "signals": 48,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "NostalgiaForInfinityNext_772SLMod.py",
+  "strategy": "NostalgiaForInfinityNext",
+  "verdict": "ERROR",
+  "signals": 0,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "NostalgiaForInfinityNext_ChangeToTower_V5_2.py",
+  "strategy": "NostalgiaForInfinityNext_ChangeToTower_V5_2",
+  "verdict": "ERROR",
+  "signals": 0,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "NostalgiaForInfinityNext_ChangeToTower_V5_3.py",
+  "strategy": "NostalgiaForInfinityNext_ChangeToTower_V5_3",
+  "verdict": "ERROR",
+  "signals": 0,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "NostalgiaForInfinityNext_ChangeToTower_V6.py",
+  "strategy": "NostalgiaForInfinityNext_ChangeToTower_V6",
+  "verdict": "ERROR",
+  "signals": 0,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "Pump_detection_exemple.py",
+  "strategy": "Pump_detection_exemple",
+  "verdict": "ERROR",
+  "signals": 0,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "TrailingBuyStrat2.py",
+  "strategy": "TrailingBuyStrat2",
+  "verdict": "ERROR",
+  "signals": 0,
+  "columns_changed": []
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "UziChan.py",
+  "strategy": "UziChan",
+  "verdict": "CLEAN",
+  "signals": 214,
+  "columns_changed": [
+   "uc_mid",
+   "uc_stdv",
+   "uc_low",
+   "uc_up"
+  ]
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "UziChan.py",
+  "strategy": "UziChanTB",
+  "verdict": "CLEAN",
+  "signals": 214,
+  "columns_changed": [
+   "uc_mid",
+   "uc_stdv",
+   "uc_low",
+   "uc_up"
+  ]
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "UziChan2.py",
+  "strategy": "UziChan2",
+  "verdict": "CLEAN",
+  "signals": 214,
+  "columns_changed": [
+   "uc_mid",
+   "uc_stdv",
+   "uc_low",
+   "uc_up"
+  ]
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "UziChan2.py",
+  "strategy": "UziChanTB2",
+  "verdict": "CLEAN",
+  "signals": 214,
+  "columns_changed": [
+   "uc_mid",
+   "uc_stdv",
+   "uc_low",
+   "uc_up"
+  ]
+ },
+ {
+  "repo": "phuchust/freqtrade_strategy",
+  "commit": "4a0176ed2843",
+  "file": "bbandrsi.py",
+  "strategy": "bbandrsi",
+  "verdict": "CLEAN",
+  "signals": 88,
+  "columns_changed": []
+ },
+ {
+  "repo": "je-suis-tm/quant-trading",
+  "commit": "611b73f2c3f5",
+  "file": "Awesome Oscillator backtest.py",
+  "strategy": "Awesome Oscillator",
+  "verdict": "CLEAN",
+  "signals": 416,
+  "columns_changed": []
+ },
+ {
+  "repo": "je-suis-tm/quant-trading",
+  "commit": "611b73f2c3f5",
+  "file": "Bollinger Bands backtest.py",
+  "strategy": "Bollinger Bands",
+  "verdict": "IDLE",
+  "signals": 0,
+  "columns_changed": []
+ },
+ {
+  "repo": "je-suis-tm/quant-trading",
+  "commit": "611b73f2c3f5",
+  "file": "Heikin-Ashi backtest.py",
+  "strategy": "Heikin-Ashi",
+  "verdict": "CLEAN",
+  "signals": 101,
+  "columns_changed": []
+ },
+ {
+  "repo": "je-suis-tm/quant-trading",
+  "commit": "611b73f2c3f5",
+  "file": "MACD Oscillator backtest.py",
+  "strategy": "MACD Oscillator",
+  "verdict": "CLEAN",
+  "signals": 417,
+  "columns_changed": []
+ },
+ {
+  "repo": "je-suis-tm/quant-trading",
+  "commit": "611b73f2c3f5",
+  "file": "Parabolic SAR backtest.py",
+  "strategy": "Parabolic SAR",
+  "verdict": "CLEAN",
+  "signals": 351,
+  "columns_changed": []
+ },
+ {
+  "repo": "je-suis-tm/quant-trading",
+  "commit": "611b73f2c3f5",
+  "file": "RSI backtest.py",
+  "strategy": "RSI",
+  "verdict": "CLEAN",
+  "signals": 99,
+  "columns_changed": []
+ },
+ {
+  "repo": "je-suis-tm/quant-trading",
+  "commit": "611b73f2c3f5",
+  "file": "Shooting Star backtest.py",
+  "strategy": "Shooting Star",
+  "verdict": "LEAK",
+  "signals": 26,
+  "columns_changed": []
+ }
+]
