@@ -1,5 +1,6 @@
 import json
 import os
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -13,6 +14,7 @@ import pytest
 from scoreboard import guilty_line
 
 from backtest_checker import check, load_csv, random_prices
+from backtest_checker.cli import load_strategy
 from backtest_checker.data import rewrite_future
 from backtest_checker.replay import as_known, day_returns, replay, score
 
@@ -155,3 +157,41 @@ def test_command_line():
     assert data["verdict"] == "CLEAN" and data["backtest"] == data["replayed"]
     missing = cli("examples/nothing.py")
     assert missing.returncode == 2 and "no such file" in missing.stderr
+
+
+def java_works():
+    return shutil.which("javac") and not subprocess.run(
+        ["javac", "-version"], capture_output=True).returncode
+
+
+@pytest.mark.skipif(not java_works(), reason="needs Java")
+def test_java_gives_the_same_answer_as_python():
+    prices = random_prices(120)
+    java = load_strategy(str(ROOT / "examples" / "MissingShift.java"), None)
+    python = load_strategy(str(ROOT / "examples" / "missing_shift.py"), None)
+    assert java(prices) == list(python(prices))
+    result = check(java, prices)
+    assert result.leaked and result.same_day
+
+
+@pytest.mark.skipif(not shutil.which("c++"), reason="needs a C++ compiler")
+def test_cpp_strategies(tmp_path):
+    prices = random_prices(120)
+    clean = load_strategy(str(ROOT / "examples" / "clean.cpp"), None)
+    python = load_strategy(str(ROOT / "examples" / "missing_shift.py"), None)
+    assert clean(prices)[1:] == list(python(prices))[:-1]
+    assert check(clean, prices).verdict == "CLEAN"
+    broken = tmp_path / "broken.cpp"
+    broken.write_text("int main() { return nothing; }")
+    with pytest.raises(ValueError, match="doesn't compile"):
+        load_strategy(str(broken), None)
+
+
+def test_any_program_that_prints_positions(tmp_path):
+    script = tmp_path / "strategy.sh"
+    script.write_text("#!/bin/sh\ntail -n +2 | sed 's/.*/1/'\n")
+    script.chmod(0o755)
+    assert check(load_strategy(str(script), None), random_prices(80)).verdict == "CLEAN"
+    script.write_text("#!/bin/sh\ncat > /dev/null; echo hello\n")
+    result = check(load_strategy(str(script), None), random_prices(80))
+    assert result.verdict == "ERROR" and "not a number" in result.message
