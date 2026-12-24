@@ -18,6 +18,7 @@ SEEDS = (11, 12, 13)
 ONE = """
 import json, sys
 from backtest_checker import check, random_prices
+from backtest_checker.check import moved
 from backtest_checker.cli import load_strategy, as_dict
 from backtest_checker.replay import replay, score
 path, seed = sys.argv[1], int(sys.argv[2])
@@ -28,11 +29,13 @@ except ValueError as e:
     print(json.dumps({"verdict": "ERROR", "message": str(e)})); sys.exit()
 r = check(f, df, "held", max_seconds=120)
 a = b = None
+n = 0
 if r.verdict in ("LEAK", "CLEAN"):
     p = replay(f, df, "held", max_seconds=60)
     if p is not None:
         a, b = score(r.positions, df, "held"), score(p, df, "held")
-d = as_dict(r, df, "", a, b)
+        n = len(moved(r.positions, p, len(df)))
+d = as_dict(r, df, "", a, b, n)
 print("\\n@@" + json.dumps(d))
 """
 
