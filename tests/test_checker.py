@@ -187,6 +187,31 @@ def test_cpp_strategies(tmp_path):
         load_strategy(str(broken), None)
 
 
+@pytest.mark.skipif(not java_works(), reason="needs Java")
+def test_java_crossover():
+    prices = random_prices(300)
+    java = load_strategy(str(ROOT / "examples" / "Crossover.java"), None)
+    close = prices["close"]
+    want = (close.rolling(10).mean() > close.rolling(50).mean()).astype(int).shift(1, fill_value=0)
+    assert java(prices) == list(want) and 0 < want.sum() < 300
+
+
+@pytest.mark.skipif(not shutil.which("c++"), reason="needs a C++ compiler")
+def test_cpp_rsi():
+    prices = random_prices(500)
+    cpp = load_strategy(str(ROOT / "examples" / "rsi.cpp"), None)
+    move = prices["close"].diff().to_numpy()[1:]
+    up, down = np.maximum(move, 0), np.maximum(-move, 0)
+    gain, loss, holding, want = up[:14].mean(), down[:14].mean(), 0, [0] * 15
+    for i in range(14, len(move) + 1):  # i moves are known, so choose day i + 1
+        rsi = 100 - 100 / (1 + gain / loss)
+        holding = 1 if rsi < 30 else 0 if rsi > 70 else holding
+        if i < len(move):
+            want.append(holding)
+            gain, loss = (gain * 13 + up[i]) / 14, (loss * 13 + down[i]) / 14
+    assert cpp(prices) == want and 0 < sum(want) < 500
+
+
 def test_any_program_that_prints_positions(tmp_path):
     script = tmp_path / "strategy.sh"
     script.write_text("#!/bin/sh\ntail -n +2 | sed 's/.*/1/'\n")
