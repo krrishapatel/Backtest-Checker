@@ -1,0 +1,52 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Strategy sandbox</title>
+<!-- checker.js loads this page in a frame with sandbox="allow-scripts", so it has no origin:
+     a strategy can't read the site, its storage or the visitor's AI key. The policy below only
+     lets it reach the Python download, and nothing else on the network. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval' blob: https://cdn.jsdelivr.net/pyodide/v0.29.5/full/; connect-src https://cdn.jsdelivr.net/pyodide/v0.29.5/full/; worker-src blob:">
+<script type="text/worker" id="worker">
+const HOME = "https://cdn.jsdelivr.net/pyodide/v0.29.5/full/";
+let python;
+
+async function start(files) {
+  importScripts(HOME + "pyodide.js");
+  const py = await loadPyodide({ indexURL: HOME });
+  await py.loadPackage(["numpy", "pandas"]);
+  py.FS.mkdirTree("/site/backtest_checker");
+  for (const [name, text] of Object.entries(files)) py.FS.writeFile("/site/" + name, text);
+  py.runPython("import sys; sys.path.insert(0, '/site')");
+  py.runPython("import web_check");
+  return py;
+}
+
+onmessage = async ({ data }) => {
+  try {
+    if (data.files) {
+      python = start(data.files);
+      await python;
+      postMessage({ ready: true });
+      return;
+    }
+    const py = await python;
+    await py.loadPackagesFromImports(data.code);
+    postMessage({ id: data.id, running: true });
+    const run = py.globals.get("web_check").web_check;
+    const early = (text) => postMessage({ id: data.id, verdict: JSON.parse(text) });
+    const text = run(data.code, data.timing, data.prices || undefined, 20, early);
+    postMessage({ id: data.id, result: JSON.parse(text) });
+  } catch (error) {
+    postMessage({ id: data.id, error: String(error.message || error).slice(-600) });
+  }
+};
+</script>
+<script>
+  const code = document.getElementById("worker").textContent;
+  const worker = new Worker(URL.createObjectURL(new Blob([code], { type: "text/javascript" })));
+  worker.onmessage = (event) => parent.postMessage(event.data, "*");
+  worker.onerror = (event) => parent.postMessage({ error: event.message || "Python could not load" }, "*");
+  addEventListener("message", (event) => {
+    if (event.source === parent) worker.postMessage(event.data);
+  });
+  parent.postMessage({ frame: true }, "*");
+</script>

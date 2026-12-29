@@ -76,6 +76,20 @@ result = check(strategy, load_csv("prices.csv"), timing="held")
 assert not result.leaked, result.cause
 ```
 
+## In the browser
+
+**[krrishapatel.github.io/Backtest-Checker](https://krrishapatel.github.io/Backtest-Checker/)** is the same checker as a page (the code is in `web/`): paste a strategy, see the verdict, the line and the charts. Python runs inside the page, so there is no server and your code and prices stay on your computer unless you use the assistant. To run it yourself:
+
+```bash
+python3 -m http.server 8000 --directory web
+```
+
+Strategies run in a sandboxed frame that can't read the page or its storage, and can only download Python and its packages. Each check starts with a new copy of Python. Code written to fool the checker can still fake its own result, but not the next one's.
+
+The page has an assistant that writes a trading idea as code, checks it and repairs it. It uses your own AI key. Two agents share the work: one talks to you and runs the checks, the other only writes code. The verdict always comes from the checker.
+
+Other sites' assistants can ask it to check a strategy too, using the [agentic web spec](https://github.com/cognizant-ai-labs/agentic-web). The network is `strategy_desk` and the shared tool is `check_strategy`. The page in `web/runtime` that runs the agents comes from that project (Apache 2.0).
+
 ## How it works
 
 1. **Change the future.** Run the strategy, then pick a day and rewrite every price after it. Prices jump, crash, wander or stop moving. Run it again. If a position from before that day changed, the strategy used the future. This repeats for up to 23 days across the history, including days next to a trade, where decisions are easiest to tip.
@@ -125,3 +139,7 @@ It checks one stock or asset at a time, with one row per day. A clean result mea
 pip install -e ".[dev]"
 pytest
 ```
+
+## License
+
+MIT, except `web/runtime`, which has its own.

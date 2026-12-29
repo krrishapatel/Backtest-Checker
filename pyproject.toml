@@ -3,6 +3,7 @@ name = "backtest-checker"
 version = "0.1.0"
 description = "Finds trading strategies that accidentally use future prices, and shows which line of code to fix."
 requires-python = ">=3.10"
+license = { file = "LICENSE" }
 dependencies = ["numpy>=1.26", "pandas>=2.1"]
 
 [project.optional-dependencies]
@@ -23,7 +24,7 @@ testpaths = ["tests"]
 
 [tool.ruff]
 line-length = 100
-extend-exclude = ["study/strategies"]
+extend-exclude = ["study/strategies", "web/py/backtest_checker"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP"]

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backtest Checker</title>
+<meta name="description" content="Paste a trading strategy and find out if it accidentally used future prices, and on which line.">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="assistant.css">
+<script type="module" src="app.js"></script>
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<header>
+  <p class="name">Backtest Checker</p>
+  <nav><a href="#assistant">Assistant</a><a href="#sites">For other sites</a><a href="https://github.com/krrishapatel/Backtest-Checker">Code</a></nav>
+</header>
+<main>
+  <h1>Did your backtest peek at tomorrow’s prices?</h1>
+  <p class="lead">A strategy that uses a price before that day has happened looks great on old data and fails with real money. Paste yours. This page changes the future and reruns it. If a past trade moves, the strategy was peeking, and you get the line that did it.</p>
+
+  <section class="tool" aria-label="Strategy">
+    <p class="examples" id="examples"><span>Try one:</span></p>
+    <div class="editor">
+      <div class="gutter"><pre id="gutter" aria-hidden="true"></pre></div>
+      <div class="pane">
+        <div id="mark" hidden></div>
+        <textarea id="code" aria-label="Strategy code in Python" spellcheck="false" autocapitalize="off" autocomplete="off" wrap="off" maxlength="20000"></textarea>
+      </div>
+    </div>
+    <p class="hint">Write a Python function called <code>strategy</code> that takes a table of daily prices and returns one position per day: 1 to own the stock, 0 for nothing, −1 to bet against it.</p>
+    <div class="settings">
+      <label for="timing">Each position is chosen
+        <select id="timing">
+          <option value="held">before the day starts</option>
+          <option value="open">at the open</option>
+          <option value="signal">at the close, for the next day</option>
+        </select>
+      </label>
+      <div class="prices">
+        <label class="file" for="prices">Use my own prices (CSV)<input type="file" id="prices" accept=".csv,text/csv"></label>
+        <span id="prices-note">Using 750 days of random prices.</span>
+        <button type="button" class="link" id="random" hidden>Use random prices</button>
+      </div>
+    </div>
+    <div class="actions">
+      <button type="button" id="check">Check it</button>
+      <button type="button" id="stop" class="plain" hidden>Stop</button>
+      <button type="button" id="undo" class="plain" hidden>Bring back my code</button>
+      <span id="status" role="status"></span>
+    </div>
+  </section>
+
+  <section id="result" aria-live="polite" hidden>
+    <p id="stale" hidden>You changed something since this check. Check it again to update.</p>
+    <h2 id="headline"></h2>
+    <p id="evidence"></p>
+    <div id="cause" hidden>
+      <p><strong id="cause-line"></strong> <code id="cause-code"></code></p>
+      <p><span id="cause-why"></span> <span id="cause-fix"></span></p>
+    </div>
+    <div class="charts">
+      <figure id="proof" hidden>
+        <figcaption id="proof-caption"></figcaption>
+        <div id="proof-chart"></div>
+        <p class="key"><span class="k real">real prices</span><span class="k fake">rewritten prices</span></p>
+      </figure>
+      <figure id="returns" hidden>
+        <figcaption>What the backtest shows, and what it earns seeing one day at a time.</figcaption>
+        <div id="returns-chart"></div>
+        <table>
+          <thead><tr><th></th><th>Return</th><th>Sharpe</th></tr></thead>
+          <tbody>
+            <tr><th class="k claimed">As backtested</th><td id="claimed-return"></td><td id="claimed-sharpe"></td></tr>
+            <tr><th class="k honest">Day by day</th><td id="honest-return"></td><td id="honest-sharpe"></td></tr>
+          </tbody>
+        </table>
+        <p class="small" id="money-note"></p>
+      </figure>
+    </div>
+  </section>
+
+  <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+    <h2 id="assistant-heading">Don’t code? Describe the idea.</h2>
+    <p>The assistant writes your idea as a strategy, checks it, and fixes it if it peeks. The checker decides what passes. The AI doesn’t get a say.</p>
+    <p class="assistant-note small">It needs your own AI key. Your messages and the code in the editor go to the AI provider you pick in the settings below. Your price file is never sent, and neither are results that use it, apart from the verdict and the line.</p>
+    <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+    <div id="agent-app">
+      <div data-ns-slot="header"></div>
+      <div class="assistant-panels">
+        <div data-ns-slot="chat"></div>
+        <div data-ns-slot="agents"></div>
+      </div>
+      <div data-ns-slot="settings"></div>
+    </div>
+  </section>
+
+  <section class="facts">
+    <h2>How well it works</h2>
+    <p>I planted one known mistake in each of 32 strategies and wrote 18 clean ones, then ran each on three price histories. The checker caught the mistake in 96 of 96 runs, named the exact line in all 96, and raised 0 false alarms in 54. The numbers are the same in the browser as on the command line.</p>
+    <p>AI makes this mistake too. Of 19 working strategies from a small Llama model, 17 used future prices. Claude Sonnet wrote 50 and none did.</p>
+    <p>It catches honest mistakes. Someone who wants to fool it can, so read code you don’t trust. A clean result doesn’t mean a strategy will make money. <a href="https://github.com/krrishapatel/Backtest-Checker#results">Every result and script</a></p>
+  </section>
+
+  <section id="sites" class="facts">
+    <h2>For other sites</h2>
+    <p>If your site’s assistant is handed a backtest, it can ask this one to check the code first. The network is <code>strategy_desk</code>, next to this page, and the shared tool is <code>check_strategy</code>. Sites built to the agentic web spec ask their visitor before contacting another site. The strategy runs in the visitor’s browser, on random prices.</p>
+  </section>
+</main>
+<footer>
+  <p>Made by <a href="https://github.com/krrishapatel">Krrisha Patel</a>. Your code and prices stay in this browser unless you use the assistant.</p>
+</footer>
+</body>
+</html>

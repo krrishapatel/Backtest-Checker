@@ -74,12 +74,20 @@ def replay(
         except StrategyError:
             return 0.0  # not enough history yet
 
-    # Other programs run in their own process, so several days can be replayed at once.
-    workers = min(4, os.cpu_count() or 1) if getattr(strategy, "is_program", False) else 1
+    def too_slow() -> bool:
+        return (time.monotonic() - start) / 40 * len(df) > max_seconds
+
     start = time.monotonic()
-    with ThreadPoolExecutor(workers) as pool:
-        out = list(pool.map(position, range(40)))
-        if (time.monotonic() - start) / 40 * len(df) > max_seconds:
+    if getattr(strategy, "is_program", False):
+        # Other programs run in their own process, so several days can be replayed at once.
+        with ThreadPoolExecutor(min(4, os.cpu_count() or 1)) as pool:
+            out = list(pool.map(position, range(40)))
+            if too_slow():
+                return None
+            out += pool.map(position, range(40, len(df)))
+    else:  # no threads, so this also runs in a browser
+        out = [position(day) for day in range(40)]
+        if too_slow():
             return None
-        out += pool.map(position, range(40, len(df)))
+        out += [position(day) for day in range(40, len(df))]
     return np.array(out)

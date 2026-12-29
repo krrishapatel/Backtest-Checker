@@ -1,0 +1,77 @@
+{
+  "brand": "Backtest Checker",
+  "networks": [
+    {
+      "name": "strategy_desk",
+      "front_man": "strategy_desk",
+      "hocon": "./strategy_desk.network.json",
+      "description": "Describe a trading idea or ask about the code in the editor. I run the checker and tell you if it uses future prices.",
+      "tags": [
+        "agentified-website",
+        "backtesting"
+      ],
+      "sample_queries": [
+        "Buy when the price hits a 20-day high and sell when it drops below the 10-day average. Does that peek?",
+        "Why does the code in the editor fail?",
+        "Fix the code in the editor so it doesn't use future prices.",
+        "Which stock should I buy?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local actions only."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "strategy_desk",
+    "front_man": "strategy_desk",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#1c2127"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "strategy_desk",
+        "front_man": "strategy_desk",
+        "aliases": [
+          "strategy_desk"
+        ],
+        "url": "strategy_desk"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_page",
+      "check_strategy",
+      "show_strategy"
+    ]
+  }
+}
