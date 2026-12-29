@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Only this site's own scripts run here, next to the visitor's AI key. AI providers are reached over https. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https: http://localhost:* http://127.0.0.1:*; frame-src 'self' https:; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Backtest Checker</title>
 <meta name="description" content="Paste a trading strategy and find out if it accidentally used future prices, and on which line.">
 <link rel="icon" href="icon.svg">
@@ -106,6 +108,11 @@
   <section id="sites" class="facts">
     <h2>For other sites</h2>
     <p>If your site’s assistant is handed a backtest, it can ask this one to check the code first. The network is <code>strategy_desk</code>, next to this page, and the shared tool is <code>check_strategy</code>. Sites built to the agentic web spec ask their visitor before contacting another site. The strategy runs in the visitor’s browser, on random prices.</p>
+    <p>To add it to yours, put these in your network file and your <code>agent-manifest.json</code>, then tell your agent when to use the tool:</p>
+    <pre><code>"tools": ["https://krrishapatel.github.io/Backtest-Checker/strategy_desk"]
+"link_labels": {"https://krrishapatel.github.io/Backtest-Checker/strategy_desk": "Backtest Checker"}
+
+"allowed_peers": ["https://krrishapatel.github.io"]</code></pre>
   </section>
 </main>
 <footer>

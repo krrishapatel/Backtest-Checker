@@ -98,3 +98,5 @@ main { padding-bottom: 8px; }
   .editor { font-size: 16px; height: 280px; }
   .gutter { width: 34px; }
 }
+
+.facts pre { overflow-x: auto; padding: 12px 14px; border: 1px solid #c9cdd3; font-size: 13px; line-height: 1.6; }
