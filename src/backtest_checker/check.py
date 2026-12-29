@@ -245,6 +245,11 @@ def check(
         result.verdict = "ERROR"
         result.message = "crashed on every rewritten future"
         return result
+    tried = len(FUTURES) * done
+    if crashed > tried / 3:  # too little of the check ran to call it clean
+        result.verdict = "UNFINISHED"
+        result.message = f"crashed on {crashed} of {tried} rewritten futures, too many to clear it"
+        return result
     if not np.any(base):
         result.verdict = "IDLE"
         result.message = "never takes a position on these prices, so there is nothing to check"
@@ -253,6 +258,9 @@ def check(
     if done < len(order):
         result.verdict = "UNFINISHED"  # no leak so far, but too little tested to call it clean
         return result
+
+    if crashed:
+        result.message = f"crashed on {crashed} of {tried} rewritten futures, which were skipped"
 
     # Same past, shorter file. This is usually a train/test split, so it's a note, not a leak.
     for cut in cuts[len(cuts) // 3 :: 3]:

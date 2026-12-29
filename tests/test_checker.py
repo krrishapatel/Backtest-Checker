@@ -220,3 +220,15 @@ def test_any_program_that_prints_positions(tmp_path):
     script.write_text("#!/bin/sh\ncat > /dev/null; echo hello\n")
     result = check(load_strategy(str(script), None), random_prices(80))
     assert result.verdict == "ERROR" and "not a number" in result.message
+
+
+def test_a_strategy_that_mostly_crashes_is_not_called_clean():
+    def strategy(df):
+        move = df["close"].pct_change()
+        if move.abs().max() > 0.2:
+            raise ValueError("bad tick")
+        return 1 - (move.shift(-1).abs() > 0.2).astype(int)
+
+    result = check(strategy, random_prices(300))
+    assert result.verdict == "UNFINISHED"
+    assert "crashed on" in result.message
